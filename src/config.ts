@@ -13,7 +13,7 @@ export const SITE = {
   editPost: {
     enabled: true,
     text: "Edit page",
-    url: "https://github.com/paintcreeksoftware/com-yingw787-bytes/edit/main/",
+    url: "https://github.com/paintcreeksoftware/com-yingw787-blog/edit/main/",
   },
   dynamicOgImage: false,
   dir: "ltr", // "rtl" | "auto"

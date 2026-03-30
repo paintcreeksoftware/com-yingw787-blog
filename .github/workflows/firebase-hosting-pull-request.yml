@@ -23,4 +23,4 @@ jobs:
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_COM_YINGW787_BYTES }}
-          projectId: com-yingw787-bytes
+          projectId: com-yingw787-blog

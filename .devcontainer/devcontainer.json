@@ -4,7 +4,7 @@
 //
 // See https://aka.ms/devcontainer.json for more information.
 {
-  "name": "Paint Creek Software (com-yingw787-bytes)",
+  "name": "Paint Creek Software (com-yingw787-blog)",
   "image": "mcr.microsoft.com/vscode/devcontainers/base:ubuntu",
   "remoteUser": "vscode",
   "mounts": [
@@ -136,7 +136,7 @@
   "portsAttributes": {
     // Available when running task "Start" from VS Code Tasks.
     "4321": {
-      "label": "com-yingw787-bytes"
+      "label": "com-yingw787-blog"
     }
   }
 }
