@@ -1,9 +1,9 @@
 export const SITE = {
-  website: "https://bytes.yingw787.com", // replace this with your deployed domain
+  website: "https://blog.yingw787.com", // replace this with your deployed domain
   author: "Ying Wang",
   profile: "https://yingw787.com/",
-  desc: "Personal blog on technical deep dives and bugfixes.",
-  title: "Bytes by Ying",
+  desc: "Personal blog.",
+  title: "Ying's Personal Blog",
   lightAndDarkMode: false,
   postPerIndex: 4,
   postPerPage: 4,
