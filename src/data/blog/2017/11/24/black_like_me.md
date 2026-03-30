@@ -110,7 +110,7 @@ If not, consider this:
 > black people "stayed in their place." If you asked them what that "place" was,
 > they could not really say, but every black man knew that place was right in
 > the middle of the stereotype.** (Page 167)
-
+>
 > **Good whites--not the type that is overtly bigoted--urged us to "work, study,
 > lift ourselves up by our bootstraps." They really thought that was the
 > remedy.** (Page 167)

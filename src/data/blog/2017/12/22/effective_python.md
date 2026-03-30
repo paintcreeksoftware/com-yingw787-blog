@@ -108,7 +108,7 @@ Completely agree with the author in this case; there is no reason to use the
 `time` module. Use `datetime` and `pytz`. And for God's sakes, ensure that all
 timestamps have a timezone. I've seen timestamps in Eastern, UTC, and no
 timezone at all in the same code; it is very confusing to sort through those.
-I'm not the only one: https://xkcd.com/1883/
+[I'm not the only one](https://xkcd.com/1883/)
 
 ## 49. Write Docstrings for Every Function, Class, and Module
 
