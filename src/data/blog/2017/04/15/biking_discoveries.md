@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-04-15T00:00:00Z
-title: Biking Discoveries
+title: "Biking Discoveries"
 description: Apparently I can't attach my grocery panniers regularly on my bike, because then I can't adjust my seat.
 tags:
   - others

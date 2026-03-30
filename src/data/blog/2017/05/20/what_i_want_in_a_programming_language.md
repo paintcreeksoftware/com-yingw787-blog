@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-05-20T00:00:00Z
-title: What I want in a programming language
+title: "What I want in a programming language"
 description: "I started reading \"7 Languages in 7 Weeks\" by Bruce Tate a while ago and I just finished yesterday."
 tags:
   - software

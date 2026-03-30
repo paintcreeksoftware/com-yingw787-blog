@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-06-07T00:00:00Z
-title: Common pitfalls in software development (that I
+title: "Common pitfalls in software development (that I've encountered)"
 description: "I've just finished reading \"The Pragmatic Programmer\" by Andy Hunt and Dave Thomas, and it's probably the best book on software development that I've read so far."
 tags:
   - software

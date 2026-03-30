@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-05-29T00:00:00Z
-title: Beginning Traveltile
+title: "Beginning Traveltile"
 description: "So I'm redoing a project I tried to do last year but kinda failed at: Traveltile."
 tags:
   - others

@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-06-01T00:00:00Z
-title: Five months into 2017
+title: "Five months into 2017"
 description: "Before I start, let me just say that I started reading \"Two Scoops of Django\" after doing the introductory Django and Django REST Framework tutorials, and....I am so not ready for Django."
 tags:
   - others
