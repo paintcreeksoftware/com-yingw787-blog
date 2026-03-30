@@ -34,7 +34,7 @@ leagues ahead of where I was a year ago. Working at the company I'm working at
 right now has probably been the biggest confidence booster and the best learning
 experience I have had so far (due to both the good and the bad things).
 
-[woot](looking_back_1.jpg)
+![woot](looking_back_1.jpg)
 
 This was at the Capital One Hackathon on November 4th to 5th; I'm holding the
 pink laptop. I didn't know the photographer was taking the picture, but I
