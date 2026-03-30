@@ -23,6 +23,12 @@ sudo sysctl fs.inotify.max_user_instances=8192
 
 popd || exit 1
 
+export SHELL=bash
+
+pnpm setup
+
+export PNPM_HOME="/home/vscode/.local/share/pnpm"
+
 # Install system dependencies as exact.
 pnpm install --frozen-lockfile
 
