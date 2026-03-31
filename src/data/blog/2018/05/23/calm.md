@@ -16,7 +16,7 @@ meditation practice using [Calm](https://www.calm.com/). That's over the course
 of about a year. Here's a screenshot of some metrics the app shows you after
 every meditation:
 
-[Meditations Summary](meditations_summary.png)
+![Meditations Summary](meditations_summary.png)
 
 If you told me a year ago that I would have completed my 250th daily meditation
 in one year, I would have not believed you. Then I would ask you how you got in
