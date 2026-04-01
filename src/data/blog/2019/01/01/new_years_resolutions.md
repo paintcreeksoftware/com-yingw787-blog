@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2019-01-01T12:00:00Z
 title: "New Year's Resolutions"
-description: "Happy New Year everyone! This year's Times Square ball drop was even more anti-climatic than last year's; all the smoke from the fireworks obscured the ball so you couldn't see it sliding down the..."
+description:
+  "My 2019 resolutions split into soft and hard goals, with lessons learned from
+  last year's failures on setting better requirements."
 tags:
   - personal
 ---
@@ -56,14 +58,14 @@ The "hard" resolutions:
 - **Run one half marathon in the summer, tackling the fear of being fat and
   resultant decreased mortality**: While the gym is nice to go to, it's really
   hard to make a concerted effort to go when abs are made in the kitchen, and
-  when I don't really want to set dietary or caloric restrictions on myself
-  :blush: So over-exercising it is! I heard a friend say a year or so ago that
-  half marathons are the perfect long run: short enough to be doable, but long
-  enough so that you have to try. I'll register for a half marathon before the
-  break is over to hard commit to this goal. It changes the game because it will
-  force me to wake up early to train (many races start at 8AM and require long
-  commutes), stick to a planned training schedule ahead of time (including
-  multiple runs likely of this duration), and force other good habits.
+  when I don't really want to set dietary or caloric restrictions on myself 😊
+  So over-exercising it is! I heard a friend say a year or so ago that half
+  marathons are the perfect long run: short enough to be doable, but long enough
+  so that you have to try. I'll register for a half marathon before the break is
+  over to hard commit to this goal. It changes the game because it will force me
+  to wake up early to train (many races start at 8AM and require long commutes),
+  stick to a planned training schedule ahead of time (including multiple runs
+  likely of this duration), and force other good habits.
 
 - **Become really good at making dumplings, and make a lot of dumplings,
   targeting the fear of being incompetent in home economics**: I think this will
