@@ -3,7 +3,9 @@ author: Ying Wang
 pubDatetime: 2018-03-28T12:00:00Z
 title:
   'Book Review: "Fire and Fury: Inside the Trump White House", by Michael Wolff'
-description: "Review of Michael Wolff's Fire and Fury. A darkly hilarious inside look at Trump's White House through Steve Bannon's fiery perspective."
+description:
+  "Review of Michael Wolff's Fire and Fury. A darkly hilarious inside look at
+  Trump's White House through Steve Bannon's fiery perspective."
 tags:
   - books
 ---

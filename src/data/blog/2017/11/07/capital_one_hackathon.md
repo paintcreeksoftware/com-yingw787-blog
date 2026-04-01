@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-11-07T12:00:00Z
 title: "The Capital One Hackathon, Part I"
-description: "Our experience building a machine learning dashboard at the Capital One hackathon, from fake data challenges to deploying a Flask API."
+description:
+  "Our experience building a machine learning dashboard at the Capital One
+  hackathon, from fake data challenges to deploying a Flask API."
 tags:
   - software
 ---

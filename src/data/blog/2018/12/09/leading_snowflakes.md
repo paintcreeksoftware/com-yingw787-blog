@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-12-09T12:00:00Z
 title: 'Book Review: "Leading Snowflakes", by Oren Ollenbergen'
-description: "Review of Oren Ollenbergen's guide to engineering management, covering why it's a separate career path that demands active leadership."
+description:
+  "Review of Oren Ollenbergen's guide to engineering management, covering why
+  it's a separate career path that demands active leadership."
 tags:
   - books
 ---

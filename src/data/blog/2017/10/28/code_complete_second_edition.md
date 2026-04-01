@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-10-28T12:00:00Z
 title: 'Book Review: "Code Complete, Second Edition", by Steve McConnell'
-description: "Review of Code Complete by Steve McConnell -- 860+ pages of timeless advice on writing production-grade software code."
+description:
+  "Review of Code Complete by Steve McConnell -- 860+ pages of timeless advice
+  on writing production-grade software code."
 tags:
   - books
 ---

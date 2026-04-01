@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-11-20T12:00:00Z
 title: 'Book Review: "The Prince", by Niccolo Machiavelli'
-description: "Review of Machiavelli's classic on political power, its parallels with modern leadership books, and why desperate times produce hard thinking."
+description:
+  "Review of Machiavelli's classic on political power, its parallels with modern
+  leadership books, and why desperate times produce hard thinking."
 tags:
   - books
 ---

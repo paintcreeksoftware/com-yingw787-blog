@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-12-11T12:00:00Z
 title: "(Share) The Christmas Story"
-description: "A short reflection on the joy of charitable giving, plus a shared blog post on donating during the holiday season."
+description:
+  "A short reflection on the joy of charitable giving, plus a shared blog post
+  on donating during the holiday season."
 tags:
   - personal
 ---

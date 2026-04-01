@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-09-30T12:00:00Z
 title: 'Book Review: "The Lovely Bones", by Alice Sebold'
-description: "Review of Alice Sebold's The Lovely Bones. A murdered girl watches from Heaven as her family navigates grief, loss, and acceptance."
+description:
+  "Review of Alice Sebold's The Lovely Bones. A murdered girl watches from
+  Heaven as her family navigates grief, loss, and acceptance."
 tags:
   - books
 ---

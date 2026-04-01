@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-04-04T12:00:00Z
 title: 'Book Review: "Rework", by Jason Fried and David Heinemeier Hansson'
-description: "Review of Rework by Basecamp's Jason Fried and DHH. Distilled business wisdom in a punchy format that practices what it preaches."
+description:
+  "Review of Rework by Basecamp's Jason Fried and DHH. Distilled business wisdom
+  in a punchy format that practices what it preaches."
 tags:
   - books
 ---

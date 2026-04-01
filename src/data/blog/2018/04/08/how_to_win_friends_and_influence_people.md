@@ -4,7 +4,9 @@ pubDatetime: 2018-04-08T12:00:00Z
 title:
   'Book Review: "How to Win Friends and Influence People: The Only Book You Need
   to Lead You to Success", by Dale Carnegie'
-description: "Review of Dale Carnegie's classic on interpersonal skills. Timeless advice on the Golden Rule, with caveats about its limits in practice."
+description:
+  "Review of Dale Carnegie's classic on interpersonal skills. Timeless advice on
+  the Golden Rule, with caveats about its limits in practice."
 tags:
   - books
 ---

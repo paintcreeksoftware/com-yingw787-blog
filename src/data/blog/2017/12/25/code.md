@@ -4,7 +4,9 @@ pubDatetime: 2017-12-25T12:00:00Z
 title:
   'Book Review: "Code: The Hidden Languages of Computer Hardware and Software",
   by Charles Petzold'
-description: "Review of Code by Charles Petzold -- a detailed and readable guide to how computers work, from binary math to processor architecture."
+description:
+  "Review of Code by Charles Petzold -- a detailed and readable guide to how
+  computers work, from binary math to processor architecture."
 tags:
   - books
 ---

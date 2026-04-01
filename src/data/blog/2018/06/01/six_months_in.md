@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-06-01T12:00:00Z
 title: "Six Months In"
-description: "Mid-year 2018 personal update on career growth, building savings, developing healthy habits, and learning to be an effective individual contributor."
+description:
+  "Mid-year 2018 personal update on career growth, building savings, developing
+  healthy habits, and learning to be an effective individual contributor."
 tags:
   - personal
 ---

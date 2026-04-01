@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-09-13T12:00:00Z
 title: "Updated the blog!"
-description: "How the creator of the Hugo Minimo theme helped me migrate my blog through breaking changes in a single day, for free."
+description:
+  "How the creator of the Hugo Minimo theme helped me migrate my blog through
+  breaking changes in a single day, for free."
 tags:
   - personal
 ---

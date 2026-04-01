@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-05-23T12:00:00Z
 title: '"Calm on iOS": 256 sessions in'
-description: "After 256 daily meditation sessions with the Calm app, here is what worked and how to build lasting mindfulness habits."
+description:
+  "After 256 daily meditation sessions with the Calm app, here is what worked
+  and how to build lasting mindfulness habits."
 tags:
   - personal
 ---

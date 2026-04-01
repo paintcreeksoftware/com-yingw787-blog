@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-05-04T12:00:00Z
 title: "Please, not mongoDB (or NoSQL)"
-description: "Three hard-learned reasons to avoid MongoDB and NoSQL: data replication costs, language-locked schemas, and painful migrations."
+description:
+  "Three hard-learned reasons to avoid MongoDB and NoSQL: data replication
+  costs, language-locked schemas, and painful migrations."
 tags:
   - software
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-12-02T12:00:00Z
 title: "Regret"
-description: "Confronting regret over wasted time and exploring practical fixes like accountability tools, logotherapy, and better daily tracking."
+description:
+  "Confronting regret over wasted time and exploring practical fixes like
+  accountability tools, logotherapy, and better daily tracking."
 tags:
   - personal
 ---

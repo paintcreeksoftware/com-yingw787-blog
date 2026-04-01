@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-10-14T12:00:00Z
 title: "I found a community!"
-description: "How joining a writer's meetup in D.C. helped me find a genuine social community outside of work as a software engineer."
+description:
+  "How joining a writer's meetup in D.C. helped me find a genuine social
+  community outside of work as a software engineer."
 tags:
   - personal
 ---

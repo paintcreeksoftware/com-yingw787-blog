@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-05-29T12:00:00Z
 title: "Beginning Traveltile"
-description: "Kicking off Traveltile, a travel planning app for budget travelers, with React, Django, and Hugo."
+description:
+  "Kicking off Traveltile, a travel planning app for budget travelers, with
+  React, Django, and Hugo."
 tags:
   - others
 ---

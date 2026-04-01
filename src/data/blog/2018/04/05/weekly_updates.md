@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-04-05T12:00:00Z
 title: "Weekly Updates"
-description: "Starting a weekly self-improvement tracking habit covering reading, meditation, exercise, and productivity on my blog's one-year anniversary."
+description:
+  "Starting a weekly self-improvement tracking habit covering reading,
+  meditation, exercise, and productivity on my blog's one-year anniversary."
 tags:
   - personal
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-09-28T12:00:00Z
 title: "Sandcastles"
-description: "A meditation on impermanence and finding peace by viewing your creative work as sandcastles meant to be washed away."
+description:
+  "A meditation on impermanence and finding peace by viewing your creative work
+  as sandcastles meant to be washed away."
 tags:
   - personal
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-11-26T12:00:00Z
 title: 'Book Review: "The Last Lecture", by Randy Pausch'
-description: "Review of Randy Pausch's farewell book on living fully, creating sharp memories, and embracing positivity in the face of terminal illness."
+description:
+  "Review of Randy Pausch's farewell book on living fully, creating sharp
+  memories, and embracing positivity in the face of terminal illness."
 tags:
   - books
 ---

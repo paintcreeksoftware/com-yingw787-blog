@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-07-28T12:00:00Z
 title: "My Experience with Identity Theft"
-description: "How I dealt with $7,800 stolen via unauthorized ACH transfers, switched banks, and overhauled my personal security."
+description:
+  "How I dealt with $7,800 stolen via unauthorized ACH transfers, switched
+  banks, and overhauled my personal security."
 tags:
   - personal
 ---

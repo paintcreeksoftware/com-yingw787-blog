@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-12-25T12:00:00Z
 title: 'Book Review: "The Fifth Risk", by Michael Lewis'
-description: "Review of Michael Lewis's book on the hidden, long-fuse risks facing government institutions and why ignoring them is the greatest danger."
+description:
+  "Review of Michael Lewis's book on the hidden, long-fuse risks facing
+  government institutions and why ignoring them is the greatest danger."
 tags:
   - books
 ---

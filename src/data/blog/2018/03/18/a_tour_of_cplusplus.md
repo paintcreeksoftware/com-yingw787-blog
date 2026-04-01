@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-03-18T12:00:00Z
 title: 'Book Review: "A Tour of C++", by Bjarne Stroustrup'
-description: "Review of Bjarne Stroustrup's A Tour of C++. Key insights for developers transitioning from Python or JavaScript to C++ for performance-critical work."
+description:
+  "Review of Bjarne Stroustrup's A Tour of C++. Key insights for developers
+  transitioning from Python or JavaScript to C++ for performance-critical work."
 tags:
   - books
 ---

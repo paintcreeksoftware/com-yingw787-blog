@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-06-01T12:00:00Z
 title: "Five months into 2017"
-description: "A mid-year reflection on ambitious goals, lessons about work-life balance, health, and routines as a junior developer."
+description:
+  "A mid-year reflection on ambitious goals, lessons about work-life balance,
+  health, and routines as a junior developer."
 tags:
   - others
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-11-24T12:00:00Z
 title: "The Terrifying Power of Love"
-description: "A reflection on why love decisively defeats hatred, inspired by Viktor Frankl's experiences and the illusion of moral balance."
+description:
+  "A reflection on why love decisively defeats hatred, inspired by Viktor
+  Frankl's experiences and the illusion of moral balance."
 tags:
   - personal
 ---

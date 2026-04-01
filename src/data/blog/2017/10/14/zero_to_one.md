@@ -4,7 +4,9 @@ pubDatetime: 2017-10-14T12:00:00Z
 title:
   'Book Review: "Zero to One: Notes on Startups, or How to Build the Future", by
   Peter Thiel and Blake Masters'
-description: "Review of Peter Thiel's Zero to One. Why startups should pursue monopolies, think independently, and go from zero to one."
+description:
+  "Review of Peter Thiel's Zero to One. Why startups should pursue monopolies,
+  think independently, and go from zero to one."
 tags:
   - books
 ---

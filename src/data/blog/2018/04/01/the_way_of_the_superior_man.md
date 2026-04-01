@@ -4,7 +4,9 @@ pubDatetime: 2018-04-01T12:00:00Z
 title:
   'Book Review: "The Way of the Superior Man: A Spiritual Guide to Mastering the
   Challenges of Women, Work, and Sexual Desire", by David Deida'
-description: "Review of David Deida's The Way of the Superior Man. Key takeaways on masculine-feminine polarity in relationships and purpose-driven living."
+description:
+  "Review of David Deida's The Way of the Superior Man. Key takeaways on
+  masculine-feminine polarity in relationships and purpose-driven living."
 tags:
   - books
 ---

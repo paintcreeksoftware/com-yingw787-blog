@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-06-06T12:00:00Z
 title: "Trends in Computing"
-description: "Key trends in low-level compute, storage, and networking that shape the future of enterprise software and startups."
+description:
+  "Key trends in low-level compute, storage, and networking that shape the
+  future of enterprise software and startups."
 tags:
   - software
 ---

@@ -4,7 +4,9 @@ pubDatetime: 2017-12-22T12:00:00Z
 title:
   'Book Review: "Effective Python: 59 Specific Ways to Write Better Python", by
   Brett Slatkin'
-description: "Review of Effective Python by Brett Slatkin -- practical tips on list comprehensions, generators, decorators, and writing Pythonic code."
+description:
+  "Review of Effective Python by Brett Slatkin -- practical tips on list
+  comprehensions, generators, decorators, and writing Pythonic code."
 tags:
   - books
 ---

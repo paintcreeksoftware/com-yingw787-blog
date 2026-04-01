@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-11-23T12:00:00Z
 title: 'Book Review: "Crazy Rich Asians", by Kevin Kwan'
-description: "Review of Kevin Kwan's page-turner exploring wealth, class, and the emotional cost of marrying across social strata in Singapore."
+description:
+  "Review of Kevin Kwan's page-turner exploring wealth, class, and the emotional
+  cost of marrying across social strata in Singapore."
 tags:
   - books
 ---

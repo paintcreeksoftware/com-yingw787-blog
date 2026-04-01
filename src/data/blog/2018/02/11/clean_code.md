@@ -4,7 +4,9 @@ pubDatetime: 2018-02-11T12:00:00Z
 title:
   'Book Review: "Clean Code: A Handbook of Agile Software Craftsmanship", by
   Robert C. Martin'
-description: "Review of Robert C. Martin's Clean Code. Packed with Java-focused best practices on SOLID principles, concurrency, and real-world refactoring."
+description:
+  "Review of Robert C. Martin's Clean Code. Packed with Java-focused best
+  practices on SOLID principles, concurrency, and real-world refactoring."
 tags:
   - books
 ---

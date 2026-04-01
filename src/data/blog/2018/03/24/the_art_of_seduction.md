@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-03-24T12:00:00Z
 title: 'Book Review: "The Art of Seduction", by Robert Greene'
-description: "Review of Robert Greene's The Art of Seduction. Why you shouldn't follow its advice but should still read it for the worldview challenge."
+description:
+  "Review of Robert Greene's The Art of Seduction. Why you shouldn't follow its
+  advice but should still read it for the worldview challenge."
 tags:
   - books
 ---

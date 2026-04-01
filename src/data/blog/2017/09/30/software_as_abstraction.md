@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-09-30T12:00:00Z
 title: "Software as Abstraction"
-description: "Why startups should sell before they code, and how software serves as an abstraction layer rather than the product itself."
+description:
+  "Why startups should sell before they code, and how software serves as an
+  abstraction layer rather than the product itself."
 tags:
   - software
 ---

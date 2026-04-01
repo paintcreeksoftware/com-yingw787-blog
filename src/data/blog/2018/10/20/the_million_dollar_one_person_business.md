@@ -3,7 +3,9 @@ author: Ying Wang
 pubDatetime: 2018-10-20T12:00:00Z
 title:
   'Book Review: "The Million-Dollar One-Person Business", by Elaine Pofeldt'
-description: "A review of Elaine Pofeldt's guide to building a profitable solo business without VC funding, with case studies and resources."
+description:
+  "A review of Elaine Pofeldt's guide to building a profitable solo business
+  without VC funding, with case studies and resources."
 tags:
   - books
 ---

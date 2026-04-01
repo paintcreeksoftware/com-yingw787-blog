@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-10-14T12:00:00Z
 title: 'Book Review: "Deep Work", by Cal Newport'
-description: "A review of Cal Newport's Deep Work on building the ability to focus without distraction and why it matters in the modern economy."
+description:
+  "A review of Cal Newport's Deep Work on building the ability to focus without
+  distraction and why it matters in the modern economy."
 tags:
   - books
 ---

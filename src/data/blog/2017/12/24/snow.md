@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-12-24T12:00:00Z
 title: "Snow"
-description: "A reflective walk through a Michigan snowstorm, rating snow quality and appreciating winter while it lasts."
+description:
+  "A reflective walk through a Michigan snowstorm, rating snow quality and
+  appreciating winter while it lasts."
 tags:
   - others
 ---

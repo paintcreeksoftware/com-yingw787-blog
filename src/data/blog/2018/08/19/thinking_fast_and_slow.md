@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-08-19T12:00:00Z
 title: 'Book Review: "Thinking, Fast and Slow", by Daniel Kahneman'
-description: "A review of Kahneman's Nobel Prize-winning work on System 1 and System 2 thinking and how cognitive biases shape economics."
+description:
+  "A review of Kahneman's Nobel Prize-winning work on System 1 and System 2
+  thinking and how cognitive biases shape economics."
 tags:
   - books
 ---

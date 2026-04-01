@@ -4,7 +4,9 @@ pubDatetime: 2018-06-17T12:00:00Z
 title:
   'Book Review: "The Game: Penetrating the Society of Pickup Artists", by Neil
   Strauss'
-description: "A review of Neil Strauss's The Game, exploring the rise and fall of a pickup artist community and the psychology behind it."
+description:
+  "A review of Neil Strauss's The Game, exploring the rise and fall of a pickup
+  artist community and the psychology behind it."
 tags:
   - books
 ---

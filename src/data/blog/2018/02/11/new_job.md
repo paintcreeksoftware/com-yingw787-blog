@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-02-11T12:00:00Z
 title: "New Job"
-description: "Lessons from a whirlwind month of interviewing, including a Microsoft on-site, and reflections on how the job market changes after your first role."
+description:
+  "Lessons from a whirlwind month of interviewing, including a Microsoft
+  on-site, and reflections on how the job market changes after your first role."
 tags:
   - personal
 ---

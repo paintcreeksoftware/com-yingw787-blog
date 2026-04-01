@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-11-24T12:00:00Z
 title: 'Book Review: "Black Like Me", by John Howard Griffin'
-description: "Review of Black Like Me by John Howard Griffin -- a white man disguises himself as Black in the 1960s South and documents what he finds."
+description:
+  "Review of Black Like Me by John Howard Griffin -- a white man disguises
+  himself as Black in the 1960s South and documents what he finds."
 tags:
   - books
 ---

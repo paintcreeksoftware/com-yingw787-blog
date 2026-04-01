@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-01-20T12:00:00Z
 title: 'Book Review: "Wherever You Go, There You Are", by Jon Kabat-Zinn'
-description: "Review of Jon Kabat-Zinn's guide to mindfulness meditation. A chapterless journey that reads like one long meditation session."
+description:
+  "Review of Jon Kabat-Zinn's guide to mindfulness meditation. A chapterless
+  journey that reads like one long meditation session."
 tags:
   - books
 ---

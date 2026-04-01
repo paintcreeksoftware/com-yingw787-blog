@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-10-23T12:00:00Z
 title: "I got robbed for the fifth time today"
-description: "Lessons learned from being robbed five times, and how each incident led to better security habits and healthier stress management."
+description:
+  "Lessons learned from being robbed five times, and how each incident led to
+  better security habits and healthier stress management."
 tags:
   - personal
 ---

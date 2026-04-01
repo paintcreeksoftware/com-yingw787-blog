@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-09-28T12:00:00Z
 title: "I got some new business cards"
-description: "Designing personal business cards on Vistaprint to build a personal brand, with tips on pricing and future-proof messaging."
+description:
+  "Designing personal business cards on Vistaprint to build a personal brand,
+  with tips on pricing and future-proof messaging."
 tags:
   - personal
 ---

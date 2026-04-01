@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-06-07T12:00:00Z
 title: "Common pitfalls in software development (that I've encountered)"
-description: "Common software pitfalls from real production code: timezone bugs, hardcoded text, auto-saving models, and blurred test boundaries."
+description:
+  "Common software pitfalls from real production code: timezone bugs, hardcoded
+  text, auto-saving models, and blurred test boundaries."
 tags:
   - software
 ---

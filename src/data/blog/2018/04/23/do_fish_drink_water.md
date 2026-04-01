@@ -4,7 +4,9 @@ pubDatetime: 2018-04-23T12:00:00Z
 title:
   'Book Review: "Do Fish Drink Water? Puzzling and Improbable Questions and
   Answers", by Bill McLain'
-description: "Review of Bill McLain's Do Fish Drink Water. A charming trivia collection that doubles as a time capsule of the early internet era."
+description:
+  "Review of Bill McLain's Do Fish Drink Water. A charming trivia collection
+  that doubles as a time capsule of the early internet era."
 tags:
   - books
 ---

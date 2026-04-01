@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-06-16T12:00:00Z
 title: "Workstation, with Pictures"
-description: "Photos of my new Linux workstation setup with a standing desk, dual monitors, and tips for a clutter-free workspace."
+description:
+  "Photos of my new Linux workstation setup with a standing desk, dual monitors,
+  and tips for a clutter-free workspace."
 tags:
   - personal
 ---

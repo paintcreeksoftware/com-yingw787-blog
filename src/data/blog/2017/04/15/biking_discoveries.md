@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-04-15T12:00:00Z
 title: "Biking Discoveries"
-description: "A quick lesson learned about bike grocery panniers, bungee cords, and seat height compatibility."
+description:
+  "A quick lesson learned about bike grocery panniers, bungee cords, and seat
+  height compatibility."
 tags:
   - others
 ---

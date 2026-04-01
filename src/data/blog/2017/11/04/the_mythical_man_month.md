@@ -4,7 +4,9 @@ pubDatetime: 2017-11-04T12:00:00Z
 title:
   'Book Review: "The Mythical Man-Month, 20th Anniversary Edition", by Frederick
   P. Brooks, Jr.'
-description: "Review of The Mythical Man-Month by Fred Brooks -- key takeaways on team size, documentation, and why its advice still applies today."
+description:
+  "Review of The Mythical Man-Month by Fred Brooks -- key takeaways on team
+  size, documentation, and why its advice still applies today."
 tags:
   - books
 ---

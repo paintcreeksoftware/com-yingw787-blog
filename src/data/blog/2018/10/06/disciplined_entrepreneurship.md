@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-10-06T12:00:00Z
 title: 'Book Review: "Disciplined Entrepreneurship", by Bill Aulet'
-description: "A review of Bill Aulet's 24-step startup framework, with practical advice on LTV/COCA ratios and market segmentation."
+description:
+  "A review of Bill Aulet's 24-step startup framework, with practical advice on
+  LTV/COCA ratios and market segmentation."
 tags:
   - books
 ---

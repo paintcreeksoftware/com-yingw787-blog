@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-10-09T12:00:00Z
 title: "I should fail more."
-description: "Reflections on getting rejected by the Recurse Center and why embracing failure is essential for growth as a software engineer."
+description:
+  "Reflections on getting rejected by the Recurse Center and why embracing
+  failure is essential for growth as a software engineer."
 tags:
   - personal
 ---

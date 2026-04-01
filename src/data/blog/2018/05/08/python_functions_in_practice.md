@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-05-08T12:00:00Z
 title: "Python Functions, In Practice"
-description: "Exploring Python's functional programming features in practice, from list comprehensions to decorators, for developers coming from Java or JavaScript."
+description:
+  "Exploring Python's functional programming features in practice, from list
+  comprehensions to decorators, for developers coming from Java or JavaScript."
 tags:
   - featured
   - software

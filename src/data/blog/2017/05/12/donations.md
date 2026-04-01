@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-05-12T12:00:00Z
 title: "Donations"
-description: "Reflections on donating $250 to Planned Parenthood, the American Heart Foundation, and the AFSP, and what giving means."
+description:
+  "Reflections on donating $250 to Planned Parenthood, the American Heart
+  Foundation, and the AFSP, and what giving means."
 tags:
   - others
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-01-07T12:00:00Z
 title: "Gaming Today"
-description: "Why I bought Getting Over It with Bennett Foddy as a personal challenge, and what video games can teach us about testing our limits."
+description:
+  "Why I bought Getting Over It with Bennett Foddy as a personal challenge, and
+  what video games can teach us about testing our limits."
 tags:
   - personal
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-11-23T12:00:00Z
 title: 'Book Review: "Modern Romance", by Aziz Ansari'
-description: "Review of Modern Romance by Aziz Ansari -- a comedic and research-driven look at dating, texting anxiety, and finding love today."
+description:
+  "Review of Modern Romance by Aziz Ansari -- a comedic and research-driven look
+  at dating, texting anxiety, and finding love today."
 tags:
   - books
 ---

@@ -4,7 +4,9 @@ pubDatetime: 2018-12-28T12:00:00Z
 title:
   'Book Review: "Harvard Business Review''s 10 Must Reads: On Emotional
   Intelligence"'
-description: "Review of HBR's essays on emotional intelligence, covering process fairness, pattern recognition, and emotional resilience in leadership."
+description:
+  "Review of HBR's essays on emotional intelligence, covering process fairness,
+  pattern recognition, and emotional resilience in leadership."
 tags:
   - books
 ---

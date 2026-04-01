@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-09-27T12:00:00Z
 title: "Our crash test"
-description: "A middle school crash test project taught me two lasting lessons: there is always room to improve, and you can still lose doing everything right."
+description:
+  "A middle school crash test project taught me two lasting lessons: there is
+  always room to improve, and you can still lose doing everything right."
 tags:
   - others
 ---

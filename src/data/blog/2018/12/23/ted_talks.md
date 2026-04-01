@@ -4,7 +4,9 @@ pubDatetime: 2018-12-23T12:00:00Z
 title:
   'Book Review: "TED Talks: The Official TED Guide to Public Speaking", by Chris
   Anderson'
-description: "Review of Chris Anderson's guide to public speaking, with key lessons on idea-driven talks, audience engagement, and depth over breadth."
+description:
+  "Review of Chris Anderson's guide to public speaking, with key lessons on
+  idea-driven talks, audience engagement, and depth over breadth."
 tags:
   - books
 ---

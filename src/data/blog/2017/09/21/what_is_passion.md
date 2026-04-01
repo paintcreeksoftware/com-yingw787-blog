@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-09-21T12:00:00Z
 title: "What is Passion?"
-description: "A personal take on what passion really means: knowing what to sacrifice because you love something else more."
+description:
+  "A personal take on what passion really means: knowing what to sacrifice
+  because you love something else more."
 tags:
   - others
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-08-01T12:00:00Z
 title: "Moving to Hugo"
-description: "Why I decided to migrate my handcrafted React blog to Hugo for better writing consistency and simpler content management."
+description:
+  "Why I decided to migrate my handcrafted React blog to Hugo for better writing
+  consistency and simpler content management."
 tags:
   - others
 ---

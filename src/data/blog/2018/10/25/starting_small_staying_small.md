@@ -4,7 +4,9 @@ pubDatetime: 2018-10-25T12:00:00Z
 title:
   'Book Review: "Start Small, Stay Small: A Developer''s Guide to Launching a
   Startup", by Rob Walling'
-description: "Review of Rob Walling's practical startup guide for developers, focused on product management and marketing rather than code."
+description:
+  "Review of Rob Walling's practical startup guide for developers, focused on
+  product management and marketing rather than code."
 tags:
   - books
 ---

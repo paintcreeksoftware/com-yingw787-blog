@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-09-25T12:00:00Z
 title: "What's with the order of these blog posts?"
-description: "Figuring out a sustainable blogging schedule by batch-writing posts on weekends while balancing work and life."
+description:
+  "Figuring out a sustainable blogging schedule by batch-writing posts on
+  weekends while balancing work and life."
 tags:
   - others
 ---

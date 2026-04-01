@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-11-15T12:00:00Z
 title: "Books I've Read This Year"
-description: "A tally of 29 books read in 2017, spanning fiction, professional development, and non-fiction across two Ikea bookshelves."
+description:
+  "A tally of 29 books read in 2017, spanning fiction, professional development,
+  and non-fiction across two Ikea bookshelves."
 tags:
   - personal
 ---

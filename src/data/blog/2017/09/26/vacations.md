@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-09-26T12:00:00Z
 title: "Vacations"
-description: "How my view on vacations shifted from seeing them as wasted time to recognizing their value after entering the workforce."
+description:
+  "How my view on vacations shifted from seeing them as wasted time to
+  recognizing their value after entering the workforce."
 tags:
   - others
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-05-20T12:00:00Z
 title: "What I want in a programming language"
-description: "Five key traits I look for in a programming language: concurrency, garbage collection, functional libraries, HTTP support, and simplicity."
+description:
+  "Five key traits I look for in a programming language: concurrency, garbage
+  collection, functional libraries, HTTP support, and simplicity."
 tags:
   - software
 ---

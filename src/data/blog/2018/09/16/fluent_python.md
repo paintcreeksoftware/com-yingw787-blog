@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-09-16T12:00:00Z
 title: 'Book Review: "Fluent Python", by Luciano Ramalho'
-description: "A review of Fluent Python by Luciano Ramalho, covering asyncio, metaprogramming, and deepening your Python expertise."
+description:
+  "A review of Fluent Python by Luciano Ramalho, covering asyncio,
+  metaprogramming, and deepening your Python expertise."
 tags:
   - books
 ---

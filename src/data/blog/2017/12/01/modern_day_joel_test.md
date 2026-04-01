@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-12-01T12:00:00Z
 title: "The Joel Test, Updated"
-description: "An updated version of the classic Joel Test for 2017 -- modern questions to evaluate a software engineering team's practices."
+description:
+  "An updated version of the classic Joel Test for 2017 -- modern questions to
+  evaluate a software engineering team's practices."
 tags:
   - software
 ---
