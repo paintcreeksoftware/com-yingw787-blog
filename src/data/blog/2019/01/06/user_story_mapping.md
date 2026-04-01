@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2019-01-06T12:00:00Z
 title: 'Book Review: "User Story Mapping" by Jeff Patton'
-description: "Review of User Story Mapping by Jeff Patton, with key insights on shared understanding, iterative delivery, and doing Agile right."
+description:
+  "Review of User Story Mapping by Jeff Patton, with key insights on shared
+  understanding, iterative delivery, and doing Agile right."
 tags:
   - books
 ---
@@ -50,10 +52,9 @@ development ensures the organization keeps its eye on the ball and how _all_ the
 features combine to create the user experience.
 
 At the end of the day, it's about \*structuring your organization so that
-**_everybody cares_** about the customer\* -- also called [Conway's
-Law](https://en.wikipedia.org/wiki/Conway%27s_law), or "don't hate the player,
-hate the game". I learned a lot from this book (and a lot more stuff I didn't
-cover, like the specifics of building story maps and opportunity maps). If
-you're interested in bettering your Agile process, you should definitely buy
-[Jeff's
-book](https://smile.amazon.com/User-Story-Mapping-Discover-Product/dp/1491904909?sa-no-redirect=1).
+**_everybody cares_** about the customer\* -- also called
+[Conway's Law](https://en.wikipedia.org/wiki/Conway%27s_law), or "don't hate the
+player, hate the game". I learned a lot from this book (and a lot more stuff I
+didn't cover, like the specifics of building story maps and opportunity maps).
+If you're interested in bettering your Agile process, you should definitely buy
+[Jeff's book](https://smile.amazon.com/User-Story-Mapping-Discover-Product/dp/1491904909?sa-no-redirect=1).

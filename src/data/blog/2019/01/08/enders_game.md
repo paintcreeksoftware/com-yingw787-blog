@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2019-01-08T12:00:00Z
 title: 'Book Review: "Ender''s Game" by Orson Scott Card'
-description: "Review of Orson Scott Card's Ender's Game. A brilliant child soldier, the ethics of total war, and leadership under impossible pressure."
+description:
+  "Review of Orson Scott Card's Ender's Game. A brilliant child soldier, the
+  ethics of total war, and leadership under impossible pressure."
 tags:
   - books
 ---
@@ -14,8 +16,8 @@ tags:
 >
 > Ender's despair after killing Bonzo Madrid
 
-As a referenced text in the [Marine Commandant's Professional Reading
-List](https://www.marines.mil/News/Messages/Messages-Display/Article/1184470/revision-of-the-commandants-professional-reading-list/),
+As a referenced text in the
+[Marine Commandant's Professional Reading List](https://www.marines.mil/News/Messages/Messages-Display/Article/1184470/revision-of-the-commandants-professional-reading-list/),
 it's ironic how the central premise of "Ender's Game" is how Ender _doesn't_
 want to hurt anybody. Again and again, after his countless enemies lie dead at
 his feet, Ender always wonders why they chose to attack in the first place.
