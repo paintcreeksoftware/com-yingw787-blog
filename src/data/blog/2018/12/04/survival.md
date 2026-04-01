@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-12-04T00:00:00Z
+pubDatetime: 2018-12-04T12:00:00Z
 title: "Book Review: \"FM 21-76 Survival\", by U.S. Army"
 description: "Maybe it was just coincidence that besides \"Crazy Rich Asians\", the other three books I read during Thanksgiving break comprised of the Holocaust, cancer, and Machiavelli."
 tags:

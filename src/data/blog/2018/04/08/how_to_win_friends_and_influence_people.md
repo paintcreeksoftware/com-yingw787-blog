@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-04-08T00:00:00Z
+pubDatetime: 2018-04-08T12:00:00Z
 title: "Book Review: \"How to Win Friends and Influence People: The Only Book You Need to Lead You to Success\", by Dale Carnegie"
 description: "> Do unto others as you would have them do to you. > > Luke 6:31"
 tags:

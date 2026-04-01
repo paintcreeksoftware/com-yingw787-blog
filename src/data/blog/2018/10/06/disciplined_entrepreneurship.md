@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-10-06T00:00:00Z
+pubDatetime: 2018-10-06T12:00:00Z
 title: 'Book Review: "Disciplined Entrepreneurship", by Bill Aulet'
 description: 'Book Review: "Disciplined Entrepreneurship", by Bill Aulet'
 tags:

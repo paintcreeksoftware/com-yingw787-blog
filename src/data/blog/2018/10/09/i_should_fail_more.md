@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-10-09T00:00:00Z
+pubDatetime: 2018-10-09T12:00:00Z
 title: "I should fail more."
 description: Yesterday, I got rejected by the Recurse Center.
 tags:

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-08-01T00:00:00Z
+pubDatetime: 2017-08-01T12:00:00Z
 title: "Moving to Hugo"
 description: Well, it's been quite some time since I last posted here. I've found that my velocity in learning new things over these past few weeks has decreased rather dramatically.
 tags:

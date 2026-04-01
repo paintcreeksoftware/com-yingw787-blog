@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-05-08T00:00:00Z
+pubDatetime: 2018-05-08T12:00:00Z
 title: "Python Functions, In Practice"
 description: I have used Python for the past one and a half years. I can tell you that Python is not weird, or wonderful, but rather weirdly wonderful.
 tags:

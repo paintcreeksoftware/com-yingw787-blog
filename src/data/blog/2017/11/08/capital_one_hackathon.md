@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-11-08T00:00:00Z
+pubDatetime: 2017-11-08T12:00:00Z
 title: "The Capital One Hackathon, Part II"
 description: "Here's the post-mortem that we did together as a team:"
 tags:

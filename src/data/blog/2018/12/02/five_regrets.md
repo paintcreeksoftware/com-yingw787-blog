@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-12-02T00:00:00Z
+pubDatetime: 2018-12-02T12:00:00Z
 title: "Regret"
 description: "> The hard part isn't making the decision. It's living with it."
 tags:

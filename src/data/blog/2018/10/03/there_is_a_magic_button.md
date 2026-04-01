@@ -1,6 +1,6 @@
 ---
 author: Jordan Liu
-pubDatetime: 2018-10-03T00:00:00Z
+pubDatetime: 2018-10-03T12:00:00Z
 title: "There is a Magic Button"
 description: This is a guest post by my friend Jordan Liu. Check out his blog for more great content.
 tags:

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-05-20T00:00:00Z
+pubDatetime: 2018-05-20T12:00:00Z
 title: "Book Review: \"Walden\", by Henry David Thoreau"
 description: "> I didn't know we had quarreled. > > Henry David Thoreau, asked on his deathbed whether he had made his peace with God"
 tags:

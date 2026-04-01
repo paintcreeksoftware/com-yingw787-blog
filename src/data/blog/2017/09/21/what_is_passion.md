@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-09-21T00:00:00Z
+pubDatetime: 2017-09-21T12:00:00Z
 title: "What is Passion?"
 description: Recently, I was thinking about an event some years ago. The topic of the event was a question and answer session for prospective college students.
 tags:

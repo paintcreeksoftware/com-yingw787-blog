@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-09-28T00:00:00Z
+pubDatetime: 2018-09-28T12:00:00Z
 title: "Sandcastles"
 description: I came across a meditation practice that I've been thinking about for some time that I've found very useful in thinking about life.
 tags:

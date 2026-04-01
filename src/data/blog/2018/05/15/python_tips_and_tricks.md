@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-05-15T00:00:00Z
+pubDatetime: 2018-05-15T12:00:00Z
 title: "Python Tips and Tricks"
 description: "Over the past two years, I learned a good deal about what makes professional software engineering \"professional\"."
 tags:

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-10-14T00:00:00Z
+pubDatetime: 2018-10-14T12:00:00Z
 title: "I found a community!"
 description: Last Friday I went to a writer's meetup, and I think I found my social group. I didn't really know what I expected coming in.
 tags:

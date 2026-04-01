@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-04-01T00:00:00Z
+pubDatetime: 2018-04-01T12:00:00Z
 title: "Book Review: \"The Way of the Superior Man: A Spiritual Guide to Mastering the Challenges of Women, Work, and Sexual Desire\", by David Deida"
 description: This is another one of the books recommended on Stephen Nash's website. In fact, this is the first book recommended, in that if you could only read one book from his list, this would be the one.
 tags:

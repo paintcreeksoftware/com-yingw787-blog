@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-11-04T00:00:00Z
+pubDatetime: 2017-11-04T12:00:00Z
 title: "Book Review: \"The Mythical Man-Month, 20th Anniversary Edition\", by Frederick P. Brooks, Jr."
 description: "I finished reading \"The Mythical Man-Month, 20th Anniversary Edition\", by Fred Brooks."
 tags:

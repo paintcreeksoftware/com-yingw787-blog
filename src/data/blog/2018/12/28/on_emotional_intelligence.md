@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-12-28T00:00:00Z
+pubDatetime: 2018-12-28T12:00:00Z
 title: "Book Review: \"Harvard Business Review's 10 Must Reads: On Emotional Intelligence\""
 description: This collection of essays published in the Harvard Business Review describes the importance of emotional intelligence and how it impacts businesses financially, legally, and in other ways.
 tags:

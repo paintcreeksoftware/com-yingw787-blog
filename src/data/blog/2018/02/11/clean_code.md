@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-02-11T00:00:00Z
+pubDatetime: 2018-02-11T12:00:00Z
 title: "Book Review: \"Clean Code: A Handbook of Agile Software Craftsmanship\", by Robert C. Martin"
 description: "> Writing clean code is what you must do in order to call yourself a professional."
 tags:

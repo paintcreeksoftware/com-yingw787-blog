@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-11-18T00:00:00Z
+pubDatetime: 2017-11-18T12:00:00Z
 title: "Book Review: \"Hit Refresh: The Quest to Rediscover Microsoft's Soul and Imagine a Better Future for Everyone\", by Satya Nadella"
 description: "> Richard didn't give me an engineering problem to solve on the whiteboard or a complex coding scenario to talk through."
 tags:

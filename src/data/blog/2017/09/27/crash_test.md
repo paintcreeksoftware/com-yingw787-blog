@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-09-27T00:00:00Z
+pubDatetime: 2017-09-27T12:00:00Z
 title: "Our crash test"
 description: When I was in middle school, our class went over to the high school machine shop for a field trip and some exploratory exercises.
 tags:

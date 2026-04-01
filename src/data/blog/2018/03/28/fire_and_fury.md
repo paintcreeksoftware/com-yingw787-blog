@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-03-28T00:00:00Z
+pubDatetime: 2018-03-28T12:00:00Z
 title: "Book Review: \"Fire and Fury: Inside the Trump White House\", by Michael Wolff"
 description: "> \"You can't make this shit up.\" > > Sean Spicer, \"on an hourly basis\""
 tags:

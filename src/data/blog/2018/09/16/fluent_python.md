@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-09-16T00:00:00Z
+pubDatetime: 2018-09-16T12:00:00Z
 title: "Book Review: \"Fluent Python\", by Luciano Ramalho"
 description: It took me about four months or so in order to read this book from cover to cover.
 tags:

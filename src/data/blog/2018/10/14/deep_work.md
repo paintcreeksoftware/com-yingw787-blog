@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-10-14T00:00:00Z
+pubDatetime: 2018-10-14T12:00:00Z
 title: "Book Review: \"Deep Work\", by Cal Newport"
 description: "> \"I'll live the focused life, because it's the best kind there is.\" > > Winifred Callagher"
 tags:

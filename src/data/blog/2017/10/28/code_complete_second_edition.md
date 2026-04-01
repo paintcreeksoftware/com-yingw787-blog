@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-10-28T00:00:00Z
+pubDatetime: 2017-10-28T12:00:00Z
 title: "Book Review: \"Code Complete, Second Edition\", by Steve McConnell"
 description: "Finally! I finally completed Code Complete!"
 tags:

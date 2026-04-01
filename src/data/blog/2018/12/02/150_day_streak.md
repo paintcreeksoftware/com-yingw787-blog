@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-12-02T00:00:00Z
+pubDatetime: 2018-12-02T12:00:00Z
 title: "A 150 day meditation streak"
 description: Really proud of myself for this and wanted to share. I also purchased a lifetime membership for Calm during their Black Friday sale for $149.99, only the second time I've purchased a lifetime membe...
 tags:

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-01-20T00:00:00Z
+pubDatetime: 2018-01-20T12:00:00Z
 title: "Book Review: \"Wherever You Go, There You Are\", by Jon Kabat-Zinn"
 description: Over the past two weeks, I've been reading about meditation and mindfulness practice.
 tags:

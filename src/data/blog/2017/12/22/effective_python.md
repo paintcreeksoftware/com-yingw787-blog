@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-12-22T00:00:00Z
+pubDatetime: 2017-12-22T12:00:00Z
 title: "Book Review: \"Effective Python: 59 Specific Ways to Write Better Python\", by Brett Slatkin"
 description: This book is definitely geared towards intermediate Python developers, or those with a basic understanding of Python.
 tags:

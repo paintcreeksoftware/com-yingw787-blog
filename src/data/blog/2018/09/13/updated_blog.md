@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-09-13T00:00:00Z
+pubDatetime: 2018-09-13T12:00:00Z
 title: "Updated the blog!"
 description: A few weeks ago, I realized that the latest version of Hugo, the static website generator I use for my blog, as well as hugo-minimo-theme, had some breaking changes.
 tags:

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-11-02T00:00:00Z
+pubDatetime: 2017-11-02T12:00:00Z
 title: "POSIX Compliance and My Life"
 description: A few months ago, I was working in my bash terminal when I noticed my colleague behind me with iTerm2 open and many more fancier colors than what I have.
 tags:

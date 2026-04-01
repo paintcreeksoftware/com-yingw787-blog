@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-06-17T00:00:00Z
+pubDatetime: 2018-06-17T12:00:00Z
 title: "Book Review: \"The Game: Penetrating the Society of Pickup Artists\", by Neil Strauss"
 description: "> Rapport equals trust plus comfort. > > From \"The Game\" (William Murrow / HarperCollinsPublishers, 2005, Page 315), by Neil Strauss"
 tags:

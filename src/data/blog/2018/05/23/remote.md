@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-05-23T00:00:00Z
+pubDatetime: 2018-05-23T12:00:00Z
 title: "Book Review: \"Remote: Office Not Required\", by Jason Fried and David Heinemeier Hansson"
 description: "> For all those sitting in traffic right now. > > Jason Fried's book dedication"
 tags:

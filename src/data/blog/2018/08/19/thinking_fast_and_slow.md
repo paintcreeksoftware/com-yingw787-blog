@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-08-19T00:00:00Z
+pubDatetime: 2018-08-19T12:00:00Z
 title: "Book Review: \"Thinking, Fast and Slow\", by Daniel Kahneman"
 description: "Kahneman earned a Nobel Prize in Economics in 2002, and I say earned after reading his book, \"Thinking, Fast and Slow\"."
 tags:

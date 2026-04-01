@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-09-30T00:00:00Z
+pubDatetime: 2017-09-30T12:00:00Z
 title: "Software as Abstraction"
 description: Way back when, I used to think that a startup was primarily a software-first kind of deal.
 tags:

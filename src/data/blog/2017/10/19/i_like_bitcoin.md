@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-10-19T00:00:00Z
+pubDatetime: 2017-10-19T12:00:00Z
 title: "I like Bitcoin"
 description: This isn't an in-depth overview of Bitcoin or anything. This is just a funny story.
 tags:

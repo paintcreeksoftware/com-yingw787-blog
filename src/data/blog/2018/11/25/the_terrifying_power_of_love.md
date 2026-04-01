@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-11-24T00:00:00Z
+pubDatetime: 2018-11-24T12:00:00Z
 title: "The Terrifying Power of Love"
 description: "> There is no good or evil, there is only power -- and those too weak to seek it."
 tags:

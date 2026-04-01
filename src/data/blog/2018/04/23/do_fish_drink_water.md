@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-04-23T00:00:00Z
+pubDatetime: 2018-04-23T12:00:00Z
 title: "Book Review: \"Do Fish Drink Water? Puzzling and Improbable Questions and Answers\", by Bill McLain"
 description: Before there was Google, there was Bill McLain. Bill was the webmaster of Xerox, and he gained a reputation for answering any question (any question) within 24 hours.
 tags:

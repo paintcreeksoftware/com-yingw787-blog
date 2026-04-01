@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-04-04T00:00:00Z
+pubDatetime: 2018-04-04T12:00:00Z
 title: "Book Review: \"Rework\", by Jason Fried and David Heinemeier Hansson"
 description: I don't think I've ever liked a book as much as this one.
 tags:

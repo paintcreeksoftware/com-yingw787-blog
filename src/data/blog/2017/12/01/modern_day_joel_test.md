@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-12-01T00:00:00Z
+pubDatetime: 2017-12-01T12:00:00Z
 title: "The Joel Test, Updated"
 description: A year ago, I found out that Joel on Software migrated from its original system to a WordPress site, and I read through all the top blog posts for every single role.
 tags:

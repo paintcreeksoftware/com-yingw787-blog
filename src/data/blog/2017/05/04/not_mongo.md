@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-05-04T00:00:00Z
+pubDatetime: 2017-05-04T12:00:00Z
 title: "Please, not mongoDB (or NoSQL)"
 description: "Over the past month, I have discovered that there are three very good reasons why not to use mongoDB (or really, any other type of NoSQL backing):"
 tags:

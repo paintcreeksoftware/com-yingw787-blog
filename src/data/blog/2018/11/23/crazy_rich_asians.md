@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-11-23T00:00:00Z
+pubDatetime: 2018-11-23T12:00:00Z
 title: "Book Review: \"Crazy Rich Asians\", by Kevin Kwan"
 description: "> I'm sorry, but I've had enough. I've had enough of being around all these crazy rich Asians, all these people whose lives revolve around making money, spending money, flaunting money, comparing m..."
 tags:

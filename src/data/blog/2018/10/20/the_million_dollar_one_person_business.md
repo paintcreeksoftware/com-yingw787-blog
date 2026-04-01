@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-10-20T00:00:00Z
+pubDatetime: 2018-10-20T12:00:00Z
 title: "Book Review: \"The Million-Dollar One-Person Business\", by Elaine Pofeldt"
 description: This book is a great introduction to the world of small, lifestyle-focused companies.
 tags:

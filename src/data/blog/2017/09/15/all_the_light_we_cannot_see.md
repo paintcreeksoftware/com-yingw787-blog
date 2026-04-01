@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-09-15T00:00:00Z
+pubDatetime: 2017-09-15T12:00:00Z
 title: "Book review: \"All the Light We Cannot See\", by Anthony Doerr"
 description: I've been trying to adjust my diet of books recently from totally non-fiction and work related to a mixture of non-fiction and fiction.
 tags:

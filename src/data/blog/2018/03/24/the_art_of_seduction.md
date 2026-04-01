@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-03-24T00:00:00Z
+pubDatetime: 2018-03-24T12:00:00Z
 title: "Book Review: \"The Art of Seduction\", by Robert Greene"
 description: This book originally popped up as I was searching for good books to read about dating.
 tags:

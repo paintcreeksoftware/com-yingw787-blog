@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-09-12T00:00:00Z
+pubDatetime: 2017-09-12T12:00:00Z
 title: "Welcome Hugo!"
 description: Porting to Hugo is successful — some things still need work, but it's functional and a good place to write.
 tags:

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-10-14T00:00:00Z
+pubDatetime: 2018-10-14T12:00:00Z
 title: "A New Milestone: 100 day meditation streak"
 description: screenshot
 tags:

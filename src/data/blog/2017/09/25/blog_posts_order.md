@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-09-25T00:00:00Z
+pubDatetime: 2017-09-25T12:00:00Z
 title: "What's with the order of these blog posts?"
 description: So I made next Saturday's book review available on the live site just now. It's because I read through this book in one day, and I couldn't afford to wait until Saturday to write it (I just don't h...
 tags:

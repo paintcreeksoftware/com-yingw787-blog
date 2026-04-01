@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-01-01T00:00:00Z
+pubDatetime: 2018-01-01T12:00:00Z
 title: "New Year's Resolutions"
 description: "Happy New Year everybody! I just watched the ball drop from the comfort of my parent's living room."
 tags:

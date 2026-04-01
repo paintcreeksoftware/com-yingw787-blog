@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-05-23T00:00:00Z
+pubDatetime: 2018-05-23T12:00:00Z
 title: "\"Calm on iOS\": 256 sessions in"
 description: "256 daily meditations with Calm — over the course of about a year."
 tags:

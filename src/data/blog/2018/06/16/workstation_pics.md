@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-06-16T00:00:00Z
+pubDatetime: 2018-06-16T12:00:00Z
 title: "Workstation, with Pictures"
 description: "I promised in a prior post that I'd have a picture (or two) to show you guys. Without further ado:"
 tags:

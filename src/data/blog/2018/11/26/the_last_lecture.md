@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-11-26T00:00:00Z
+pubDatetime: 2018-11-26T12:00:00Z
 title: "Book Review: \"The Last Lecture\", by Randy Pausch"
 description: Pausch, a professor of computer science at Carnegie Mellon, says goodbye to his family in this book, while giving the rest of us some parting thoughts on how to live a fulfilling life.
 tags:

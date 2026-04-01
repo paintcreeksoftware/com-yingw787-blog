@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-03-18T00:00:00Z
+pubDatetime: 2018-03-18T12:00:00Z
 title: "Book Review: \"A Tour of C++\", by Bjarne Stroustrup"
 description: At my new company, our core software is all written in C++. Much of this is due to performance concerns, and because CUDA, the NVIDIA GPU programming platform, primarily interfaces through C++.
 tags:

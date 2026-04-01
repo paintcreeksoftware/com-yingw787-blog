@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-12-25T00:00:00Z
+pubDatetime: 2017-12-25T12:00:00Z
 title: "Book Review: \"Code: The Hidden Languages of Computer Hardware and Software\", by Charles Petzold"
 description: "> \"I also hope that you might recognize the computer to be one of the crowning achievements of twentieth century technology and appreciate it as a beautiful thing in itself without metaphors and si..."
 tags:

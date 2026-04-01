@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-06-23T00:00:00Z
+pubDatetime: 2018-06-23T12:00:00Z
 title: "My (Hypothetical) Manager README"
 description: "Disclamer**: I am not a manager. I am a software engineer, and I am in no hurry to be a manager."
 tags:
@@ -25,7 +25,7 @@ without discrete corrections.
 
 ---
 
-## Hi, I'm Ying!
+## Hi, I'm Ying
 
 Welcome to $COMPANY! If you're here, it means I'm happy to work alongside you.
 This document is to help you understand me and accelerate our budding work

@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-06-06T00:00:00Z
+pubDatetime: 2018-06-06T12:00:00Z
 title: "Trends in Computing"
 description: Since I work at an enterprise computing company, and because I have my own interests in starting a software company, I've been paying attention to general trends in computing I find actionable or o...
 tags:

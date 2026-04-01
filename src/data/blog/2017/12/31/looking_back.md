@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-12-31T00:00:00Z
+pubDatetime: 2017-12-31T12:00:00Z
 title: "Looking Back at 2017"
 description: This has been quite the year, in terms of milestones and the stage of life I am currently at.
 tags:

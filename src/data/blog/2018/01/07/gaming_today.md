@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-01-07T00:00:00Z
+pubDatetime: 2018-01-07T12:00:00Z
 title: "Gaming Today"
 description: "> To live is to suffer. To survive is to find meaning in the suffering."
 tags:

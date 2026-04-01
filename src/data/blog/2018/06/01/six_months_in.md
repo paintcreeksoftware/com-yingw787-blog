@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-06-01T00:00:00Z
+pubDatetime: 2018-06-01T12:00:00Z
 title: "Six Months In"
 description: I definitely cannot believe that that it's June. It feels like I just started my current job and I'm still afraid of pollen.
 tags:

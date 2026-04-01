@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-12-24T00:00:00Z
+pubDatetime: 2017-12-24T12:00:00Z
 title: "Snow"
 description: Today I went outside and walked around in the snow while it was snowing. Hard to believe that it's been two years since it seriously snowed in my part of Michigan.
 tags:

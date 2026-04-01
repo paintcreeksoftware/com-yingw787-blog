@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-11-24T00:00:00Z
+pubDatetime: 2017-11-24T12:00:00Z
 title: "Book Review: \"Black Like Me\", by John Howard Griffin"
 description: "> I am annoyed by those who love mankind but are cruel and discourteous to people."
 tags:

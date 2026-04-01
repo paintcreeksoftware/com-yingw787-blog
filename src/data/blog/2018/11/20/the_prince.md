@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2018-11-20T00:00:00Z
+pubDatetime: 2018-11-20T12:00:00Z
 title: "Book Review: \"The Prince\", by Niccolo Machiavelli"
 description: "> Real power is, I don't even want to use the word: Fear. > > Donald Trump"
 tags:

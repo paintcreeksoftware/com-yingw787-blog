@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2017-11-07T00:00:00Z
+pubDatetime: 2017-11-07T12:00:00Z
 title: "The Capital One Hackathon, Part I"
 description: This past weekend, I participated in a hackathon sponsored by Capital One with my co-workers Yuan Chen and Dwipam Katariya.
 tags:
