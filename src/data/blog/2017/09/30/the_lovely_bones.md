@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-09-30T12:00:00Z
-title: "Book Review: \"The Lovely Bones\", by Alice Sebold"
-description: "> \"These were the lovely bones that had grown around my absence...and I began to see things in a way that let me hold the world without me in it.\" > > From \"The Lovely Bones\" (Little, Brown and Com..."
+title: 'Book Review: "The Lovely Bones", by Alice Sebold'
+description: "Review of Alice Sebold's The Lovely Bones. A murdered girl watches from Heaven as her family navigates grief, loss, and acceptance."
 tags:
   - books
 ---
@@ -42,8 +42,8 @@ is what you wish it to be.
 
 ---
 
-Like this book review? It was inspired by those of [Sam Anderson of the New York
-Times](https://www.nytimes.com/by/sam-anderson).
+Like this book review? It was inspired by those of
+[Sam Anderson of the New York Times](https://www.nytimes.com/by/sam-anderson).
 
 The New York Times book review of "The Lovely Bones" can be found
 [here](http://www.nytimes.com/2002/07/14/books/what-remains.html?mcubz=1).

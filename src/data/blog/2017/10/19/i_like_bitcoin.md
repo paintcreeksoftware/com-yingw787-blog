@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-10-19T12:00:00Z
 title: "I like Bitcoin"
-description: This isn't an in-depth overview of Bitcoin or anything. This is just a funny story.
+description: "A funny story about getting $5 in Bitcoin from Coinbase's CEO and turning it into a 15x return by forgetting about it."
 tags:
   - others
 ---

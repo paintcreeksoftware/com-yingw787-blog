@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-26T12:00:00Z
-title: "Book Review: \"The Five Love Languages: The Secret to Love that Lasts\", by Gary Chapman"
-description: I read this book because I wanted to understand how relationships evolve over time, and how they remain strong.
+title:
+  'Book Review: "The Five Love Languages: The Secret to Love that Lasts", by
+  Gary Chapman'
+description: "Review of Gary Chapman's guide to love languages, with personal quiz results and reflections on building lasting relationships."
 tags:
   - books
 ---

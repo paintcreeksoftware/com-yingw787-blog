@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-30T12:00:00Z
-title: "Book Review: \"Ready Player One\", by Ernest Cline"
-description: "> I created the OASIS because I never felt at home in the real world. I didn't know how to connect with the people there."
+title: 'Book Review: "Ready Player One", by Ernest Cline'
+description: "Review of Ernest Cline's dystopian adventure novel about an Easter egg hunt inside a virtual world, and how the book differs from Spielberg's film."
 tags:
   - books
 ---

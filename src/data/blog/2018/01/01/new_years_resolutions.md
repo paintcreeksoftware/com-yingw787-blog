@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-01-01T12:00:00Z
 title: "New Year's Resolutions"
-description: "Happy New Year everybody! I just watched the ball drop from the comfort of my parent's living room."
+description: "New Year's resolutions for 2018 -- goals for dating, fitness, cooking, and continued growth as a software engineer."
 tags:
   - personal
 ---
@@ -104,12 +104,12 @@ Priority: **Medium**
   science, but I might find research papers to be slightly more dense and obtuse
   than necessary.
 - **Peruse 3 well-known codebases and be able to explain how they work**: I got
-  this idea from reading [this Medium
-  post](https://medium.com/@markpapadakis/interesting-codebases-159fec5a8cc). I
-  think this will be a good use of time. Maybe creating a visualization of
+  this idea from reading
+  [this Medium post](https://medium.com/@markpapadakis/interesting-codebases-159fec5a8cc).
+  I think this will be a good use of time. Maybe creating a visualization of
   TensorFlow, for example, will be useful after reading the codebase for
-  TensorFlow, kind of like [this visualization of how the blockchain
-  works](https://blockchaindemo.io/).
+  TensorFlow, kind of like
+  [this visualization of how the blockchain works](https://blockchaindemo.io/).
 - **Publish a software engineering book on O'Reilly**: Apparently it doesn't
   have to be super thick and long. All it needs to do is to provide something
   new. I think I will be most interested in writing a book on software

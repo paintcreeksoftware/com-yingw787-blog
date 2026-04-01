@@ -1,29 +1,29 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-04T12:00:00Z
-title: "Book Review: \"FM 21-76 Survival\", by U.S. Army"
-description: "Maybe it was just coincidence that besides \"Crazy Rich Asians\", the other three books I read during Thanksgiving break comprised of the Holocaust, cancer, and Machiavelli."
+title: 'Book Review: "FM 21-76 Survival", by U.S. Army'
+description: "Review of the U.S. Army's FM 21-76 survival manual, its practical limitations for civilians, and three actionable takeaways."
 tags:
   - books
 ---
 
-Maybe it was just coincidence that besides ["Crazy Rich
-Asians"](/posts/2018/11/23/crazy_rich_asians), the other three books I read
-during Thanksgiving break comprised of the Holocaust, cancer, and Machiavelli.
-Or maybe I'm a harbinger of toxic negativity (:frowning: which if so I am
-actively trying to change). Regardless, one thing I do like about my personality
-is its utilitarianism. I like to do things that will be useful in some way, and
-I need to see its usefulness before putting my heart into it. I purchased this
-book after the 2016 election, because reasons, and because I thought it would be
-genuinely informative and entertaining.
+Maybe it was just coincidence that besides
+["Crazy Rich Asians"](/posts/2018/11/23/crazy_rich_asians), the other three
+books I read during Thanksgiving break comprised of the Holocaust, cancer, and
+Machiavelli. Or maybe I'm a harbinger of toxic negativity (:frowning: which if
+so I am actively trying to change). Regardless, one thing I do like about my
+personality is its utilitarianism. I like to do things that will be useful in
+some way, and I need to see its usefulness before putting my heart into it. I
+purchased this book after the 2016 election, because reasons, and because I
+thought it would be genuinely informative and entertaining.
 
 After reading it, I'd say it's informative to a degree, but it might be a little
 on the dry side, and maybe a bit outdated and out of context for the average
 civilian. To its credit, the manual does state how important it is to stay calm,
 collected, and focused on the task at hand, keeping in mind your particular
 reason to survive. It doesn't really say anything about why you should survive
-besides that not doing so violates your [Code of
-Conduct](https://en.wikipedia.org/wiki/Code_of_the_United_States_Fighting_Force)
+besides that not doing so violates your
+[Code of Conduct](https://en.wikipedia.org/wiki/Code_of_the_United_States_Fighting_Force)
 (seriously). It doesn't bother with political correctness at all (e.g. Tsetse
 flies, which transmit sleeping sickness, prefer dark-skinned natives to whites),
 and sometimes it doesn't have any good advice (e.g. for a skull fracture, handle
@@ -78,8 +78,8 @@ the occasional disaster you need to evacuate from. The difference between
 survival and evacuation is whether there's a civilization to come back to. The
 best way to combat what I was fearing (societal collapse) is to go on the
 offensive: tackle the threat and eliminate it before it drives you out your
-home. Max Levchin talks about this in [this great article on survivalism I
-found](https://www.newyorker.com/magazine/2017/01/30/doomsday-prep-for-the-super-rich):
+home. Max Levchin talks about this in
+[this great article on survivalism I found](https://www.newyorker.com/magazine/2017/01/30/doomsday-prep-for-the-super-rich):
 
 > One measure of survivalism's spread is that some people are starting to speak
 > out against it. Max Levchin, a found of PayPal and of Affirm, a lending

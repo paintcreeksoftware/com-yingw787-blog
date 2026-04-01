@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-11-02T12:00:00Z
 title: "POSIX Compliance and My Life"
-description: A few months ago, I was working in my bash terminal when I noticed my colleague behind me with iTerm2 open and many more fancier colors than what I have.
+description: "Why switching from bash to fish or zsh broke my scripts, and what I learned about POSIX compliance and shell portability."
 tags:
   - software
 ---
@@ -31,8 +31,7 @@ find out how to avoid this.
 ---
 
 So apparently, there's this thing called POSIX. I Googled it and found this
-[Stack Overflow
-post](https://stackoverflow.com/questions/1780599/i-never-really-understood-what-is-posix)
+[Stack Overflow post](https://stackoverflow.com/questions/1780599/i-never-really-understood-what-is-posix)
 which describes in detail what POSIX is. It's an API. Of course it's an API. As
 far as I can tell, it's meant to increase interoperability between different
 types of \*nix systems, like Linux and macOS. That's why when you go to the

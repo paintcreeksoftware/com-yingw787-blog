@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-05-13T12:00:00Z
 title: "Remaining Todos"
-description: "So far I have listed (publicly and privately) the following remaining todos:"
+description: "An honest audit of my React blog's remaining feature backlog and why most of it will never get built."
 tags:
   - others
 ---

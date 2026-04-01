@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-11-24T12:00:00Z
-title: "Book Review: \"Man's Search For Meaning\", by Viktor E. Frankl"
-description: "> He who has a Why to live for can bear almost any How. > > Friedrich Nietzsche"
+title: 'Book Review: "Man''s Search For Meaning", by Viktor E. Frankl'
+description: "Review of Viktor Frankl's memoir on surviving four Nazi concentration camps and how it shaped his logotherapy approach to finding meaning in life."
 tags:
   - books
 ---

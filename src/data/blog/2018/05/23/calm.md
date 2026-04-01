@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-05-23T12:00:00Z
-title: "\"Calm on iOS\": 256 sessions in"
-description: "256 daily meditations with Calm — over the course of about a year."
+title: '"Calm on iOS": 256 sessions in'
+description: "After 256 daily meditation sessions with the Calm app, here is what worked and how to build lasting mindfulness habits."
 tags:
   - personal
 ---
@@ -21,8 +21,8 @@ every meditation:
 If you told me a year ago that I would have completed my 250th daily meditation
 in one year, I would have not believed you. Then I would ask you how you got in
 my apartment. All jokes aside, I myself find this ridiculously incredible. From
-reading about Calm in [Adrian Rosebrock's blog post about his daily
-routine](https://www.pyimagesearch.com/2017/01/30/a-day-in-the-life-of-a-adrian-rosebrock-computer-vision-researcher-developer-and-entrepreneur/)
+reading about Calm in
+[Adrian Rosebrock's blog post about his daily routine](https://www.pyimagesearch.com/2017/01/30/a-day-in-the-life-of-a-adrian-rosebrock-computer-vision-researcher-developer-and-entrepreneur/)
 to downloading the app and using it during the free trial, to forking out
 _actual dough on an iOS app as the frugal Luddite I am_, to using it most every
 day, has been quite the journey, with _tangible benefits_. I've grown much more

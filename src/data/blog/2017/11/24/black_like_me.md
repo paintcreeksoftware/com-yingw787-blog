@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-11-24T12:00:00Z
-title: "Book Review: \"Black Like Me\", by John Howard Griffin"
-description: "> I am annoyed by those who love mankind but are cruel and discourteous to people."
+title: 'Book Review: "Black Like Me", by John Howard Griffin'
+description: "Review of Black Like Me by John Howard Griffin -- a white man disguises himself as Black in the 1960s South and documents what he finds."
 tags:
   - books
 ---
@@ -101,8 +101,8 @@ There are several haunting quotes in this book. Haunting. Try them on for size:
 > Any kind of family life, any decent standard of living seems impossible from
 > the outset.** (Page 39)
 
-Does this [sound
-familiar](https://www.nytimes.com/2017/09/03/upshot/to-understand-rising-inequality-consider-the-janitors-at-two-top-companies-then-and-now.html?_r=0)?
+Does this
+[sound familiar](https://www.nytimes.com/2017/09/03/upshot/to-understand-rising-inequality-consider-the-janitors-at-two-top-companies-then-and-now.html?_r=0)?
 If not, consider this:
 
 > **White society was offended by any suggestion of injustice. They claimed that

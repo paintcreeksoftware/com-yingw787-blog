@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-05-23T12:00:00Z
-title: "Book Review: \"Remote: Office Not Required\", by Jason Fried and David Heinemeier Hansson"
-description: "> For all those sitting in traffic right now. > > Jason Fried's book dedication"
+title:
+  'Book Review: "Remote: Office Not Required", by Jason Fried and David
+  Heinemeier Hansson'
+description: "Review of Remote by Basecamp's Jason Fried and DHH. A compelling case for remote work with practical arguments for employers and employees."
 tags:
   - books
 ---
@@ -15,27 +17,27 @@ tags:
 that there's no better time to have remote working be a part of your business
 model.
 
-I think this book is very similar to "Rework", which I [reviewed and deeply
-enjoyed earlier this year](/posts/2018/04/04/rework). Large fonts, large
-margins, helpful graphics, and bite-size lessons hammer home the point the
-authors make and encourage you to finish and re-read. I feel safe to say I'd
-recommend any book these guys put out.
+I think this book is very similar to "Rework", which I
+[reviewed and deeply enjoyed earlier this year](/posts/2018/04/04/rework). Large
+fonts, large margins, helpful graphics, and bite-size lessons hammer home the
+point the authors make and encourage you to finish and re-read. I feel safe to
+say I'd recommend any book these guys put out.
 
 Some arguments "Remote" make that I really like include:
 
 - Your software engineers will find more bugs, especially if they work in
   different countries and timezones. If you used Python 2 and forgot to execute
-  `from __future__ import unicode_literals`, or if you forgot to `import
-  tzlocal` and save your datetimes as ISO-8601 format _without a timezone_, or
-  if you had some front-end validation logic that only checked for ten-digit
-  phone numbers, you may gotten away with it if your users were only local to
-  your region -- until you tried to scale your business model to another country
-  and found your codebase lagging. If you have employees in a predominantly
-  non-English-speaking country, they may have caught this for you, because it's
-  native for them. You're inherently future-proofing your application because
-  you're developing a product natural to your future customers. For more
-  examples, check out this [great list of falsehoods programmers
-  believe](https://github.com/kdeldycke/awesome-falsehood).
+  `from __future__ import unicode_literals`, or if you forgot to
+  `import tzlocal` and save your datetimes as ISO-8601 format _without a
+  timezone_, or if you had some front-end validation logic that only checked for
+  ten-digit phone numbers, you may gotten away with it if your users were only
+  local to your region -- until you tried to scale your business model to
+  another country and found your codebase lagging. If you have employees in a
+  predominantly non-English-speaking country, they may have caught this for you,
+  because it's native for them. You're inherently future-proofing your
+  application because you're developing a product natural to your future
+  customers. For more examples, check out this
+  [great list of falsehoods programmers believe](https://github.com/kdeldycke/awesome-falsehood).
 
 - Important communications would be written down and communicated in a
   persistent way. I would bet money that one reason so many companies use

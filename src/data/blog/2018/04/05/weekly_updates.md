@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-04-05T12:00:00Z
 title: "Weekly Updates"
-description: "Weekly Updates"
+description: "Starting a weekly self-improvement tracking habit covering reading, meditation, exercise, and productivity on my blog's one-year anniversary."
 tags:
   - personal
 ---
@@ -34,8 +34,8 @@ $$ 0.99^{365} = 0.03 $$
 
 I want that 1%.
 
-Also, this is my one year anniversary on this blog. [This was my first
-post](/posts/2017/04/05/first_post). Damn.
+Also, this is my one year anniversary on this blog.
+[This was my first post](/posts/2017/04/05/first_post). Damn.
 
 **(Correction on 2018/04/06)**: A prior version of this post had zeroes as
 results for the above equations. These have been corrected.

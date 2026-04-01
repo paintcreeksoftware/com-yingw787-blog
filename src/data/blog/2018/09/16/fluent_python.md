@@ -1,16 +1,17 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-09-16T12:00:00Z
-title: "Book Review: \"Fluent Python\", by Luciano Ramalho"
-description: It took me about four months or so in order to read this book from cover to cover.
+title: 'Book Review: "Fluent Python", by Luciano Ramalho'
+description: "A review of Fluent Python by Luciano Ramalho, covering asyncio, metaprogramming, and deepening your Python expertise."
 tags:
   - books
 ---
 
 It took me about four months or so in order to read this book from cover to
-cover. If you may recall my blog post on [python functions in
-practice](/posts/2018/05/08/python_functions_in_practice) referenced this book.
-So I don't know if I can give a holistic overview of how this book turned out.
+cover. If you may recall my blog post on
+[python functions in practice](/posts/2018/05/08/python_functions_in_practice)
+referenced this book. So I don't know if I can give a holistic overview of how
+this book turned out.
 
 I really wanted to expand my horizons and deepen my understanding of Python by
 reading this book, and I think it scored very well there. A lot of the concepts

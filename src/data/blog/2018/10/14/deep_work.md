@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-10-14T12:00:00Z
-title: "Book Review: \"Deep Work\", by Cal Newport"
-description: "> \"I'll live the focused life, because it's the best kind there is.\" > > Winifred Callagher"
+title: 'Book Review: "Deep Work", by Cal Newport'
+description: "A review of Cal Newport's Deep Work on building the ability to focus without distraction and why it matters in the modern economy."
 tags:
   - books
 ---
@@ -83,8 +83,8 @@ The three big takeaways I got from "Deep Work" would be:
   Otherwise, using your direct attention reserves will interfere with your
   ability to concentrate during your deep work sessions. In addition, problems
   can be tackled both from the conscious and unconscious minds, and different
-  perspectives enhance the understanding of a problem (see [Unconscious thought
-  theory](https://en.wikipedia.org/wiki/Unconscious_thought_theory)).
+  perspectives enhance the understanding of a problem (see
+  [Unconscious thought theory](https://en.wikipedia.org/wiki/Unconscious_thought_theory)).
 
 - **Use productive meditation**. In contrast with mindfulness meditation, where
   you physically do nothing and mentally work to do nothing, productive
@@ -95,6 +95,6 @@ The three big takeaways I got from "Deep Work" would be:
 
 This book was a great buy, and I think I like Cal's writing about as much as
 Jason Fried's and David Heinemeier Hansson's. I will look into purchasing that
-first book he wrote, ["So Good They Can't Ignore
-You"](https://www.amazon.com/Good-They-Cant-Ignore-You/dp/1455509124), and look
-forward to the books he will write in the future.
+first book he wrote,
+["So Good They Can't Ignore You"](https://www.amazon.com/Good-They-Cant-Ignore-You/dp/1455509124),
+and look forward to the books he will write in the future.

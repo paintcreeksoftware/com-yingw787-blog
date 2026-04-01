@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-01-20T12:00:00Z
-title: "Book Review: \"Wherever You Go, There You Are\", by Jon Kabat-Zinn"
-description: Over the past two weeks, I've been reading about meditation and mindfulness practice.
+title: 'Book Review: "Wherever You Go, There You Are", by Jon Kabat-Zinn'
+description: "Review of Jon Kabat-Zinn's guide to mindfulness meditation. A chapterless journey that reads like one long meditation session."
 tags:
   - books
 ---
@@ -28,6 +28,6 @@ He's probably just being humble, but this is likely going to be a long journey.
 If you do have questions about mindfulness, this is a pretty good read. I also
 recommend [Calm](https://www.calm.com/), an app you can find in the App Store,
 that has daily meditation practice. I saw Adrian Rosebrock of PyImageSearch
-recommend it in [one of his blog
-posts](https://www.pyimagesearch.com/2017/01/30/a-day-in-the-life-of-a-adrian-rosebrock-computer-vision-researcher-developer-and-entrepreneur/),
+recommend it in
+[one of his blog posts](https://www.pyimagesearch.com/2017/01/30/a-day-in-the-life-of-a-adrian-rosebrock-computer-vision-researcher-developer-and-entrepreneur/),
 and it's been worth the money.

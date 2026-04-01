@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-06-01T12:00:00Z
 title: "Six Months In"
-description: I definitely cannot believe that that it's June. It feels like I just started my current job and I'm still afraid of pollen.
+description: "Mid-year 2018 personal update on career growth, building savings, developing healthy habits, and learning to be an effective individual contributor."
 tags:
   - personal
 ---
@@ -44,10 +44,10 @@ What's cooking?
   or I will begin investing again (either index funds or dividend funds). Or
   both, I don't know.
 
-- I am paying better attention to [the habits that build
-  habits](https://zenhabits.net/habitses/). Without tracking my habits, they
-  fall through. That included going to the gym, cooking every day, and coding
-  every day. So, I bought this app called
+- I am paying better attention to
+  [the habits that build habits](https://zenhabits.net/habitses/). Without
+  tracking my habits, they fall through. That included going to the gym, cooking
+  every day, and coding every day. So, I bought this app called
   [Productive](http://productiveapp.io/), that kind of mirrors what Calm had
   been doing for me. Instead of having a meditation session, you can add in
   different habits, and it will remind you to do them, set alarms, keep streaks,
@@ -60,8 +60,8 @@ What's cooking?
 - I bought a PC at home, and am building out my workstation. It should be
   finished very soon, and I'll complete a writeup about that.
 
-- I am walking. A lot. Arlington is supposedly [the fittest city in
-  America](https://www.washingtonian.com/2018/05/14/arlington-is-the-fittest-city-in-america/),
+- I am walking. A lot. Arlington is supposedly
+  [the fittest city in America](https://www.washingtonian.com/2018/05/14/arlington-is-the-fittest-city-in-america/),
   and you can definitely tell people like running, biking, stand-up
   paddleboarding, and otherwise doing sports. I miss the sunlight. My grandma
   commented on how pasty my skin is, and I'm afraid of losing hair. So the bike

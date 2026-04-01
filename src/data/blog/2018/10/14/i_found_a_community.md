@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-10-14T12:00:00Z
 title: "I found a community!"
-description: Last Friday I went to a writer's meetup, and I think I found my social group. I didn't really know what I expected coming in.
+description: "How joining a writer's meetup in D.C. helped me find a genuine social community outside of work as a software engineer."
 tags:
   - personal
 ---
@@ -55,8 +55,8 @@ It's amazing. Mind-boggling. In the span of one evening I met:
 
 - A Quaker schoolteacher who loves science fiction
 
-- An aspiring technical documentation writer who loves [Arthur
-  Miller](https://en.wikipedia.org/wiki/Arthur_Miller)
+- An aspiring technical documentation writer who loves
+  [Arthur Miller](https://en.wikipedia.org/wiki/Arthur_Miller)
 
 - A Yale graduate who went to Iceland and is looking for her dream job
 

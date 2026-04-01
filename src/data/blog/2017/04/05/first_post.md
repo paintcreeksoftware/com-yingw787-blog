@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-04-05T12:00:00Z
 title: "My first post"
-description: This is my first blog post on my new handcrafted blog.
+description: "Why I built a handcrafted React blog instead of using Hugo or Jekyll, plus the full feature roadmap and tech stack."
 tags:
   - others
 ---

@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-12-29T12:00:00Z
-title: "Book Review: \"The 48 Laws of Power\", by Robert Greene"
-description: "> \"Look again at that dot. That's here."
+title: 'Book Review: "The 48 Laws of Power", by Robert Greene'
+description: "Review of The 48 Laws of Power by Robert Greene -- a brutally honest guide to power dynamics through historical examples."
 tags:
   - books
 ---

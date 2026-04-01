@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-05-08T12:00:00Z
 title: "Python Functions, In Practice"
-description: I have used Python for the past one and a half years. I can tell you that Python is not weird, or wonderful, but rather weirdly wonderful.
+description: "Exploring Python's functional programming features in practice, from list comprehensions to decorators, for developers coming from Java or JavaScript."
 tags:
   - featured
   - software
@@ -24,15 +24,15 @@ easier to test code and assume that the test case matched production use cases.
 Lodash was my gateway drug to learning about immutable data types like
 [Immutable.js](https://facebook.github.io/immutable-js/), functional state
 stores like [Redux](https://redux.js.org/), and full-blown functional
-programming like [Clojure](https://clojure.org/), [Common
-Lisp](http://lisp-lang.org/), and [Elixir](https://elixir-lang.org/). I’m not a
-functional fanatic (yet), but I do love me some stateless backends.
+programming like [Clojure](https://clojure.org/),
+[Common Lisp](http://lisp-lang.org/), and [Elixir](https://elixir-lang.org/).
+I’m not a functional fanatic (yet), but I do love me some stateless backends.
 
 And then there’s Python.
 
 The thing about Python is, _it’s an object-oriented language_. Of course it is.
-Here’s literally the first two sentences of [the Python 3 data model
-reference](https://docs.python.org/3/reference/datamodel.html):
+Here’s literally the first two sentences of
+[the Python 3 data model reference](https://docs.python.org/3/reference/datamodel.html):
 
 > Objects are Python’s abstraction for data. All data in a Python program is
 > represented by objects or by relations between objects.
@@ -52,14 +52,14 @@ x = [
 ]
 ```
 
-It’s a [_list
-comprehension_](https://docs.python.org/3.6/tutorial/datastructures.html#list-comprehensions),
+It’s a
+[_list comprehension_](https://docs.python.org/3.6/tutorial/datastructures.html#list-comprehensions),
 Python’s answer to
 [lambdas](https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions),
-`map()`, `filter()`, and `reduce()` ([not that Python doesn’t have those built
-in](https://docs.python.org/3/library/functions.html)). It definitely does _not_
-look object-oriented. It’s downright functional. Here’s the imperative version
-of the above:
+`map()`, `filter()`, and `reduce()`
+([not that Python doesn’t have those built in](https://docs.python.org/3/library/functions.html)).
+It definitely does _not_ look object-oriented. It’s downright functional. Here’s
+the imperative version of the above:
 
 ```python
 x = []
@@ -89,9 +89,9 @@ application in Python (if you’re _extremely_ careful about your database
 design). You have
 [`functools`](https://docs.python.org/3/library/functools.html). You have
 [`operator`](https://docs.python.org/3/library/operator.html). It’s all there.
-And if it’s not because you’re using Python 2.x, you can use [`from __future__
-import absolute_import`](https://docs.python.org/2/library/__future__.html) and
-then it’s all there.
+And if it’s not because you’re using Python 2.x, you can use
+[`from __future__ import absolute_import`](https://docs.python.org/2/library/__future__.html)
+and then it’s all there.
 
 ---
 
@@ -240,8 +240,8 @@ comprehensive tests. Much more on that in a later post.
 ---
 
 This quirk (or feature) of Python is mostly due to Python’s usefulness-first
-philosophy. Guido’s first bullet point in [his post about Python’s design
-philosophy](http://python-history.blogspot.com/2009/01/pythons-design-philosophy.html)
+philosophy. Guido’s first bullet point in
+[his post about Python’s design philosophy](http://python-history.blogspot.com/2009/01/pythons-design-philosophy.html)
 is “Borrow ideas from elsewhere whenever it makes sense”. As a result of
 functions having all the same privileges as objects, you can apply both
 object-oriented patterns, functional programming patterns, or a mixture of the

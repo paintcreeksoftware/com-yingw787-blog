@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-10-14T12:00:00Z
 title: "A New Milestone: 100 day meditation streak"
-description: screenshot
+description: "Lessons from reaching a 100-day meditation streak, including how morning sessions boost focus and calm during work."
 tags:
   - personal
 ---

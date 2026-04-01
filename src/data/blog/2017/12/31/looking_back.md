@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-12-31T12:00:00Z
 title: "Looking Back at 2017"
-description: This has been quite the year, in terms of milestones and the stage of life I am currently at.
+description: "A year-end reflection on 2017 milestones -- first full year as a software engineer, 36 books read, and $30k saved."
 tags:
   - personal
 ---

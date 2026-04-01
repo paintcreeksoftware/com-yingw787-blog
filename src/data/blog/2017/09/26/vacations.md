@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-09-26T12:00:00Z
 title: "Vacations"
-description: I kinda wish I had more of these. Before, I used to think that vacations were a waste of time, and that I would be able to get ahead of my peers by working through vacations.
+description: "How my view on vacations shifted from seeing them as wasted time to recognizing their value after entering the workforce."
 tags:
   - others
 ---

@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-09T12:00:00Z
-title: "Book Review: \"Leading Snowflakes\", by Oren Ollenbergen"
-description: "I don't think I've reviewed an e-book in a while; last one might be Edmond Lau's \"The Effective Engineer\"."
+title: 'Book Review: "Leading Snowflakes", by Oren Ollenbergen'
+description: "Review of Oren Ollenbergen's guide to engineering management, covering why it's a separate career path that demands active leadership."
 tags:
   - books
 ---
@@ -13,10 +13,10 @@ easily add unstructured annotations, and find the medium easier on the eyes
 after 8 hours or so staring at a computer screen. I wanted to read "Leading
 Snowflakes" because I thought it would give good tips on what good engineering
 management looks like. Oren offers a good number of specific suggestions, which
-overlap with the content on [Software Lead
-Weekly](http://softwareleadweekly.com/), "The Effective Engineer", and others
-touch upon. I thought I would add some heuristics that might roughly map to what
-they are saying:
+overlap with the content on
+[Software Lead Weekly](http://softwareleadweekly.com/), "The Effective
+Engineer", and others touch upon. I thought I would add some heuristics that
+might roughly map to what they are saying:
 
 - **Engineering management is _not_ engineering**. It is its own separate career
   path, let alone a set of tasks to do, and it's impossible to be an engineer

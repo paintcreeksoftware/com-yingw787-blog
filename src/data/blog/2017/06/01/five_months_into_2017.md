@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-06-01T12:00:00Z
 title: "Five months into 2017"
-description: "Before I start, let me just say that I started reading \"Two Scoops of Django\" after doing the introductory Django and Django REST Framework tutorials, and....I am so not ready for Django."
+description: "A mid-year reflection on ambitious goals, lessons about work-life balance, health, and routines as a junior developer."
 tags:
   - others
 ---

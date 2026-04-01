@@ -2,13 +2,13 @@
 author: Jordan Liu
 pubDatetime: 2018-10-03T12:00:00Z
 title: "There is a Magic Button"
-description: This is a guest post by my friend Jordan Liu. Check out his blog for more great content.
+description: "A guest post exploring a thought experiment about eliminating physical attractiveness bias and what it reveals about inequality."
 tags:
   - personal
 ---
 
-This is a guest post by my friend Jordan Liu. Check out [his
-blog](https://blog.jminjie.com/) for more great content.
+This is a guest post by my friend Jordan Liu. Check out
+[his blog](https://blog.jminjie.com/) for more great content.
 
 ---
 

@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-12-02T12:00:00Z
 title: "Regret"
-description: "> The hard part isn't making the decision. It's living with it."
+description: "Confronting regret over wasted time and exploring practical fixes like accountability tools, logotherapy, and better daily tracking."
 tags:
   - personal
 ---
@@ -44,9 +44,9 @@ Some deficiences I've noticed in myself are:
   spend 10 minutes on Reddit, which is really 2 hours on reddit, which is really
   an entire afternoon. With no interrupts at home to break me away from the
   screen, it's easy to spend too much time on my phone doing useless things. I
-  have [Screen
-  Time](https://www.pcmag.com/g00/feature/363837/how-to-use-screen-time-in-apple-s-ios-12?i10c.encReferrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8%3d&i10c.ua=1&i10c.dv=3)
+  have
+  [Screen Time](https://www.pcmag.com/g00/feature/363837/how-to-use-screen-time-in-apple-s-ios-12?i10c.encReferrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8%3d&i10c.ua=1&i10c.dv=3)
   enabled for Safari, but it's not much use since it can (and is) overriden
-  regularly. Maybe a [daily
-  journal](http://calnewport.com/blog/2013/12/21/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/)
+  regularly. Maybe a
+  [daily journal](http://calnewport.com/blog/2013/12/21/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/)
   will help this.

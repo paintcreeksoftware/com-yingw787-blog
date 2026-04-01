@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-11-18T12:00:00Z
-title: "Book Review: \"Hit Refresh: The Quest to Rediscover Microsoft's Soul and Imagine a Better Future for Everyone\", by Satya Nadella"
-description: "> Richard didn't give me an engineering problem to solve on the whiteboard or a complex coding scenario to talk through."
+title:
+  'Book Review: "Hit Refresh: The Quest to Rediscover Microsoft''s Soul and
+  Imagine a Better Future for Everyone", by Satya Nadella'
+description: "Review of Hit Refresh by Satya Nadella -- how empathy and cultural transformation reshaped Microsoft under its third CEO."
 tags:
   - books
 ---
@@ -27,9 +29,9 @@ Satya Nadella, Microsoft's third CEO, had an interesting problem when taking on
 the job: _"Now what?"_ He had this problem because Microsoft's mission as
 defined by Bill Gates and Paul Allen was to place a computer in every household,
 which was a pipe dream back when Microsoft was founded in 1975, and Microsoft
-and others pretty much fulfilled that mission by the time Satya became CEO in
-2014. His book, "Hit Refresh", gives readers insight into his desire to evolve
-Microsoft into a humbler, more empathic company.
+and others pretty much fulfilled that mission by the time Satya became CEO
+in 2014. His book, "Hit Refresh", gives readers insight into his desire to
+evolve Microsoft into a humbler, more empathic company.
 
 Satya introduces this desire early on in his book, talking about his first
 interactions with empathy at Microsoft while interviewing with Richard Tait, and

@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-06-07T12:00:00Z
 title: "Common pitfalls in software development (that I've encountered)"
-description: "I've just finished reading \"The Pragmatic Programmer\" by Andy Hunt and Dave Thomas, and it's probably the best book on software development that I've read so far."
+description: "Common software pitfalls from real production code: timezone bugs, hardcoded text, auto-saving models, and blurred test boundaries."
 tags:
   - software
 ---

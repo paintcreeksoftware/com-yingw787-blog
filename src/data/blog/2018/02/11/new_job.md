@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-02-11T12:00:00Z
 title: "New Job"
-description: I haven't posted much this year at all, and I'm starting to get back into the swing of things.
+description: "Lessons from a whirlwind month of interviewing, including a Microsoft on-site, and reflections on how the job market changes after your first role."
 tags:
   - personal
 ---

@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-08-26T12:00:00Z
 title: "I went skydiving"
-description: and it was an amazing experience.
+description: "My first tandem skydiving experience at Skydive Orange, conquering a lifelong fear of heights, and why you should try it too."
 tags:
   - personal
 ---
@@ -40,11 +40,11 @@ the floor or the wall could be just as devastating as an impact with the ground
 in outdoor skydiving, if not more so because you have an instructor while tandem
 jumping who can help correct for you.
 
-I scheduled a skydiving session at [Skydive
-Orange](http://www.skydiveorange.com/) the weekend before my 24th birthday. I
-thought that was a good enough reason to do something. Since it was 2 hours
-away, and I didn't know what my schedule would be like after going there, I
-decided to book a rental car from Enterprise too.
+I scheduled a skydiving session at
+[Skydive Orange](http://www.skydiveorange.com/) the weekend before my 24th
+birthday. I thought that was a good enough reason to do something. Since it was
+2 hours away, and I didn't know what my schedule would be like after going
+there, I decided to book a rental car from Enterprise too.
 
 ---
 
@@ -88,9 +88,9 @@ parachuters in real life before.
 I asked for directions from a nice lady and I walked into the hangar. It was
 _packed_. There had to have been at several hundred skydivers there. There was a
 Twin Otter, a larger cargo plane of some sort, and a helicopter, just non-stop
-ferrying people to the air and coming back down. I discovered that the [Big O
-Boogie 2018](http://www.skydiveorange.com/event/big-o-boogie-2/) was going on,
-so there was an abnormal amount of activity.
+ferrying people to the air and coming back down. I discovered that the
+[Big O Boogie 2018](http://www.skydiveorange.com/event/big-o-boogie-2/) was
+going on, so there was an abnormal amount of activity.
 
 I went to the registration site, and had to fill out some paperwork and watch a
 video. I thought the video would cover safety tips, but it was just a legal

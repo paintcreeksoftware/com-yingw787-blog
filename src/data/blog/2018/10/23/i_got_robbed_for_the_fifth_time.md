@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-10-23T12:00:00Z
 title: "I got robbed for the fifth time today"
-description: "Yup. I didn't buy a lock for the gym locker, apparently my wallet \"fell out\", and today I received two notifications from my credit card that I bought a Subway sandwich for $12.01 and got a MetroC..."
+description: "Lessons learned from being robbed five times, and how each incident led to better security habits and healthier stress management."
 tags:
   - personal
 ---

@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-12-11T12:00:00Z
 title: "(Share) The Christmas Story"
-description: Giving to charity is one of my favorite things to do with money. It is certainly more fun than paying rent, paying taxes, and paying parking fees.
+description: "A short reflection on the joy of charitable giving, plus a shared blog post on donating during the holiday season."
 tags:
   - personal
 ---

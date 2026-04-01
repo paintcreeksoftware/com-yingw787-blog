@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-09-27T12:00:00Z
 title: "Our crash test"
-description: When I was in middle school, our class went over to the high school machine shop for a field trip and some exploratory exercises.
+description: "A middle school crash test project taught me two lasting lessons: there is always room to improve, and you can still lose doing everything right."
 tags:
   - others
 ---

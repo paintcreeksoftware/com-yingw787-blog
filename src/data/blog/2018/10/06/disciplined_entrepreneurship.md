@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-10-06T12:00:00Z
 title: 'Book Review: "Disciplined Entrepreneurship", by Bill Aulet'
-description: 'Book Review: "Disciplined Entrepreneurship", by Bill Aulet'
+description: "A review of Bill Aulet's 24-step startup framework, with practical advice on LTV/COCA ratios and market segmentation."
 tags:
   - books
 ---
@@ -11,13 +11,13 @@ tags:
 >
 > Dwight D. Eisenhower
 
-I found this book laying on the shelf at [Amazon Books in
-Georgetown](https://www.amazon.com/amazon-books-georgetown-washington-dc/b?ie=UTF8&node=17750349011),
+I found this book laying on the shelf at
+[Amazon Books in Georgetown](https://www.amazon.com/amazon-books-georgetown-washington-dc/b?ie=UTF8&node=17750349011),
 the first or second time that I've been there. What intrigued me about this book
 was the opinionated 24-step roadmap, which claimed to denote one path to
 entrepreneurial success. The graphics and layout were also pretty attractive
-too, and I think I'm [kind of a sucker for that
-format](/posts/2018/04/04/rework).
+too, and I think I'm
+[kind of a sucker for that format](/posts/2018/04/04/rework).
 
 What surprised me about this book what the checklist-like nature of what each
 step entails doing. I hate remembering to do things that I could otherwise put

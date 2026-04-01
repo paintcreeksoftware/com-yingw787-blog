@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-29T12:00:00Z
-title: "Book Review: \"Educated: A Memoir\", by Tara Westover"
-description: "> Not knowing for certain, but refusing to give way to those who claim certainty, was a privilege I had never allowed myself."
+title: 'Book Review: "Educated: A Memoir", by Tara Westover'
+description: "Review of Tara Westover's memoir about escaping a survivalist family with no formal education to earn a PhD from Cambridge."
 tags:
   - books
 ---

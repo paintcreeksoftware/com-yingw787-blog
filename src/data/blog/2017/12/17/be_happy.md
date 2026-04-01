@@ -1,8 +1,9 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-12-17T12:00:00Z
-title: "Book Review: \"Be Happy: 170 ways to transform your day\", by Patrick Lindsay"
-description: "> Make the most of yourself, for that is all there is of you. > > Ralph Waldo Emerson."
+title:
+  'Book Review: "Be Happy: 170 ways to transform your day", by Patrick Lindsay'
+description: "Review of Be Happy by Patrick Lindsay -- a small book of practical happiness advice that is easy to know but hard to follow."
 tags:
   - books
 ---

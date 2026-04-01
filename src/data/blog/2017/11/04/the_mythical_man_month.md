@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-11-04T12:00:00Z
-title: "Book Review: \"The Mythical Man-Month, 20th Anniversary Edition\", by Frederick P. Brooks, Jr."
-description: "I finished reading \"The Mythical Man-Month, 20th Anniversary Edition\", by Fred Brooks."
+title:
+  'Book Review: "The Mythical Man-Month, 20th Anniversary Edition", by Frederick
+  P. Brooks, Jr.'
+description: "Review of The Mythical Man-Month by Fred Brooks -- key takeaways on team size, documentation, and why its advice still applies today."
 tags:
   - books
 ---
@@ -58,8 +60,8 @@ day-to-day work:
 
 One thing I appreciated about the 20th Anniversary Edition in particular was the
 author's acknowledgements of his own mistakes. For example, on the subject of
-team communication, he eventually accepted [David
-Parna's](https://en.wikipedia.org/wiki/David_Parnas) assertion that
+team communication, he eventually accepted
+[David Parna's](https://en.wikipedia.org/wiki/David_Parnas) assertion that
 information-hiding leads to a better product because of increased reliance and
 development of internal APIs. I have found that to be more or less true in
 practice; it has been much easier for me to bring other developers up to speed

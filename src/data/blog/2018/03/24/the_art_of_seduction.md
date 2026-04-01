@@ -1,20 +1,20 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-03-24T12:00:00Z
-title: "Book Review: \"The Art of Seduction\", by Robert Greene"
-description: This book originally popped up as I was searching for good books to read about dating.
+title: 'Book Review: "The Art of Seduction", by Robert Greene'
+description: "Review of Robert Greene's The Art of Seduction. Why you shouldn't follow its advice but should still read it for the worldview challenge."
 tags:
   - books
 ---
 
 This book originally popped up as I was searching for good books to read about
-dating. [Stephen Nash's blog post about the 10 must read dating books for
-men](http://lifestyle-arts.com/the-10-must-read-books-for-men/) listed "The Art
-of Seduction". I didn't actually get the book in the beginning because I thought
-the cover was too raunchy. Instead, I got the "48 Laws of Power" by the same
-author in the same book series. I [reviewed
-it](/posts/2017/12/29/laws_of_power), and liked it enough to get the original
-book.
+dating.
+[Stephen Nash's blog post about the 10 must read dating books for men](http://lifestyle-arts.com/the-10-must-read-books-for-men/)
+listed "The Art of Seduction". I didn't actually get the book in the beginning
+because I thought the cover was too raunchy. Instead, I got the "48 Laws of
+Power" by the same author in the same book series. I
+[reviewed it](/posts/2017/12/29/laws_of_power), and liked it enough to get the
+original book.
 
 The most interesting thing I would say about this book is don't take the advice
 within it, but still read it. That sounds counterintuitive, and most likely is.
@@ -68,8 +68,8 @@ presets:
   very much artistic, and not technical. Calligraphy, music, poetry, and dance
   are all activities designed to seduce the mind, and with it the person. I
   don't know if I agree with the boldness of the message, but I can definitely
-  appreciate it. It makes enough sense, at least from a [Maslow's Hierarchy of
-  Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
+  appreciate it. It makes enough sense, at least from a
+  [Maslow's Hierarchy of Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
   perspective. I don't think any technical skill can match an equivalent
   artistic skill in its ability to provide for those higher needs. Those higher
   needs are what partners look for.

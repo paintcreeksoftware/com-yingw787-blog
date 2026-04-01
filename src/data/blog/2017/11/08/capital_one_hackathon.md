@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-11-08T12:00:00Z
 title: "The Capital One Hackathon, Part II"
-description: "Here's the post-mortem that we did together as a team:"
+description: "Post-mortem of our Capital One hackathon experience -- what went well, what went wrong, and lessons for future team hackathons."
 tags:
   - software
 ---

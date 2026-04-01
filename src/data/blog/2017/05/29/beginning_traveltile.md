@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-05-29T12:00:00Z
 title: "Beginning Traveltile"
-description: "So I'm redoing a project I tried to do last year but kinda failed at: Traveltile."
+description: "Kicking off Traveltile, a travel planning app for budget travelers, with React, Django, and Hugo."
 tags:
   - others
 ---
@@ -55,5 +55,5 @@ ideas that I want to pull off this year in addition to other coding stuff. A
 month seems optimistic but something that I should target if I want to go
 places.
 
-If you want to check the status of this application, you should check out [the
-landing page](https://traveltile.yingw787.com) and go from there.
+If you want to check the status of this application, you should check out
+[the landing page](https://traveltile.yingw787.com) and go from there.

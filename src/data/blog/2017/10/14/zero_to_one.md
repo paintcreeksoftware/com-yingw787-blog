@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-10-14T12:00:00Z
-title: "Book Review: \"Zero to One: Notes on Startups, or How to Build the Future\", by Peter Thiel and Blake Masters"
-description: "> \"The most contrarian thing of all is not to oppose the crowd but to think for yourself.\" > > From \"Zero to One: Notes on Startups, or How to Build the Future\" (Crown Business, 2014, Page 22), by..."
+title:
+  'Book Review: "Zero to One: Notes on Startups, or How to Build the Future", by
+  Peter Thiel and Blake Masters'
+description: "Review of Peter Thiel's Zero to One. Why startups should pursue monopolies, think independently, and go from zero to one."
 tags:
   - books
 ---

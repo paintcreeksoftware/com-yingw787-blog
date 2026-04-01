@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-09-12T12:00:00Z
 title: "Welcome Hugo!"
-description: Porting to Hugo is successful — some things still need work, but it's functional and a good place to write.
+description: "The Hugo migration is complete. Rough around the edges but functional, and a much better platform for writing."
 tags:
   - others
 ---

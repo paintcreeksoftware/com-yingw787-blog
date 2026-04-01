@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-09-21T12:00:00Z
 title: "What is Passion?"
-description: Recently, I was thinking about an event some years ago. The topic of the event was a question and answer session for prospective college students.
+description: "A personal take on what passion really means: knowing what to sacrifice because you love something else more."
 tags:
   - others
 ---

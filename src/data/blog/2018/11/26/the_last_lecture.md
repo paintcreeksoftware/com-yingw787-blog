@@ -1,24 +1,24 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-11-26T12:00:00Z
-title: "Book Review: \"The Last Lecture\", by Randy Pausch"
-description: Pausch, a professor of computer science at Carnegie Mellon, says goodbye to his family in this book, while giving the rest of us some parting thoughts on how to live a fulfilling life.
+title: 'Book Review: "The Last Lecture", by Randy Pausch'
+description: "Review of Randy Pausch's farewell book on living fully, creating sharp memories, and embracing positivity in the face of terminal illness."
 tags:
   - books
 ---
 
 Pausch, a professor of computer science at Carnegie Mellon, says goodbye to his
 family in this book, while giving the rest of us some parting thoughts on how to
-live a fulfilling life. The book reminded me a lot of ["Be
-Happy"](/posts/2017/12/17/be_happy), as both are anthologies of short stories.
-Pausch's comes across as more authentic and relatable, since for him it is a
-personal journey. There were a number of takeaways from the book I found
+live a fulfilling life. The book reminded me a lot of
+["Be Happy"](/posts/2017/12/17/be_happy), as both are anthologies of short
+stories. Pausch's comes across as more authentic and relatable, since for him it
+is a personal journey. There were a number of takeaways from the book I found
 valuable:
 
 - **Live the life you want.** Pausch mentions how he and his spouse Jai may not
   have taken as many vacations when they did if he had more time. This point
-  reminded me of the ["financial independence, retire early", or
-  FIRE](https://twocents.lifehacker.com/the-basics-of-fire-financial-independence-and-early-re-1820129768),
+  reminded me of the
+  ["financial independence, retire early", or FIRE](https://twocents.lifehacker.com/the-basics-of-fire-financial-independence-and-early-re-1820129768),
   and their constant admonitions to _first_ live the life you want before trying
   to develop the capital and cash flow to support it, since you only live each
   day once, and you don't want to find out years later that you never got to

@@ -2,18 +2,18 @@
 author: Ying Wang
 pubDatetime: 2017-11-07T12:00:00Z
 title: "The Capital One Hackathon, Part I"
-description: This past weekend, I participated in a hackathon sponsored by Capital One with my co-workers Yuan Chen and Dwipam Katariya.
+description: "Our experience building a machine learning dashboard at the Capital One hackathon, from fake data challenges to deploying a Flask API."
 tags:
   - software
 ---
 
 This past weekend, I participated in a hackathon sponsored by Capital One with
-my co-workers [Yuan Chen](https://github.com/chenyuan920911) and [Dwipam
-Katariya](https://github.com/dwipam). Part of the reason I signed up was because
-they were giving away $50,000 in cash to the top three teams. Another reason,
-perhaps more important because I had no expectation of winning, was learning how
-to work together effectively under pressure, as that would be important when the
-work together at the company.
+my co-workers [Yuan Chen](https://github.com/chenyuan920911) and
+[Dwipam Katariya](https://github.com/dwipam). Part of the reason I signed up was
+because they were giving away $50,000 in cash to the top three teams. Another
+reason, perhaps more important because I had no expectation of winning, was
+learning how to work together effectively under pressure, as that would be
+important when the work together at the company.
 
 For your reference, the EventBrite link to the hackathon can be found
 [here](https://www.eventbrite.com/e/capital-one-code-fam-hackathon-tickets-38116917727#).
@@ -28,12 +28,13 @@ user-friendly dashboard with the classifier and raw data loaded in through an
 API.
 
 The hackathon itself was well appointed, very different than the university
-hackathons that I attended in college. We were based out of the [National Union
-Building](https://www.nationalunionbuilding.com/); there was Secret Service next
-door for an event at the Marriott because important people were probably there.
-We got actual food instead of just pizza. Turns out, if you're an actual company
-and you need to come up with some game-changing ideas or get self-motivated
-hires or what have you, a hackathon counts as a relatively cheap affair.
+hackathons that I attended in college. We were based out of the
+[National Union Building](https://www.nationalunionbuilding.com/); there was
+Secret Service next door for an event at the Marriott because important people
+were probably there. We got actual food instead of just pizza. Turns out, if
+you're an actual company and you need to come up with some game-changing ideas
+or get self-motivated hires or what have you, a hackathon counts as a relatively
+cheap affair.
 
 In the end, we were able to come up with an API, and both a V1 and V2 frontend.
 I did most of the work, because as it turned out, the data was _fake_ and
@@ -122,8 +123,8 @@ account ID and customer ID (defaulted to the first ones) to a query string,
 which is pulled off the next page and sent to the backend through `axios` and
 delivered as a promise. I used promises because I'm familiar with them and
 because updating state with promises is _really_ easy in React (once you get the
-hang of it). I followed [this folder
-structure](https://hackernoon.com/the-100-correct-way-to-structure-a-react-app-or-why-theres-no-such-thing-3ede534ef1ed)
+hang of it). I followed
+[this folder structure](https://hackernoon.com/the-100-correct-way-to-structure-a-react-app-or-why-theres-no-such-thing-3ede534ef1ed)
 in order to scale my project. The big thing here was that I forgot Bootstrap.
 Very big deal in a hackathon. Hey, I hadn't written any front-end code for a few
 months, I'm a bit rusty.

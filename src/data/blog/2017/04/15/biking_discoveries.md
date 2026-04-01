@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-04-15T12:00:00Z
 title: "Biking Discoveries"
-description: Apparently I can't attach my grocery panniers regularly on my bike, because then I can't adjust my seat.
+description: "A quick lesson learned about bike grocery panniers, bungee cords, and seat height compatibility."
 tags:
   - others
 ---

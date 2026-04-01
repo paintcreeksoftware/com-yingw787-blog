@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2017-12-01T12:00:00Z
 title: "The Joel Test, Updated"
-description: A year ago, I found out that Joel on Software migrated from its original system to a WordPress site, and I read through all the top blog posts for every single role.
+description: "An updated version of the classic Joel Test for 2017 -- modern questions to evaluate a software engineering team's practices."
 tags:
   - software
 ---
@@ -12,8 +12,8 @@ migrated from its original system to a WordPress site, and I read through all
 the top blog posts for every single role. Why did I do that? Same reason I read
 through every single one of Paul Graham's essays. Just because.
 
-While reading Joel's blog I found [the Joel
-Test](https://www.joelonsoftware.com/2000/08/09/the-joel-test-12-steps-to-better-code/),
+While reading Joel's blog I found
+[the Joel Test](https://www.joelonsoftware.com/2000/08/09/the-joel-test-12-steps-to-better-code/),
 a series of perspective-enhancing questions a software engineer could ask a
 company in order to garner insights into the engineering culture there. They
 were, as follows:
@@ -33,10 +33,9 @@ were, as follows:
 
 The Joel Test is more than 17 years old, as I'm writing this post. I thought to
 update the list for today's world and today's software engineers. Apparently
-[Dale Myers at Microsoft already did
-this](https://myers.io/2017/04/04/the-joel-test-for-2017/), but it's a worthy
-exercise nonetheless. So without remembering any of the stuff in his post, let's
-go through Joel's points again:
+[Dale Myers at Microsoft already did this](https://myers.io/2017/04/04/the-joel-test-for-2017/),
+but it's a worthy exercise nonetheless. So without remembering any of the stuff
+in his post, let's go through Joel's points again:
 
 **1. Do you use source control?**
 
@@ -113,11 +112,12 @@ you update your schedule over time?"**
 **7. Do you have a spec?**
 
 This is probably more important at larger companies than it is at smaller ones.
-Paul Buchheit was famously tasked by Larry Page to ["build an email
-thing"](http://time.com/43263/gmail-10th-anniversary/), which became Gmail. If
-they give you a spec, great; code to spec. If not, do some exploration and come
-up with the parameters you wish to fulfill. This is assuming you are
-self-driven. Which you are, because you found this blog somehow.
+Paul Buchheit was famously tasked by Larry Page to
+["build an email thing"](http://time.com/43263/gmail-10th-anniversary/), which
+became Gmail. If they give you a spec, great; code to spec. If not, do some
+exploration and come up with the parameters you wish to fulfill. This is
+assuming you are self-driven. Which you are, because you found this blog
+somehow.
 
 REMOVE
 

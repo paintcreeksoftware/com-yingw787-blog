@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-09-28T12:00:00Z
 title: "Sandcastles"
-description: I came across a meditation practice that I've been thinking about for some time that I've found very useful in thinking about life.
+description: "A meditation on impermanence and finding peace by viewing your creative work as sandcastles meant to be washed away."
 tags:
   - personal
 ---
@@ -19,14 +19,14 @@ introduced due to forces outside our control, more still.
 
 I think it's why people die; those little nicks in our soul, conspiring with the
 general unraveling of our telomeres, make it painful to enjoy the fruits of life
-and life itself. This is of course to say nothing of deeper trauma; [one Hacker
-News article I read](https://news.ycombinator.com/item?id=18083509) talks more
-in-depth about this phenomenon, which ends in psychogenic death, where "nothing
--- no warning, no beating, no pleading -- can make them want to live". I've
-noticed the cumulative stress from work and school over the years has caused me
-to age as well, particularly around the eyes. Before I had wrinkles and deep
-bags underneath my eyes; today I discovered I have wrinkles on top of my
-wrinkles when I squint. It makes an interesting grid pattern.
+and life itself. This is of course to say nothing of deeper trauma;
+[one Hacker News article I read](https://news.ycombinator.com/item?id=18083509)
+talks more in-depth about this phenomenon, which ends in psychogenic death,
+where "nothing -- no warning, no beating, no pleading -- can make them want to
+live". I've noticed the cumulative stress from work and school over the years
+has caused me to age as well, particularly around the eyes. Before I had
+wrinkles and deep bags underneath my eyes; today I discovered I have wrinkles on
+top of my wrinkles when I squint. It makes an interesting grid pattern.
 
 One thing that helps is seeing your creations as sandcastles.
 

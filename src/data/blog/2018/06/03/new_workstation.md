@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-06-03T12:00:00Z
 title: "New Workstation"
-description: I've had my MacBook Pro now for over six years now, and I'll be the first one to say I love my Mac.
+description: "Why I switched from a MacBook Pro to a custom Linux workstation after six years, and what I learned along the way."
 tags:
   - personal
 ---
@@ -19,18 +19,16 @@ order to maintain compatibility, user experience, and performance from Lion to
 Sierra, but there's only so much performance you can squeeze out with 1600MHz
 DDR3 and a 2.3 GHz processor. For example, Chrome has been lagging so hard that
 I can see my cursor moving full seconds after I type into the keyboard (although
-there's still things I can do, like use [The Great
-Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en),
+there's still things I can do, like use
+[The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en),
 reboot my computer, or switch to Firefox :joy:). There's also my ongoing concern
 about the future of macOS. With Apple's focus on optimizing revenues and
 operations as well as combining the macOS and iOS teams together, I'm not sure
 there's a clear vision for where macOS is going to go. To me, it will always be
 better than Windows (_your computer is restarting to download updates_), but
-[adding in watchOS for a Touch
-Bar](https://www.theverge.com/2016/10/28/13454052/apple-macbook-pro-touch-bar-apple-watch-features),
-and [requiring people to buy a dock for an entire side of a computer if they
-don't want to replace their
-cables](https://www.cultofmac.com/451446/adapt-macbook-pro-docks-dongles/),
+[adding in watchOS for a Touch Bar](https://www.theverge.com/2016/10/28/13454052/apple-macbook-pro-touch-bar-apple-watch-features),
+and
+[requiring people to buy a dock for an entire side of a computer if they don't want to replace their cables](https://www.cultofmac.com/451446/adapt-macbook-pro-docks-dongles/),
 coupled with rising prices, is simply too much for me.
 
 So, Linux.
@@ -72,8 +70,8 @@ wouldn't have been able to run my PC in the first place. My motherboard did not
 support Coffee Lake processors. At least I didn't fry anything or otherwise void
 the return policy.
 
-I returned everything. Then I purchased a $300 [CybertronPC Evoke on
-Jet.com](https://jet.com/product/CybertronPC-Evoke-Desktop-Intel-Pentium-G4560-Dual-Core-35GHz-4GB-DDR4-2133-1TB-/770f5eb0d60d4129af3b7a2e8a4dc809?beaconId=5f63b36f-2476-4055-bdb9-08cb73111e1e%2F2%2Fx~770f5eb0d60d4129af3b7a2e8a4dc809&origination=PLP):
+I returned everything. Then I purchased a $300
+[CybertronPC Evoke on Jet.com](https://jet.com/product/CybertronPC-Evoke-Desktop-Intel-Pentium-G4560-Dual-Core-35GHz-4GB-DDR4-2133-1TB-/770f5eb0d60d4129af3b7a2e8a4dc809?beaconId=5f63b36f-2476-4055-bdb9-08cb73111e1e%2F2%2Fx~770f5eb0d60d4129af3b7a2e8a4dc809&origination=PLP):
 
 - OS: Ubuntu 14.04 LTS
 - CPU: Intel Pentium G4560 Dual-Core 3.5 GHz (this was actually faster than my
@@ -86,10 +84,9 @@ mind:
 
 - Ubuntu 14.04? Nope. Replaced with 16.04 LTS (I tried 18.04 LTS...don't do that
   if you're at all okay with 14.04)
-- That 1TB HDD? Nope. Replaced with a 8TB WD Red (or white label, [Shucked from
-  a WD EasyStore](https://imgur.com/gallery/IsZxx) with [pin 3 covered with
-  Kapton
-  tape](https://www.reddit.com/r/DataHoarder/comments/70hm8h/8tb_easystore_wd_white_label_issuesolution/))
+- That 1TB HDD? Nope. Replaced with a 8TB WD Red (or white label,
+  [Shucked from a WD EasyStore](https://imgur.com/gallery/IsZxx) with
+  [pin 3 covered with Kapton tape](https://www.reddit.com/r/DataHoarder/comments/70hm8h/8tb_easystore_wd_white_label_issuesolution/))
   for $150
 - That 4GB RAM? Nope. Replaced with 16GB RAM.
 - Intel Integrated Graphics? Nope. Added a GTX 1050 Ti.

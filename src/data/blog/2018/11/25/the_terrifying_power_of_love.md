@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-11-24T12:00:00Z
 title: "The Terrifying Power of Love"
-description: "> There is no good or evil, there is only power -- and those too weak to seek it."
+description: "A reflection on why love decisively defeats hatred, inspired by Viktor Frankl's experiences and the illusion of moral balance."
 tags:
   - personal
 ---
@@ -38,9 +38,9 @@ it), and otherwise purge it from our hearts.
 
 I had a number of rough drafts around this topic, but I don't think I had a
 convincing way to express the difference -- and the gulf -- between love and
-hate before I read [Viktor Frankl's
-autobiography](/posts/2018/11/24/mans_search_for_meaning). He makes the argument
-in a much more succinct manner than I imagined.
+hate before I read
+[Viktor Frankl's autobiography](/posts/2018/11/24/mans_search_for_meaning). He
+makes the argument in a much more succinct manner than I imagined.
 
 Frankl was sent to Auschwitz with his friend, with him going one way and his
 friend (quite) another:
@@ -62,9 +62,8 @@ friend (quite) another:
 > still did not understand until the truth was explained to me in plain words.
 
 I don't think there are any better understood and accepted examples in this
-world of hatred than the Holocaust. [In a world where hatred is cheap and love
-is
-expensive](https://aeon.co/ideas/what-did-hannah-arendt-really-mean-by-the-banality-of-evil)
+world of hatred than the Holocaust.
+[In a world where hatred is cheap and love is expensive](https://aeon.co/ideas/what-did-hannah-arendt-really-mean-by-the-banality-of-evil)
 , where dying is easy and living is hard, Frankl clung to life by clinging to
 love:
 

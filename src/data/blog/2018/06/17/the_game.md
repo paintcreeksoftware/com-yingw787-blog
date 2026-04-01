@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-06-17T12:00:00Z
-title: "Book Review: \"The Game: Penetrating the Society of Pickup Artists\", by Neil Strauss"
-description: "> Rapport equals trust plus comfort. > > From \"The Game\" (William Murrow / HarperCollinsPublishers, 2005, Page 315), by Neil Strauss"
+title:
+  'Book Review: "The Game: Penetrating the Society of Pickup Artists", by Neil
+  Strauss'
+description: "A review of Neil Strauss's The Game, exploring the rise and fall of a pickup artist community and the psychology behind it."
 tags:
   - books
 ---
@@ -72,17 +74,18 @@ relevant book I've read about relationships thus far. The audience is different
 which are not my type), and the methodology is different (I'm pretty
 traditionalist and boring).
 
-I can't help but wonder whether the rising [incel
-community](https://www.urbandictionary.com/define.php?term=incel) may be related
-to the pickup community, a number of automatons who, after paying some guy
-thousands of dollars to learn how to pick up girls and fail because they're
+I can't help but wonder whether the rising
+[incel community](https://www.urbandictionary.com/define.php?term=incel) may be
+related to the pickup community, a number of automatons who, after paying some
+guy thousands of dollars to learn how to pick up girls and fail because they're
 automatons, believe that all women are evil or don't like them and that they are
 entitled to sex. I can see the slippery slope after reading this book: Neil
 found that the demand to learn pickup was fairly inelastic, and Mystery charged
 $1500 per person per workshop. Neil's description of "Tyler Durden" and his
-business also seemed much like [Robert Kiyosaki's methodology of self-help
-getting rich books](http://www.richdad.com/); if it's not bad advice (which it
-might well be), it's advice catered to those with deaf ears.
+business also seemed much like
+[Robert Kiyosaki's methodology of self-help getting rich books](http://www.richdad.com/);
+if it's not bad advice (which it might well be), it's advice catered to those
+with deaf ears.
 
 It's a dangerous slope to be on if you're at any point emotionally unsteady
 (Mystery's experience as described by Neil being Exhibit A), which is why I

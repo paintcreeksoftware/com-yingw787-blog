@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-25T12:00:00Z
-title: "Book Review: \"The Fifth Risk\", by Michael Lewis"
-description: "> There is another way to think of John MacWilliams's fifth risk: the risk a society runs when it falls into the habit of responding to long-term risks with short-term solutions."
+title: 'Book Review: "The Fifth Risk", by Michael Lewis'
+description: "Review of Michael Lewis's book on the hidden, long-fuse risks facing government institutions and why ignoring them is the greatest danger."
 tags:
   - books
 ---
@@ -26,9 +26,8 @@ tags:
 > It is what you never learned that might have saved you.
 
 Years ago, when I volunteered at a local hospital in my hometown for high school
-service hours, I read on CNN that [39 Special Operations troops lost their lives
-in a helicopter
-crash](https://en.wikipedia.org/wiki/2011_Afghanistan_Boeing_Chinook_shootdown).
+service hours, I read on CNN that
+[39 Special Operations troops lost their lives in a helicopter crash](https://en.wikipedia.org/wiki/2011_Afghanistan_Boeing_Chinook_shootdown).
 I was pretty concerned at the time because special forces troops can take twenty
 years to train and the loss would severely set back America's capabilities in
 prosecuting terrorists. By contrast, the lady at the front desk couldn't have
@@ -43,11 +42,10 @@ deftly deflects some of that precious political capital towards the unseen and
 unspoken risks of our future. It's not what we can see that destroys us. We can
 face what we see. It's what we can't see that kills us.
 
-From the extremely sophisticated [Metcalf sniper
-attacks](https://en.wikipedia.org/wiki/Metcalf_sniper_attack) highlighting just
-how vulnerable our electrical grid is, to [trespassing at the Y-12 nuclear
-weapons storage
-complex](https://www.nytimes.com/2012/08/08/us/pacifists-who-broke-into-nuclear-weapon-facility-due-in-court.html?_r=1&ref=atomicweapons)
+From the extremely sophisticated
+[Metcalf sniper attacks](https://en.wikipedia.org/wiki/Metcalf_sniper_attack)
+highlighting just how vulnerable our electrical grid is, to
+[trespassing at the Y-12 nuclear weapons storage complex](https://www.nytimes.com/2012/08/08/us/pacifists-who-broke-into-nuclear-weapon-facility-due-in-court.html?_r=1&ref=atomicweapons)
 demonstrating the ease of nuclear terrorism on U.S. soil, to the notion that
 for-profit weather forecasters like AccuWeather make nonsense predictions for
 money beyond the information they recieve from the National Weather Service (I

@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-03-24T12:00:00Z
 title: "Three Months In"
-description: I can't believe we're three months into 2018 already. Time has passed by very fast.
+description: "Q1 2018 personal update covering a new job, improved finances, fitness routines, and settling into a healthier lifestyle."
 tags:
   - personal
 ---

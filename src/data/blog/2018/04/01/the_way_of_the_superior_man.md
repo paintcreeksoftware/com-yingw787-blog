@@ -1,19 +1,21 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-04-01T12:00:00Z
-title: "Book Review: \"The Way of the Superior Man: A Spiritual Guide to Mastering the Challenges of Women, Work, and Sexual Desire\", by David Deida"
-description: This is another one of the books recommended on Stephen Nash's website. In fact, this is the first book recommended, in that if you could only read one book from his list, this would be the one.
+title:
+  'Book Review: "The Way of the Superior Man: A Spiritual Guide to Mastering the
+  Challenges of Women, Work, and Sexual Desire", by David Deida'
+description: "Review of David Deida's The Way of the Superior Man. Key takeaways on masculine-feminine polarity in relationships and purpose-driven living."
 tags:
   - books
 ---
 
-This is another one of the books [recommended on Stephen Nash's
-website](http://lifestyle-arts.com/the-10-must-read-books-for-men/). In fact,
-this is the first book recommended, in that if you could only read one book from
-his list, this would be the one. After reading it myself, I would agree it's a
-very good read. The book has relevant content, exciting prose, and a pleasing
-arc of completion. It is short enough to be read in an afternoon, if only
-because you would not be able to put it down.
+This is another one of the books
+[recommended on Stephen Nash's website](http://lifestyle-arts.com/the-10-must-read-books-for-men/).
+In fact, this is the first book recommended, in that if you could only read one
+book from his list, this would be the one. After reading it myself, I would
+agree it's a very good read. The book has relevant content, exciting prose, and
+a pleasing arc of completion. It is short enough to be read in an afternoon, if
+only because you would not be able to put it down.
 
 "The Art of Seduction" was a little confusing to me, and I was skeptical of some
 of the advice due to some of the examples and the notion that seduction and

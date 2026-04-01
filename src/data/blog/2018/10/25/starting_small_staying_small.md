@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-10-25T12:00:00Z
-title: "Book Review: \"Start Small, Stay Small: A Developer's Guide to Launching a Startup\", by Rob Walling"
-description: "I'll say this right off the bat: Out of the 56 books I've read since starting my professional career, this book has easily been the most useful."
+title:
+  'Book Review: "Start Small, Stay Small: A Developer''s Guide to Launching a
+  Startup", by Rob Walling'
+description: "Review of Rob Walling's practical startup guide for developers, focused on product management and marketing rather than code."
 tags:
   - books
 ---

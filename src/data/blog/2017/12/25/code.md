@@ -1,15 +1,20 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-12-25T12:00:00Z
-title: "Book Review: \"Code: The Hidden Languages of Computer Hardware and Software\", by Charles Petzold"
-description: "> \"I also hope that you might recognize the computer to be one of the crowning achievements of twentieth century technology and appreciate it as a beautiful thing in itself without metaphors and si..."
+title:
+  'Book Review: "Code: The Hidden Languages of Computer Hardware and Software",
+  by Charles Petzold'
+description: "Review of Code by Charles Petzold -- a detailed and readable guide to how computers work, from binary math to processor architecture."
 tags:
   - books
 ---
 
-> **"I also hope that you might recognize the computer to be one of the crowning achievements of twentieth century technology and appreciate it as a beautiful thing in itself without metaphors and similes getting in the way."**
+> **"I also hope that you might recognize the computer to be one of the crowning
+> achievements of twentieth century technology and appreciate it as a beautiful
+> thing in itself without metaphors and similes getting in the way."**
 >
-> Charles Petzold. From "Code: The Hidden Languages of Computer Hardware and Software" (Microsoft Press, 2000, Page _v_), by Charles Petzold.
+> Charles Petzold. From "Code: The Hidden Languages of Computer Hardware and
+> Software" (Microsoft Press, 2000, Page _v_), by Charles Petzold.
 
 Merry Christmas, everybody. I hope you all had an enjoyable day. If you're not
 too busy, or if you have a computer architecture or digital systems textbook you

@@ -2,20 +2,20 @@
 author: Ying Wang
 pubDatetime: 2017-05-20T12:00:00Z
 title: "What I want in a programming language"
-description: "I started reading \"7 Languages in 7 Weeks\" by Bruce Tate a while ago and I just finished yesterday."
+description: "Five key traits I look for in a programming language: concurrency, garbage collection, functional libraries, HTTP support, and simplicity."
 tags:
   - software
 ---
 
 I started reading "7 Languages in 7 Weeks" by Bruce Tate a while ago and I just
 finished yesterday. It was pretty good. Along with building a Lisp in C (or
-really following [some excellent
-instructions](http://www.buildyourownlisp.com/)), I've gained some knowledge
-into how programming languages work under the hood. I didn't want to be silo'ed
-into thinking, "_\{Python, C++, Go, JavaScript} is the best_", and reading about
-different languages helps with identifying patterns and trends. Here are some of
-my thoughts on things I would look for when adopting a new programming language
-today:
+really following
+[some excellent instructions](http://www.buildyourownlisp.com/)), I've gained
+some knowledge into how programming languages work under the hood. I didn't want
+to be silo'ed into thinking, "_\{Python, C++, Go, JavaScript} is the best_", and
+reading about different languages helps with identifying patterns and trends.
+Here are some of my thoughts on things I would look for when adopting a new
+programming language today:
 
 1. **A Usable Concurrency Model**
 
@@ -79,11 +79,11 @@ today:
 
 4. **HTTP/Networking Library**
 
-   I was gobsmacked to learn that Prolog had an [http
-   library](http://www.pathwayslms.com/swipltuts/html/). If _Prolog_ has an HTTP
-   library, whatever language you use in production should have a networking
-   library. And if you're a web-based company, you should be able to implement
-   web APIs with the language you use. There's no excuse.
+   I was gobsmacked to learn that Prolog had an
+   [http library](http://www.pathwayslms.com/swipltuts/html/). If _Prolog_ has
+   an HTTP library, whatever language you use in production should have a
+   networking library. And if you're a web-based company, you should be able to
+   implement web APIs with the language you use. There's no excuse.
 
 5. **Not be overly anal**
 

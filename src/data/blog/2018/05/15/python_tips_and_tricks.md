@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-05-15T12:00:00Z
 title: "Python Tips and Tricks"
-description: "Over the past two years, I learned a good deal about what makes professional software engineering \"professional\"."
+description: "Practical Python tips covering alternative REPLs, multiple Python versions, and productivity-boosting tools for professional development workflows."
 tags:
   - software
 ---
@@ -74,8 +74,8 @@ IPython shell. From here, you can do your `continue`, `next`, `step`, and `up`
 commands that you would expect. The _experience_, though, is _so much_ nicer.
 
 Fun fact: IPython formed the basis of [Project Jupyter](http://jupyter.org/),
-which recently [won the ACM Software System
-Award](https://blog.jupyter.org/jupyter-receives-the-acm-software-system-award-d433b0dfe3a2)
+which recently
+[won the ACM Software System Award](https://blog.jupyter.org/jupyter-receives-the-acm-software-system-award-d433b0dfe3a2)
 and is _the_ tool data scientists everywhere swear by.
 
 There's also [BPython](https://bpython-interpreter.org/about.html), which
@@ -91,11 +91,11 @@ bpdb.set_trace()
 
 ---
 
-Another very useful feature of Python is the [`dir()` built-in
-function](https://docs.python.org/3/library/functions.html#dir). `dir()` lists
-the attributes of an object in Python, or lists the variables present in the
-local scope. If you're playing around with an unfamiliar object, and you're
-wondering what "things" you can do with it, use `dir()`.
+Another very useful feature of Python is the
+[`dir()` built-in function](https://docs.python.org/3/library/functions.html#dir).
+`dir()` lists the attributes of an object in Python, or lists the variables
+present in the local scope. If you're playing around with an unfamiliar object,
+and you're wondering what "things" you can do with it, use `dir()`.
 
 Let's say you imported the `random` package. You can use `dir()` to find what's
 available to you without immediately clicking away to view the static

@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-01-07T12:00:00Z
 title: "Gaming Today"
-description: "> To live is to suffer. To survive is to find meaning in the suffering."
+description: "Why I bought Getting Over It with Bennett Foddy as a personal challenge, and what video games can teach us about testing our limits."
 tags:
   - personal
 ---
@@ -14,8 +14,8 @@ tags:
 So I bought my first video game in about three years today. Guess what it was?
 "Getting Over It with Bennett Foddy".
 
-You might be wondering why I did this, considering I described this game in [my
-previous post](/posts/2018/01/03/getting_over_it), and it wasn't a pretty
+You might be wondering why I did this, considering I described this game in
+[my previous post](/posts/2018/01/03/getting_over_it), and it wasn't a pretty
 description. I didn't buy it for a pretty reason. I bought this game because I
 believed it offered more than the usual run-of-the-mill video game, or more than
 the usual rage games out there. I bought this game because I wanted to truly

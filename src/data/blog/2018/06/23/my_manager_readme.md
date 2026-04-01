@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-06-23T12:00:00Z
 title: "My (Hypothetical) Manager README"
-description: "Disclamer**: I am not a manager. I am a software engineer, and I am in no hurry to be a manager."
+description: "A software engineer's hypothetical manager README outlining leadership tenets like trust, fairness, and adding value to people."
 tags:
   - software
 ---
@@ -249,10 +249,8 @@ meetings still occur albeit with time zone considerations.
 
 ## Inspired By
 
-- [Michael Lopp's manager
-  README](http://randsinrepose.com/archives/how-to-rands/)
+- [Michael Lopp's manager README](http://randsinrepose.com/archives/how-to-rands/)
 
-- [Ben Morris's manager
-  README](https://docs.google.com/presentation/d/1LGL7fh5zWx8XqHRBra51LcMIHCUluqrdXZ_-XBTXqlg/edit#slide=id.g392c793865_1377_0)
+- [Ben Morris's manager README](https://docs.google.com/presentation/d/1LGL7fh5zWx8XqHRBra51LcMIHCUluqrdXZ_-XBTXqlg/edit#slide=id.g392c793865_1377_0)
 
 - [managerreadme.com](https://www.managerreadme.com/)

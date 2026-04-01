@@ -1,8 +1,8 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-09-15T12:00:00Z
-title: "Book review: \"All the Light We Cannot See\", by Anthony Doerr"
-description: I've been trying to adjust my diet of books recently from totally non-fiction and work related to a mixture of non-fiction and fiction.
+title: 'Book review: "All the Light We Cannot See", by Anthony Doerr'
+description: "Review of Anthony Doerr's Pulitzer Prize-winning WWII novel about a blind French girl and a German boy connected by fate and radio."
 tags:
   - books
 ---

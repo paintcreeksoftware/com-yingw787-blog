@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-09-23T12:00:00Z
-title: "Book Review: \"Scaling Up: How a Few Companies Make It...and Why the Rest Don't\", by Verne Harnish"
-description: "> \"Revenue is vanity, profit is sanity, and cash flow is king.\" > > From \"Scaling Up: How a Few Companies Make It...and Why the Rest Don't\" (Gazelles East Pte."
+title:
+  'Book Review: "Scaling Up: How a Few Companies Make It...and Why the Rest
+  Don''t", by Verne Harnish'
+description: "Review of Scaling Up by Verne Harnish. A framework for growing businesses across people, strategy, execution, and cash."
 tags:
   - books
 ---
@@ -35,5 +37,5 @@ experiences into their own.
 
 ---
 
-Like this book review? It was inspired by those of [Sam Anderson of the New York
-Times](https://www.nytimes.com/by/sam-anderson).
+Like this book review? It was inspired by those of
+[Sam Anderson of the New York Times](https://www.nytimes.com/by/sam-anderson).

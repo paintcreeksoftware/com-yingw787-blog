@@ -2,7 +2,7 @@
 author: Ying Wang
 pubDatetime: 2018-07-28T12:00:00Z
 title: "My Experience with Identity Theft"
-description: Sorry I haven't written too much this month. A very interesting thing happened which consumed much of my attention.
+description: "How I dealt with $7,800 stolen via unauthorized ACH transfers, switched banks, and overhauled my personal security."
 tags:
   - personal
 ---
@@ -59,8 +59,8 @@ frazzled people like me constantly after going. That being said, this was a
 really big time sink and I don't want to do this again, and just getting my
 money back with no guarantee that this wouldn't happen again is not acceptable.
 It also would be helpful if Chase had physical branches for identity validation,
-or let me know about that [glitch that exposed customer account
-numbers](https://krebsonsecurity.com/2018/02/chase-glitch-exposed-customer-accounts/).
+or let me know about that
+[glitch that exposed customer account numbers](https://krebsonsecurity.com/2018/02/chase-glitch-exposed-customer-accounts/).
 
 Now I use a different bank, one where I have a physical security key to log into
 my online account, and one that has branches in my location. It also hosts

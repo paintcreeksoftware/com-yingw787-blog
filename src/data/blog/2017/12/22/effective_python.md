@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-12-22T12:00:00Z
-title: "Book Review: \"Effective Python: 59 Specific Ways to Write Better Python\", by Brett Slatkin"
-description: This book is definitely geared towards intermediate Python developers, or those with a basic understanding of Python.
+title:
+  'Book Review: "Effective Python: 59 Specific Ways to Write Better Python", by
+  Brett Slatkin'
+description: "Review of Effective Python by Brett Slatkin -- practical tips on list comprehensions, generators, decorators, and writing Pythonic code."
 tags:
   - books
 ---
@@ -122,21 +124,21 @@ difficult.
 I really like Python's packages. All you need to do is stick an `__init__.py`
 within the directory you want to make a module, and Python will automatically
 index it for you. That being said, there are other ways in order to create
-stable APIs. I highly recommend [`conda`](https://conda.io/docs/) and `conda
-build`; you can add your own channels to deploy to a private server (unlike
-`pip`, which can only deploy to PyPi) and all dependencies are included and
-tests are run during build as specified in your `meta.yaml` file. Definitely
+stable APIs. I highly recommend [`conda`](https://conda.io/docs/) and
+`conda build`; you can add your own channels to deploy to a private server
+(unlike `pip`, which can only deploy to PyPi) and all dependencies are included
+and tests are run during build as specified in your `meta.yaml` file. Definitely
 consider if your module code gets out of hand.
 
 ## 53. Use Virtual Environments for Isolated and Reproducible Dependencies
 
 I highly recommend this approach. I really wish `pip` or `conda` was more like
 `mix` for Elixir or `yarn` for JavaScript, where they have a lock file that
-updates whenever you install a package. This is important because you can `pip
-install` a package and your `requirements.txt` file will not be updated. Having
-a virtual environment means that's just moot. If you know you have the latest
-dependencies, you can just do `pip freeze > requirements.txt` and push up to
-remote for others to use. If you installed on system, well...
+updates whenever you install a package. This is important because you can
+`pip install` a package and your `requirements.txt` file will not be updated.
+Having a virtual environment means that's just moot. If you know you have the
+latest dependencies, you can just do `pip freeze > requirements.txt` and push up
+to remote for others to use. If you installed on system, well...
 
 ## 54. Consider Module-Scoped Code to Configure Deployment Environments
 

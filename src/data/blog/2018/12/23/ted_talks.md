@@ -1,8 +1,10 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-23T12:00:00Z
-title: "Book Review: \"TED Talks: The Official TED Guide to Public Speaking\", by Chris Anderson"
-description: "> A member of the Cabinet congratulated President Woodrow Wilson on introducing the vogue of short speeches and asked him about the time it took him to prepare his speeches."
+title:
+  'Book Review: "TED Talks: The Official TED Guide to Public Speaking", by Chris
+  Anderson'
+description: "Review of Chris Anderson's guide to public speaking, with key lessons on idea-driven talks, audience engagement, and depth over breadth."
 tags:
   - books
 ---
