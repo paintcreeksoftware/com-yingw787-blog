@@ -10,7 +10,7 @@ tags:
 Maybe it was just coincidence that besides
 ["Crazy Rich Asians"](/posts/2018/11/23/crazy_rich_asians), the other three
 books I read during Thanksgiving break comprised of the Holocaust, cancer, and
-Machiavelli. Or maybe I'm a harbinger of toxic negativity (:frowning: which if
+Machiavelli. Or maybe I'm a harbinger of toxic negativity (☹️ which if
 so I am actively trying to change). Regardless, one thing I do like about my
 personality is its utilitarianism. I like to do things that will be useful in
 some way, and I need to see its usefulness before putting my heart into it. I

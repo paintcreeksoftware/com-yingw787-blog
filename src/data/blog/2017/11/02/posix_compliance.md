@@ -23,7 +23,7 @@ this isn't [`bash`](https://www.gnu.org/software/bash/), this is
 ghosting, git integration, and much more pleasant to use than `bash`.
 
 So I tried to install `fish` and `zsh` on my machine. It failed. I have a bunch
-of `bash` scripts that I run on startup, and those break because :tada: they're
+of `bash` scripts that I run on startup, and those break because 🎉 they're
 not POSIX-compliant! This isn't just my system, it's also for a bunch of helper
 scripts that I wrote for our repositories as well. So I went ahead and tried to
 find out how to avoid this.

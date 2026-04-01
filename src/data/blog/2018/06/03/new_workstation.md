@@ -21,7 +21,7 @@ DDR3 and a 2.3 GHz processor. For example, Chrome has been lagging so hard that
 I can see my cursor moving full seconds after I type into the keyboard (although
 there's still things I can do, like use
 [The Great Suspender](https://chrome.google.com/webstore/detail/the-great-suspender/klbibkeccnjlkjkiokjodocebajanakg?hl=en),
-reboot my computer, or switch to Firefox :joy:). There's also my ongoing concern
+reboot my computer, or switch to Firefox 😂). There's also my ongoing concern
 about the future of macOS. With Apple's focus on optimizing revenues and
 operations as well as combining the macOS and iOS teams together, I'm not sure
 there's a clear vision for where macOS is going to go. To me, it will always be

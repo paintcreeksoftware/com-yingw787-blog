@@ -188,7 +188,7 @@ of sushi:
   structure and retrieve information from each node you visit, this would be an
   application of a Visitor data structure.
 
-:sushi:
+🍣
 
 **(Correction on 2017/11/22)**: After talking with a friend, changed "Abstract
 Factory creates concrete Factories" to "Abstract Factory to subclass concrete

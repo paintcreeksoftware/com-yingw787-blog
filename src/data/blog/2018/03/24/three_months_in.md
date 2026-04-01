@@ -55,7 +55,7 @@ So what hasn't happened this year?
   but not too concerned at this point. I do need to get out more.
 
 - I haven't learned how to cook super well. My parents brought a lot of premade
-  food, and it's still in my freezer. :blush:
+  food, and it's still in my freezer. 😊
 
 - I haven't learned any musical instruments. I've been prioritizing coding and
   reading more and haven't been able to carve out regular time to develop a

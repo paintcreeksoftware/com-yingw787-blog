@@ -28,7 +28,7 @@ worth it. I might tabulate some of the best quotes on my website somewhere.
 
 ---
 
-So the Christmas holidays are coming up :christmas_tree:, and I'll be doing a
+So the Christmas holidays are coming up 🎄, and I'll be doing a
 lot of reading. I don't think I've done a big book since "Code Complete", and
 it's partially because I need to work out a strategy for doing a book that is
 technically rich. I think I will just translate the knowledge in a web

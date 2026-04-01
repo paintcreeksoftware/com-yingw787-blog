@@ -117,7 +117,7 @@ Priority: **Medium**
   know what I am talking about, though.
 - **Complete Udemy courses I already have**: I bought a ton of Udemy courses, a
   lot at the beginning of last year. I should finish them before they get any
-  more stale :sweat:
+  more stale 😓
 - **Get into computer science or data science competitions, especially those
   that are worth the time**: I'm thinking primarily of
   [Kaggle](https://www.kaggle.com/), but also maybe consider

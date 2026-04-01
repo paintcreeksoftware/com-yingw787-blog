@@ -265,7 +265,7 @@ tweak some things about my adventure:
   together because you get to talk about the experience afterwards (or really,
   you can't stop talking). Tandem jumping is not dangerous and it's not scary.
   It's also a great way to cheat your FitBit (I think I got at least a thousand
-  steps on the way down) :smile:
+  steps on the way down) 😄
 
 I don't know if I would jump again, since it is kind of expensive, and some of
 the experienced jumpers did say it becomes routine after a while and you're

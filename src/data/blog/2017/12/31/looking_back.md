@@ -39,10 +39,10 @@ experience I have had so far (due to both the good and the bad things).
 This was at the Capital One Hackathon on November 4th to 5th; I'm holding the
 pink laptop. I didn't know the photographer was taking the picture, but I
 thought it made me look nice and would be a good way to remember the year
-:sweat_smile:
+😅
 
 There are plenty of things I want to do in the New Year, though. I will detail
-them in a post tomorrow as my New Year's Resolutions :smile:
+them in a post tomorrow as my New Year's Resolutions 😄
 
 **(Addition on 2017/12/31)**: In the picture, my hackathon teammates Dwipam
 Katariya and Yuan Chen are to my right (I'm showing something to them).
