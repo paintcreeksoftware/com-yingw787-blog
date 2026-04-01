@@ -1,6 +1,6 @@
 ---
 author: Ying Wang
-pubDatetime: 2019-01-01T00:00:00Z
+pubDatetime: 2019-01-01T12:00:00Z
 title: "New Year's Resolutions"
 description: "Happy New Year everyone! This year's Times Square ball drop was even more anti-climatic than last year's; all the smoke from the fireworks obscured the ball so you couldn't see it sliding down the..."
 tags:
