@@ -3,7 +3,9 @@ author: Ying Wang
 pubDatetime: 2017-12-17T12:00:00Z
 title:
   'Book Review: "Be Happy: 170 ways to transform your day", by Patrick Lindsay'
-description: "Review of Be Happy by Patrick Lindsay -- a small book of practical happiness advice that is easy to know but hard to follow."
+description:
+  "Review of Be Happy by Patrick Lindsay -- a small book of practical happiness
+  advice that is easy to know but hard to follow."
 tags:
   - books
 ---
@@ -28,8 +30,7 @@ worth it. I might tabulate some of the best quotes on my website somewhere.
 
 ---
 
-So the Christmas holidays are coming up 🎄, and I'll be doing a
-lot of reading. I don't think I've done a big book since "Code Complete", and
-it's partially because I need to work out a strategy for doing a book that is
-technically rich. I think I will just translate the knowledge in a web
-application of some sort.
+So the Christmas holidays are coming up 🎄, and I'll be doing a lot of reading.
+I don't think I've done a big book since "Code Complete", and it's partially
+because I need to work out a strategy for doing a book that is technically rich.
+I think I will just translate the knowledge in a web application of some sort.

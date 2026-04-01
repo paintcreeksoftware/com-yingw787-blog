@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-12-31T12:00:00Z
 title: "Looking Back at 2017"
-description: "A year-end reflection on 2017 milestones -- first full year as a software engineer, 36 books read, and $30k saved."
+description:
+  "A year-end reflection on 2017 milestones -- first full year as a software
+  engineer, 36 books read, and $30k saved."
 tags:
   - personal
 ---
@@ -38,8 +40,7 @@ experience I have had so far (due to both the good and the bad things).
 
 This was at the Capital One Hackathon on November 4th to 5th; I'm holding the
 pink laptop. I didn't know the photographer was taking the picture, but I
-thought it made me look nice and would be a good way to remember the year
-😅
+thought it made me look nice and would be a good way to remember the year 😅
 
 There are plenty of things I want to do in the New Year, though. I will detail
 them in a post tomorrow as my New Year's Resolutions 😄

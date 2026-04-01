@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-06-03T12:00:00Z
 title: "New Workstation"
-description: "Why I switched from a MacBook Pro to a custom Linux workstation after six years, and what I learned along the way."
+description:
+  "Why I switched from a MacBook Pro to a custom Linux workstation after six
+  years, and what I learned along the way."
 tags:
   - personal
 ---

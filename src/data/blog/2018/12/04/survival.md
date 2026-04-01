@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-12-04T12:00:00Z
 title: 'Book Review: "FM 21-76 Survival", by U.S. Army'
-description: "Review of the U.S. Army's FM 21-76 survival manual, its practical limitations for civilians, and three actionable takeaways."
+description:
+  "Review of the U.S. Army's FM 21-76 survival manual, its practical limitations
+  for civilians, and three actionable takeaways."
 tags:
   - books
 ---
@@ -10,12 +12,12 @@ tags:
 Maybe it was just coincidence that besides
 ["Crazy Rich Asians"](/posts/2018/11/23/crazy_rich_asians), the other three
 books I read during Thanksgiving break comprised of the Holocaust, cancer, and
-Machiavelli. Or maybe I'm a harbinger of toxic negativity (☹️ which if
-so I am actively trying to change). Regardless, one thing I do like about my
-personality is its utilitarianism. I like to do things that will be useful in
-some way, and I need to see its usefulness before putting my heart into it. I
-purchased this book after the 2016 election, because reasons, and because I
-thought it would be genuinely informative and entertaining.
+Machiavelli. Or maybe I'm a harbinger of toxic negativity (☹️ which if so I am
+actively trying to change). Regardless, one thing I do like about my personality
+is its utilitarianism. I like to do things that will be useful in some way, and
+I need to see its usefulness before putting my heart into it. I purchased this
+book after the 2016 election, because reasons, and because I thought it would be
+genuinely informative and entertaining.
 
 After reading it, I'd say it's informative to a degree, but it might be a little
 on the dry side, and maybe a bit outdated and out of context for the average

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-05-15T12:00:00Z
 title: "Python Tips and Tricks"
-description: "Practical Python tips covering alternative REPLs, multiple Python versions, and productivity-boosting tools for professional development workflows."
+description:
+  "Practical Python tips covering alternative REPLs, multiple Python versions,
+  and productivity-boosting tools for professional development workflows."
 tags:
   - software
 ---
@@ -12,10 +14,10 @@ software engineering "professional". Among the most important lessons is
 "process, process, process". Make sure your features enjoy short time-to-market,
 your development cycle is reliable and reproducible, and your debugging cycles
 iterate and improve easily, and if you were going to succeed in any capacity
-before, you will (and if you weren't, it wasn't the developer's fault 😊).
-One of the most important things to master on the path of perfecting your
-process is development velocity and productivity. This means using tools that
-boost developer performance.
+before, you will (and if you weren't, it wasn't the developer's fault 😊). One
+of the most important things to master on the path of perfecting your process is
+development velocity and productivity. This means using tools that boost
+developer performance.
 
 Python can help with that.
 

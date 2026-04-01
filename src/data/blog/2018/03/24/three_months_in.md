@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-03-24T12:00:00Z
 title: "Three Months In"
-description: "Q1 2018 personal update covering a new job, improved finances, fitness routines, and settling into a healthier lifestyle."
+description:
+  "Q1 2018 personal update covering a new job, improved finances, fitness
+  routines, and settling into a healthier lifestyle."
 tags:
   - personal
 ---

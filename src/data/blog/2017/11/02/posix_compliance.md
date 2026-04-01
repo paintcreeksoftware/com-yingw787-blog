@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2017-11-02T12:00:00Z
 title: "POSIX Compliance and My Life"
-description: "Why switching from bash to fish or zsh broke my scripts, and what I learned about POSIX compliance and shell portability."
+description:
+  "Why switching from bash to fish or zsh broke my scripts, and what I learned
+  about POSIX compliance and shell portability."
 tags:
   - software
 ---
@@ -23,8 +25,8 @@ this isn't [`bash`](https://www.gnu.org/software/bash/), this is
 ghosting, git integration, and much more pleasant to use than `bash`.
 
 So I tried to install `fish` and `zsh` on my machine. It failed. I have a bunch
-of `bash` scripts that I run on startup, and those break because 🎉 they're
-not POSIX-compliant! This isn't just my system, it's also for a bunch of helper
+of `bash` scripts that I run on startup, and those break because 🎉 they're not
+POSIX-compliant! This isn't just my system, it's also for a bunch of helper
 scripts that I wrote for our repositories as well. So I went ahead and tried to
 find out how to avoid this.
 

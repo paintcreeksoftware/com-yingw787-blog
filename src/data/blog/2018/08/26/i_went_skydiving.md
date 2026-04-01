@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-08-26T12:00:00Z
 title: "I went skydiving"
-description: "My first tandem skydiving experience at Skydive Orange, conquering a lifelong fear of heights, and why you should try it too."
+description:
+  "My first tandem skydiving experience at Skydive Orange, conquering a lifelong
+  fear of heights, and why you should try it too."
 tags:
   - personal
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2018-01-01T12:00:00Z
 title: "New Year's Resolutions"
-description: "New Year's resolutions for 2018 -- goals for dating, fitness, cooking, and continued growth as a software engineer."
+description:
+  "New Year's resolutions for 2018 -- goals for dating, fitness, cooking, and
+  continued growth as a software engineer."
 tags:
   - personal
 ---
