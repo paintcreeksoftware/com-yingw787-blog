@@ -3,7 +3,7 @@ export const SITE = {
   author: "Ying Wang",
   profile: "https://yingw787.com/",
   desc: "Personal blog.",
-  title: "Ying's Personal Blog",
+  title: "Ying's Blog",
   lightAndDarkMode: false,
   postPerIndex: 4,
   postPerPage: 4,
