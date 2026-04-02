@@ -1,22 +1,11 @@
-import { ArticleLayout } from "@libs/blog";
-import { AudioPlayer } from "@libs/audio";
-
-export const article = {
-  author: "Ying Wang",
-  date: "2020-11-08",
-  title: "Ode to Freedom",
-  description: "Ode to Freedom",
-  categories: ["Personal"],
-};
-
-export const metadata = {
-  title: article.title,
-  description: article.description,
-};
-
-export default props => (
-  <ArticleLayout article={article} theme="solarized" {...props} />
-);
+---
+author: Ying Wang
+pubDatetime: 2020-11-08T12:00:00Z
+title: "Ode to Freedom"
+description: "A celebration of the 2020 election result, a Tom Petty song, and an original poem about freedom written from the heart."
+tags:
+  - personal
+---
 
 I went out to D.C. for the first time since this past Tuesday, and I think the
 past four years kind of just hit me like a sack of bricks. I definitely felt the
@@ -39,14 +28,9 @@ that'll be a quick death. So meh. Celebration time!
 I think today I was reminded of "Wildflowers" by Tom Petty, the song played when
 Ann Perkins left Pawnee, Indiana in "Parks and Rec".
 
-<AudioPlayer
-  sources={[
-    {
-      src: "/music/posts/2020/11/08/wildflowers.mp3",
-      type: "audio/mpeg",
-    },
-  ]}
-/>
+<audio controls>
+  <source src="/music/posts/2020/11/08/wildflowers.mp3" type="audio/mpeg" />
+</audio>
 
 So much nicer than the Civil War music I listened on repeat during the past few
 months.
@@ -54,7 +38,7 @@ months.
 It inspired me to maybe write a little poetry, about freedom and how nice it is
 to be masters of our own fate. Here it is.
 
-<div style="color: black; text-align: center; font-family: 'Times New Roman'; padding: 20px; width: 100%">
+<div style="color: white; text-align: center; font-family: 'Times New Roman'; padding: 20px; width: 100%">
   O FREEDOM!
   <br />
   HOW WE HAVE THIRSTED!
