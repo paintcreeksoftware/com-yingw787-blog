@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-12-28T12:00:00Z
-title:
-  'Book Review: "Harvard Business Review''s 10 Must Reads: On Emotional
+title: 'Book Review: "Harvard Business Review''s 10 Must Reads: On Emotional
   Intelligence"'
 description:
   "Review of HBR's essays on emotional intelligence, covering process fairness,
@@ -28,7 +27,7 @@ apply in day-to-day life:
   much input they have in business decisions, how much weight their input has in
   said decisions, and how those decisions are communicated.
   [An academic study by Duke and Ohio State](https://www.jstor.org/stable/2667109?seq=1#page_scan_tab_contents)
-  put the expected cost savings of practicing process fairness for **$1.28
+  put the expected cost savings of practicing process fairness for **\$1.28
   million per 100 employees dismissed** in the year 2000 (measuring cost of
   wrongful termination claims). Practicing process fairness can reduce employee
   turnover, boost performance, and increase team cohesion, all of which

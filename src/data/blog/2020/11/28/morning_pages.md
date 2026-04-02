@@ -48,7 +48,7 @@ syncing and uploading data. So it's kind of like just a piece of plastic and
 metal around my wrist now. I purchased an Apple Watch Series 5, with GPS and
 cellular support, 40mm version, from the Amazon Renewed store (where things are
 pre-owned). Between the pre-owned nature of the device, and the fact that it's
-not top-of-line right now, I managed to shave around $200 from the original $500
+not top-of-line right now, I managed to shave around \$200 from the original \$500
 retail price. I think it's pretty good.
 
 My bicycle hasn't really been used since I took it back into my apartment late

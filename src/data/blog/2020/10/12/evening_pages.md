@@ -42,7 +42,7 @@ The burrito calls to me. Like this fucking Greek siren in my head.
 I go to the Chipotle. Everybody inside is wearing masks, but it's hard to social
 distance within the line because the ingredients aren't spaced out. I very
 nervously rush my order (brown rice, black beans, steak, tomatoes, cheese, guac,
-lettuce, skipped the corn because they were out) and paid $8 instead of $11
+lettuce, skipped the corn because they were out) and paid \$8 instead of \$11
 because I think they were rush ordering some bulk catering stuff. Then I walk
 quickly out the store, walk back home, toss away all the packaging and put the
 burrito on a plate, put the burrito in my microwave and microwave it 5 seconds

@@ -45,7 +45,7 @@ things. Maybe they would be if I had signed up for county updates.
 One coworker I talked to last Thursday had traveled pretty much everywhere,
 including everywhere in Michigan, and mentioned how cheap land prices were in
 upper Michigan (either Upper Peninsula or the northern part of the Lower
-Peninsula). For something like $300,000, you can purchase a hundred acres of
+Peninsula). For something like \$300,000, you can purchase a hundred acres of
 land with some small cabin on the shorelines of Lake Superior. That sounds
 rather dreamy. I think I should only purchase things I could defend...which
 makes me question whether I should purchase a house in the city. Purchasing land

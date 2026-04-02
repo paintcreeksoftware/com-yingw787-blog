@@ -41,7 +41,7 @@ though.
 ---
 
 I got a full load of groceries yesterday! Costco apparently delivers with
-Instacart, and my mom ordered $100 worth of groceries about 4 or 5 days ago. The
+Instacart, and my mom ordered \$100 worth of groceries about 4 or 5 days ago. The
 delivery guy said if you need any gluten-free or restricted foods to stockpile
 them now, and I'm grateful that I can eat anything. Decontaminating groceries is
 a full two hours of work though. I'm wiping down all my bananas with Clorox, and

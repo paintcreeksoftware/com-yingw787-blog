@@ -1,11 +1,9 @@
 ---
 author: Ying Wang
 pubDatetime: 2020-03-13T12:00:00Z
-title:
-  'Book Review: "Getting to Yes: Negotiating Agreement Without Giving In"
+title: 'Book Review: "Getting to Yes: Negotiating Agreement Without Giving In"
   (Revised Edition), by Roger Fisher, William Ury, and Bruce Patton'
-description:
-  "> Let us never negotiate out of fear. But let us never fear to negotiate."
+description: "> Let us never negotiate out of fear. But let us never fear to negotiate."
 tags:
   - books
 ---
@@ -28,7 +26,7 @@ highlights a roadmap to get there.
 The authors made three very good points in the book that I'd like to highlight:
 
 - **Everyone is a negotiator, all the time.** When a grocery store says that the
-  price of a can of beans is $1.50, what they're really saying is, $1.50 _take
+  price of a can of beans is \$1.50, what they're really saying is, \$1.50 _take
   it or leave it_. It's largely a cultural assumption that some things are
   negotiable and some things aren't, whereas the truth is everything is
   negotiable to some degree. Going back to the grocery store example, I remember

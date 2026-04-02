@@ -54,7 +54,7 @@ head, instead of trusting and relying on others to do so for me. I am failing in
 that regards, and I need to get back on track.
 
 I switched over my monthly donation from my community church over to St. John's
-Episcopal Church of Washington, D.C. It's not much ($10), but I like to think I
+Episcopal Church of Washington, D.C. It's not much (\$10), but I like to think I
 put my money where my mouth is, and they got tear gassed while offering medical
 assistance to the wounded and injured, so I think they better uphold Christian
 ideals of suffering for the vulnerable.

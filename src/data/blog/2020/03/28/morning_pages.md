@@ -168,7 +168,7 @@ how in 1946, after Germany looked like this:
 ![dresden 1945](morning_pages_4.jpeg)
 
 A shockingly high proportion of Germans supported `$FAMOUS_GERMAN_LEADER` and
-$FAMOUS_IDEOLOGY. This is of course an extremely touchy topic, so I went ahead
+\$FAMOUS_IDEOLOGY. This is of course an extremely touchy topic, so I went ahead
 and looked for polls, and sure enough, here's
 [a collation of OMGUS surveys run in the American Occupied Zone in Germany](https://ia802606.us.archive.org/25/items/publicopinionino00merr/publicopinionino00merr.pdf),
 of which Survey No. 68 stands out (pasted in full below, and on page 171 of the

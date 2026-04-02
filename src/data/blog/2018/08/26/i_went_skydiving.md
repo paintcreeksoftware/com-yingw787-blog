@@ -227,9 +227,9 @@ smoothly.
 I stood up and my legs were shaking. I think my brain hates me just a little
 bit. But I ended up walking back to the hangar just fine, where I got my
 certificate saying I'm a qualified jumper ("one of us"), a nice bumper sticker,
-and a $90 coupon for when I wanted to jump again.
+and a \$90 coupon for when I wanted to jump again.
 
-After the jump, I bought a $7 burger and a $2 water from a food truck called
+After the jump, I bought a \$7 burger and a \$2 water from a food truck called
 Blackwater Beef. They stayed open late because of all the late jumpers and the
 guy messed up my payment, but he fixed it and offered my chips. I declined and
 offered to tip as appreciation for staying open (I have no idea where the

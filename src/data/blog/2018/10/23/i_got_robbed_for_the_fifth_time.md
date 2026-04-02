@@ -40,7 +40,7 @@ somebody's been stealing things. Then I went and bought some green tea using an
 app on my phone. And everything seemed fine.
 
 Of course it's not fine. I'm honest with myself on that. I hate robbers the more
-times they steal from me and the more money they take (I lost $56 in hard cash,
+times they steal from me and the more money they take (I lost \$56 in hard cash,
 which was all the cash I had, and 20x less than the last time I got robbed,
 where a third of my net worth disappeared).
 

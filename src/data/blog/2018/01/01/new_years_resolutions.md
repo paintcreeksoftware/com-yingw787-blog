@@ -94,7 +94,7 @@ Priority: **Medium**
   product that I use is fine. Creating one that I can sell is something else.
   From my experience with ShortRoad last year, people definitely want to see a
   MVP, instead of just a landing page, unless the idea is extremely valuable. If
-  I can make $100 this year through software, that'll put me on a really good
+  I can make \$100 this year through software, that'll put me on a really good
   path to a side business and a viable stream of income.
 - **Read at least one book every two weeks**: I already do this, and I'm already
   a bibliophile, so it's not a thing I need to tax my brain about. Which books

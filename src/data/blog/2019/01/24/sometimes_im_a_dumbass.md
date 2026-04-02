@@ -85,14 +85,14 @@ I covered my entire face and hands with soap and left it there for three hours.
 > Me: \*dies even more inside\*
 
 I give the facial lotion a shot, and trade in the bottle of \*soap\* I had
-purchased hours ago. The cashier finds my story funny, and gives me back $2.12
+purchased hours ago. The cashier finds my story funny, and gives me back \$2.12
 in change. I don't think I deserve the money, and I don't know what I would
 otherwise spend it on, so I ask her to keep the change. She politely declines.
 
 I walk outside the store. A homeless man asks me for money. I walk past them,
 then think "fuck it" and walk back to him.
 
-> Me: \*Reaching in extremely tight jean pockets\* Is $2.12 okay for you?
+> Me: \*Reaching in extremely tight jean pockets\* Is \$2.12 okay for you?
 >
 > Homeless Man: Yeah, of course!
 >

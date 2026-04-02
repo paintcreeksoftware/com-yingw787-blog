@@ -42,7 +42,7 @@ I think there's some important caveats to note:
   after the Emancipation Proclamation of 1862. It was easier to go to civil war
   than it was to repeal that law. So maybe it shouldn't be that surprising.
 
-  I donated $100 each to Jon Ossoff and Reverend Raphael Warnock, because both
+  I donated \$100 each to Jon Ossoff and Reverend Raphael Warnock, because both
   races are close enough to go to runoff (thank you Stacey Abrams) and those
   races will decide control for the U.S. Senate. Mitch McConnell has already
   declared he will blockade anything Biden does, and I don't want to hear about

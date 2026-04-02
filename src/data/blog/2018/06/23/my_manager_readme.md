@@ -29,7 +29,7 @@ without discrete corrections.
 
 ## Hi, I'm Ying
 
-Welcome to $COMPANY! If you're here, it means I'm happy to work alongside you.
+Welcome to \$COMPANY! If you're here, it means I'm happy to work alongside you.
 This document is to help you understand me and accelerate our budding work
 relationship.
 
@@ -103,7 +103,7 @@ Just be your best self.
 
 ## What to Expect
 
-**You are a stakeholder in $COMPANY's success and I will treat you as such.** I
+**You are a stakeholder in \$COMPANY's success and I will treat you as such.** I
 neither expect nor want to hold a monopoly of leadership over our team, and I
 will do my best to empower you to effectively lead whenever possible. **I expect
 you to evaluate and seize opportunities to lead when reasonable.**
@@ -113,7 +113,7 @@ you to evaluate and seize opportunities to lead when reasonable.**
   This could be adding linters, updating documentation and tests, or reviewing
   candidates and our hiring processes.
 
-Unless you have a significant equity stake in the company (more than $X%), **I
+Unless you have a significant equity stake in the company (more than \$X%), **I
 do not expect nor want you working more than 40-50 hours a week.** Burnout is
 real, and burned out employees do not complete good work. Burned out employees
 may in fact contribute negative work, where the existing work must be understood

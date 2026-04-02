@@ -15,7 +15,7 @@ off.
 ---
 
 I found myself going to the gym today. I haven't gone in a while, felt lethargic
-and needed energy to work, and am paying $40 / month for a facility that I
+and needed energy to work, and am paying \$40 / month for a facility that I
 barely use and have a hard time cancelling. So I decided to go, just naturally.
 I packed my gym bag, walked over to the gym, changed in the shower room, and
 hopped onto a treadmill. It didn't work. I hopped onto the treadmill next to it.

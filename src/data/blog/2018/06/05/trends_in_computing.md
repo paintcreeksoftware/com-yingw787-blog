@@ -74,7 +74,7 @@ So without further ado, let's talk about some of these things.
   stateful and must be sequentially executed. You may notice, both on bare-metal
   servers and cloud VMs like AWS EC2, that there are only a certain number of
   combinations of CPU cores and memory/storage/etc. that you can obtain. So, if
-  you were paying $X for an `m4.16xlarge` instance on AWS because you need 256GB
+  you were paying \$X for an `m4.16xlarge` instance on AWS because you need 256GB
   of RAM, but you could only use 1 CPU core, that's 63 cores you are throwing
   away. [Pricing site here](https://aws.amazon.com/ec2/pricing/on-demand/). The
   previous company I worked did something like this, where the web application

@@ -83,7 +83,7 @@ guy thousands of dollars to learn how to pick up girls and fail because they're
 automatons, believe that all women are evil or don't like them and that they are
 entitled to sex. I can see the slippery slope after reading this book: Neil
 found that the demand to learn pickup was fairly inelastic, and Mystery charged
-$1500 per person per workshop. Neil's description of "Tyler Durden" and his
+\$1500 per person per workshop. Neil's description of "Tyler Durden" and his
 business also seemed much like
 [Robert Kiyosaki's methodology of self-help getting rich books](http://www.richdad.com/);
 if it's not bad advice (which it might well be), it's advice catered to those

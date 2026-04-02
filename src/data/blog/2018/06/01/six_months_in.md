@@ -53,7 +53,7 @@ What's cooking?
   [Productive](http://productiveapp.io/), that kind of mirrors what Calm had
   been doing for me. Instead of having a meditation session, you can add in
   different habits, and it will remind you to do them, set alarms, keep streaks,
-  and display analytics. It's $7 for three or four months, and I think it's
+  and display analytics. It's \$7 for three or four months, and I think it's
   worth it so far. I've lost about 15 to 20 pounds over the past month, going
   from 185 to 165-170, which was unexpected. The UX is a bit unfamiliar, and
   there's some custom functionality that I would prefer it have, but unless I

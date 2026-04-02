@@ -2,8 +2,7 @@
 author: Ying Wang
 pubDatetime: 2020-07-30T12:00:00Z
 title: "Morning Pages: July 30th, 2020"
-description:
-  "End-of-July lockdown thoughts on summer passing in quarantine and
+description: "End-of-July lockdown thoughts on summer passing in quarantine and
   recalibrating expectations."
 tags:
   - personal
@@ -43,7 +42,7 @@ something I forgot to store on my laptop.
 
 Which reminds me, apparently my Virginia apartment lost Internet for a few days.
 I hope the apartment is still there. If it burned down I think I'd miss my books
-the most, there's like $1000 in books I've purchased and curated in my personal
+the most, there's like \$1000 in books I've purchased and curated in my personal
 library. I'm really glad I didn't furnish my apartment, less stuff to lose.
 
 I'm also running out of storage space on my laptop. Due to `node_modules` from

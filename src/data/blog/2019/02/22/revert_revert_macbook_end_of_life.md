@@ -23,7 +23,7 @@ It even came with its own docking station:
 ![much wow 2](revert_revert_macbook_end_of_life_2.jpg)
 
 Also a USB keyboard and mouse, and the really nice guy from Craigslist even
-offered me a ride back to my house, paying a $3.50 toll fee along the way. No,
+offered me a ride back to my house, paying a \$3.50 toll fee along the way. No,
 I'm not dead yet.
 
 A few differences:
@@ -56,7 +56,7 @@ A done deal. So why did I purchase such an old laptop?
   to need multiple CPU cores wherever I go, given that most of my daily
   workloads appear in `top` as one CPU running at any time? Do I need to spend
   network bandwidth visiting ad-ridden websites and reading clickbait? The
-  answer is **no, of course not**. For $50, I can execute 1 billion CPU
+  answer is **no, of course not**. For \$50, I can execute 1 billion CPU
   instructions a second, I have 2 billion bytes of main memory, and expandable
   disk storage. To want more is frivolous behavior.
 
@@ -81,7 +81,7 @@ A done deal. So why did I purchase such an old laptop?
 - **Better resilience**: If I spill my tea or coffee on my super-expensive
   laptop and it got damaged or destroyed, I would become sad or angry. If I
   spilled my tea on this thing, I would still be sad because I can't easily get
-  replacement parts, but it's $50. I could throw away the entire laptop and not
+  replacement parts, but it's \$50. I could throw away the entire laptop and not
   have its cost significantly impact my finances.
 
 - **Security concerns**: Bit of a tinfoil hat here, but as computers have gotten

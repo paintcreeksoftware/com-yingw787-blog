@@ -3,7 +3,7 @@ author: Ying Wang
 pubDatetime: 2018-07-28T12:00:00Z
 title: "My Experience with Identity Theft"
 description:
-  "How I dealt with $7,800 stolen via unauthorized ACH transfers, switched
+  "How I dealt with \$7,800 stolen via unauthorized ACH transfers, switched
   banks, and overhauled my personal security."
 tags:
   - personal
@@ -12,7 +12,7 @@ tags:
 Sorry I haven't written too much this month. A very interesting thing happened
 which consumed much of my attention.
 
-So July 5th, I check my Chase savings account. Turns out somebody took $7,800
+So July 5th, I check my Chase savings account. Turns out somebody took \$7,800
 out of my Chase savings account with four transactions. That's a goodly amount
 of money. The more interesting thing was that it was a straight ACH transaction,
 with no authorization on my part necessary. It bypassed my username, password,

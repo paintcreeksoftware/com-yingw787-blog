@@ -51,7 +51,7 @@ to get rid of somehow.
 
 Then I found this product called
 ["The Kitchen Safe"](https://www.thekitchensafe.com/). It's a stout plastic box
-with a timer and an electronic locking mechanism with no recourse, for $60.
+with a timer and an electronic locking mechanism with no recourse, for \$60.
 Wowza! I went ahead and purchased one.
 
 ---

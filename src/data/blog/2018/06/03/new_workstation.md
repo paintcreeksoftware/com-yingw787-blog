@@ -65,14 +65,14 @@ So. Time for a new PC.
 First, I thought I would try to build my PC from scratch. That failed miserably.
 I picked out a parts list on PCPartPicker, and made sure that it was compatible.
 My friend helped pick out my parts list, and we ran into a costs spiral that
-eventually put my PC at $1500. Okay fine. I get the parts, I try assembling
+eventually put my PC at \$1500. Okay fine. I get the parts, I try assembling
 them, and I fail during the stage of putting the CPU cooler on top of the CPU. I
 look online for instructions on how to get it done, and as it turns out, I
 wouldn't have been able to run my PC in the first place. My motherboard did not
 support Coffee Lake processors. At least I didn't fry anything or otherwise void
 the return policy.
 
-I returned everything. Then I purchased a $300
+I returned everything. Then I purchased a \$300
 [CybertronPC Evoke on Jet.com](https://jet.com/product/CybertronPC-Evoke-Desktop-Intel-Pentium-G4560-Dual-Core-35GHz-4GB-DDR4-2133-1TB-/770f5eb0d60d4129af3b7a2e8a4dc809?beaconId=5f63b36f-2476-4055-bdb9-08cb73111e1e%2F2%2Fx~770f5eb0d60d4129af3b7a2e8a4dc809&origination=PLP):
 
 - OS: Ubuntu 14.04 LTS
@@ -89,7 +89,7 @@ mind:
 - That 1TB HDD? Nope. Replaced with a 8TB WD Red (or white label,
   [Shucked from a WD EasyStore](https://imgur.com/gallery/IsZxx) with
   [pin 3 covered with Kapton tape](https://www.reddit.com/r/DataHoarder/comments/70hm8h/8tb_easystore_wd_white_label_issuesolution/))
-  for $150
+  for \$150
 - That 4GB RAM? Nope. Replaced with 16GB RAM.
 - Intel Integrated Graphics? Nope. Added a GTX 1050 Ti.
 
@@ -102,7 +102,7 @@ tables, two chairs, no sofa, and no TV.
 
 ---
 
-So, what do I get for spending $1200+ on upgrading my computer setup? I'll
+So, what do I get for spending \$1200+ on upgrading my computer setup? I'll
 answer that with what I want to get out of this machine:
 
 - A table that lasts forever, two monitors that last for 10+ years, and a

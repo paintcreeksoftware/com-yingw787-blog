@@ -28,6 +28,6 @@ conversion rate may vary between X%-Y%, etc.
 I'm a wantapreneur. I have problems with commitment. If I were to start a
 company though, I think this would be the reference book sitting closest to me.
 
-If this book sold for $100 instead of the
-[$25](https://www.amazon.com/gp/product/0615373968/ref=oh_aui_detailpage_o02_s02?ie=UTF8&psc=1)
+If this book sold for \$100 instead of the
+[\$25](https://www.amazon.com/gp/product/0615373968/ref=oh_aui_detailpage_o02_s02?ie=UTF8&psc=1)
 on Amazon, it would still have been worth it.

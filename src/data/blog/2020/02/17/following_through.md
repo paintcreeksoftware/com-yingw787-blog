@@ -61,7 +61,7 @@ ago. Crazily enough, Chicago felt more like home than home itself felt.
 
 It was kind of crazy going to Chicago. I'm on sabbatical at the moment and it's
 not like I'm rolling in money. If United Basic Economy round-trip tickets
-weren't $100, I doubt I would have pulled the trigger. It's also crazy
+weren't \$100, I doubt I would have pulled the trigger. It's also crazy
 [for other reasons as well](/posts/2020/01/20/on_failure), that I don't really
 want to elaborate on here. But the absolute craziest thing about the trip was,
 _I almost didn't make it in the first place_.

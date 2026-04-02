@@ -109,8 +109,8 @@ negative changes to German scientific output from Max Planck.
 
 It would have made much more sense to lie, and say something like his draft
 papers on
-$BLAH could benefit targeting systems of the
-$FANCY_WEAPON_HITLER_LIKES, and that
+\$BLAH could benefit targeting systems of the
+\$FANCY_WEAPON_HITLER_LIKES, and that
 he will refuse to help the Nazis should they lay a finger on his son. Then they
 may torture or kill him, but if they did, they will lose out on an (imaginary)
 benefit to their own power in their imagined future. This may make them

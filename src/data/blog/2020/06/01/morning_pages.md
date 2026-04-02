@@ -33,7 +33,7 @@ I was cutting my hair in the bathtub vs. on the ground so I didn't have the
 first mirror, but I think it does the job and doesn't look too different from my
 regular haircuts (#3 on the top, #1 on the side, blend together vs. here which
 is #5 everywhere). So much cheaper than going to the barbershop too! My electric
-clipper only cost $30, while a haircut costs $25 minimum! Hopefully, I'll never
+clipper only cost \$30, while a haircut costs \$25 minimum! Hopefully, I'll never
 need to go to the barbershop again.
 
 By contrast, this is what I looked like before the haircut:

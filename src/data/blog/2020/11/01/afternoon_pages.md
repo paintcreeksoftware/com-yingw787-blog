@@ -71,7 +71,7 @@ different countries in order to get stuff done, like
 [Vulcan, West Virginia did](https://news.google.com/newspapers?id=0g0wAAAAIBAJ&sjid=sgUEAAAAIBAJ&pg=2235%2C462258).
 When the U.S. government refused to build a bridge for the town, they begged the
 Soviet Union to build it for them, which made the U.S. government immediately
-give $1.3 million and finish the bridge construction in a matter of months. You
+give \$1.3 million and finish the bridge construction in a matter of months. You
 can't do it too often because letting spies of rival countries scope out your
 town and surrounding military installations might be a tad treasonous and
 because international parties are bundles of policies like gulags and famine and

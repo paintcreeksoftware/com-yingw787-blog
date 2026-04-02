@@ -38,6 +38,6 @@ start building up the habit.
 I'm also interested in investing in certain clean energy ETFs. I don't think I
 realized this, but since governments are literally banning fossil fuel vehicles
 by 2030 (and that this policy is unlikely to change), and since batteries have
-met the cost threshold of $100 / kWh to be competitive with fossil fuels,
+met the cost threshold of \$100 / kWh to be competitive with fossil fuels,
 there's really no way but up for cleantech. I don't think I have the stomach to
 ride the rocket and buy TSLA or anything, but an ETF sounds safe enough.

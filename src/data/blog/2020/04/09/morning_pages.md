@@ -26,7 +26,7 @@ Looks like denim isn't just for the 90s anymore 😄
 
 ---
 
-Yesterday, I got a gigantic grocery delivery from my parents. It was like $200
+Yesterday, I got a gigantic grocery delivery from my parents. It was like \$200
 worth of stuff. Really glad I don't have to go out and buy my own groceries
 during this time, and really thankful for my parents and for the delivery folks
 over at Instacart who were wandering around in Costco on my behalf. This time, I

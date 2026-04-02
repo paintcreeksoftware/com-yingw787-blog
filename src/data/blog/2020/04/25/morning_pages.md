@@ -27,7 +27,7 @@ Ahhhhhhhhh
 So I went to my first virtual speed dating event yesterday! It was an
 interesting experience. If you are rejected, it's much better to be rejected in
 person vs. ghosting or playing the numbers game via online dating apps. It's
-$10, and probably not the most responsible use of my time, but it's something to
+\$10, and probably not the most responsible use of my time, but it's something to
 do and something new to explore and try out. We'll see if I get any matches come
 Monday.
 

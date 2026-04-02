@@ -37,7 +37,7 @@ now.
 I haven't been working on TinyDev as much as I should. I did discover this new
 platform called FocusMate, which is basically just virtual co-working between
 two people. I tried it out, I liked it, I think it'll help me focus better, and
-it's only $5 / mo. (though the price might change later).
+it's only \$5 / mo. (though the price might change later).
 
 I've been thinking about how simple happiness is. There was this one girl in
 first grade called Lauren, who always talked about her rabbits and how they were

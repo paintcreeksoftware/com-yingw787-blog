@@ -43,7 +43,7 @@ around. This has horrendous implications on my productivity through this
 weekend. My mom asked me to keep my phone on me at all times, but I don't think
 that's feasible because I need to work. So I told my parents that if there's an
 emergency, email me and I'll smash my Kitchen Safe and get another one. It costs
-$50.
+\$50.
 
 I'm also not really going outside anymore, because the times when I have picked
 to go for a walk, there were so many other people walking around. Just having

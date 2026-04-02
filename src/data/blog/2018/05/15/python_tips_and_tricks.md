@@ -140,7 +140,7 @@ script is located.
 Let's take an example project structure:
 
 ```bash
-username@hostid:~$ tree sample_project
+username@hostid:~\$ tree sample_project
 .
 ├── some_shell_script.sh
 └── tests
@@ -153,7 +153,7 @@ username@hostid:~$ tree sample_project
 When you run `sh /path/to/some_shell_script.sh`, you get an error message:
 
 ```bash
-username@hostid:/path/to/sample_project$ ./some_shell_script.sh
+username@hostid:/path/to/sample_project\$ ./some_shell_script.sh
 Traceback (most recent call last):
   File "tests/test.py", line 1, in <module>
     open('./test.csv')

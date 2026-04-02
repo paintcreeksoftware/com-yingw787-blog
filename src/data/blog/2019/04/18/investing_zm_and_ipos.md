@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2019-04-18T12:00:00Z
-title: "#investing: $ZM and IPOs"
+title: "#investing: \$ZM and IPOs"
 description:
   "Lessons on IPO investing and stock analysis, sparked by Zoom's IPO and
   conversations with a fellow investor."
@@ -65,7 +65,7 @@ Alpha explaining why
 [Q1 2019 earnings shouldn't worry \$T investors](https://seekingalpha.com/article/4256643-t-market-wrong).
 Bob Ciura from Sure Dividend published a great
 [blog post about AT&T's financial prospects](https://www.suredividend.com/dividend-aristocrats-t/)
-as well. I still believe $T carries a high degree of dividend and cap growth
+as well. I still believe \$T carries a high degree of dividend and cap growth
 safety.
 
 However, AT&T's stock price growth has historically been extremely
@@ -148,7 +148,7 @@ The stock has risen about 7% since I purchased it. Which is great, sure. But I
 still have a pit in my stomach thinking about this commitment. This blog post is
 just me trying to walk through my reasoning.
 
-Here are some reasons I'm optimistic about investing in $ZM, in particular:
+Here are some reasons I'm optimistic about investing in \$ZM, in particular:
 
 - **Strong earnings metrics and fundamentals**: Zoom is profitable and
   demonstrated that in its S-1 filing, a shot across the bow towards everybody

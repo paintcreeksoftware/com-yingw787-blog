@@ -115,7 +115,7 @@ apparently). Apple's quality has gone down significantly since I purchased my
 laptop, but nobody else has been able to match the quality at Apple's peak. Even
 my work laptop, the [System76 Oryx Pro](https://system76.com/laptops/oryx),
 suffers from stupid issues like the monitor going into a panic mode when
-unplugging from a Dell monitor. And that one costs $3500, so it's not like
+unplugging from a Dell monitor. And that one costs \$3500, so it's not like
 paying more or out the nose will result in a better experience.
 
 TL;DR the new laptop is just not relevant to me. It also sucks more than my
@@ -128,7 +128,7 @@ computer immediately afterwards and ruining it. I guess my brain just doesn't
 like me. Even so, I don't think I will miss the new laptop. The next laptop I
 get probably will be a Linux laptop, and high-quality too, but probably a lot
 smaller and cheaper; only a client to my desktop. Something like the base model
-XPS 13 Developer Edition which retails for $740, or a MacBook Air on Apple or
+XPS 13 Developer Edition which retails for \$740, or a MacBook Air on Apple or
 eBay or something (hey, maybe USB-C will actually be a thing, and dongles will
 not be). Ideally I will become good enough at Linux and lightweight distros to
 get something like an

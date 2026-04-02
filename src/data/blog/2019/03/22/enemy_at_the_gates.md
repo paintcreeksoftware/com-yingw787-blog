@@ -24,7 +24,7 @@ tags:
 
 I purchased this book on clearance in a Barnes and Noble in Clarendon (a
 neighborhood in Arlington County). I didn't think I would get it any cheaper on
-Amazon (it was $9), and it seemed like a good read. I watched the movie
+Amazon (it was \$9), and it seemed like a good read. I watched the movie
 adaptation and it was a bit Hollywood-ish and personality-driven. After reading
 the book, it's safe to say the book is a lot better.
 

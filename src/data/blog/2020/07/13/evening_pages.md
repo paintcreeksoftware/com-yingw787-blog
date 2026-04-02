@@ -85,7 +85,7 @@ If you have a public API, and you can't use CORS in order to limit who can ping
 your API, you'll have random pings from random crawlers just trying different
 things. And who knows, maybe one day they'll get through to the admin page and
 hold your data ransom. So you need something like AWS Web Application Firewall,
-which charges $5 / mo. for _one_ web ACL rule. When I see what the true cost of
+which charges \$5 / mo. for _one_ web ACL rule. When I see what the true cost of
 hosting is like, it makes the value proposition for a managed service much, much
 more attractive.
 

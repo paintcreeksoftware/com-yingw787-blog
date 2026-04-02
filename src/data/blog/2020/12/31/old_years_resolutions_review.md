@@ -73,7 +73,7 @@ The "soft" (not measurable) resolutions:
   strengthened by my experience at my first company. So when 2020 finally hit,
   it was a liberating feeling of having been proven right and being ready (e.g.
   I had expected the government to completely botch a response to
-  $SOME_BIG_BAD_EVENT and having no financial assistance for at least two years
+  \$SOME_BIG_BAD_EVENT and having no financial assistance for at least two years
   if not longer). With financials and social stuff taken care of, I could
   dedicate most if not all of my energy towards being happy and enjoying myself,
   which I could do because I had so deprived myself in years past the smallest

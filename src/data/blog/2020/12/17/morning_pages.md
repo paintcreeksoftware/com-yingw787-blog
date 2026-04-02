@@ -35,7 +35,7 @@ done is done, and now the important thing is making sure I don't remain sick
 (like any kind of cough or headache or anything). The anxiety is definitely
 real; what got me up this morning is a nightmare (like any other nightmare) only
 this time it's a positive COVID test. Testing is absolute shit here in the
-States, I paid $120 and have to wait maybe a week or so after submitting a
+States, I paid \$120 and have to wait maybe a week or so after submitting a
 sample in order to get _one_ test; otherwise you have to own a car to go through
 one of the drive-through stations or wait in line with a bunch of possibly
 COVID-positive people rubbing against you for hours to use the free clinic

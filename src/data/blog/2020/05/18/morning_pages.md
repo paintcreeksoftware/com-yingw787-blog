@@ -24,8 +24,8 @@ Kitty and his role model:
 
 ---
 
-So it's that time of year! Comcast raised their prices on me from $29.99 a month
-to $49.99 a month. During a pandemic, when I need access to the Internet. In a
+So it's that time of year! Comcast raised their prices on me from \$29.99 a month
+to \$49.99 a month. During a pandemic, when I need access to the Internet. In a
 neighborhood with one Internet service provider. I feel rather apathetic towards
 the whole thing, to be honest. Why _wouldn't_ Comcast try to raise their prices?
 They got me right where they want me.

@@ -26,7 +26,7 @@ This little one just opened his eyes!
 
 ---
 
-I signed up for a virtual speed dating event this Friday. Apparently $10 buys
+I signed up for a virtual speed dating event this Friday. Apparently \$10 buys
 you 10 minutes, 2 minutes each with 5 different people. I'm not sure whether the
 men's event is for men...or with men...I emailed them to ask because I feel like
 some clarity will help make the experience better since you can't really assume
