@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2022-12-31T12:00:00Z
 title: "Year in Review: Resolutions"
-description: "The Year In Review:"
+description:
+  "Reflecting on 2022 as a year of personal growth: networking through PlatoHQ,
+  fostering a cat, vacationing in Hawaii, and discovering audiobooks."
 tags:
   - personal
 ---

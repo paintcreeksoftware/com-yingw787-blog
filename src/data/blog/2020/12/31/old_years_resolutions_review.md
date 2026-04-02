@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2020-12-31T12:00:00Z
 title: "Year in Review: Resolutions"
-description: "The Year In Review:"
+description:
+  "2020 resolutions review: self-love through therapy, habit tracking, and
+  finding happiness despite a rough year."
 tags:
   - personal
 ---

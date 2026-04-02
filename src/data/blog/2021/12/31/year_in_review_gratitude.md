@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2021-12-31T12:00:00Z
 title: "Year in Review: Gratitude"
-description: "The Year In Review:"
+description:
+  "Gratitude journal analysis: experiences, trying new things, and how food
+  contributes to happiness."
 tags:
   - personal
 ---

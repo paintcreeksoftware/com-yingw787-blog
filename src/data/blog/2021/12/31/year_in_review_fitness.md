@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2021-12-31T12:00:00Z
 title: "Year in Review: Fitness"
-description: "The Year In Review:"
+description:
+  "2021 fitness progress: losing 15 pounds through personal training, gym
+  discipline, and learning to show up consistently."
 tags:
   - personal
 ---

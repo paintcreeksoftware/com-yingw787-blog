@@ -5,7 +5,7 @@ title:
   'Book Review: "Career Intensity: Business Strategy for Workplace Warriors and
   Entrepreneurs", by David V. Lorenzo'
 description:
-  "Review of Career Intensity by David Lorenzo. A \$2 Goodwill find with solid
+  "Review of Career Intensity by David Lorenzo. A $2 Goodwill find with solid
   advice on networking and building career momentum."
 tags:
   - books

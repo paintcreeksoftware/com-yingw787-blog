@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2020-12-31T12:00:00Z
 title: "Year in Review: Gratitude"
-description: "The Year In Review:"
+description:
+  "Analyzing a daily gratitude journal through word clouds: routine, food, and
+  connections as key sources of happiness."
 tags:
   - personal
 ---

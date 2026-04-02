@@ -1,7 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2019-04-18T12:00:00Z
-title: "#investing: \$ZM and IPOs"
+title: "#investing: $ZM and IPOs"
 description:
   "Lessons on IPO investing and stock analysis, sparked by Zoom's IPO and
   conversations with a fellow investor."

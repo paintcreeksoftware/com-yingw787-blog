@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2022-12-31T12:00:00Z
 title: "Year in Review: Sleep"
-description: "The Year In Review:"
+description:
+  "2022 sleep review: FitBit data analysis, Bear chronotype patterns, sleep
+  variability, and what the numbers say about my habits."
 tags:
   - personal
 ---

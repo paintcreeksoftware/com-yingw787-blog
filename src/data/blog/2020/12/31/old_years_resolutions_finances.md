@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2020-12-31T12:00:00Z
 title: "Year in Review: Finances"
-description: "The Year In Review:"
+description:
+  "Digitizing a four-year handwritten financial ledger into PostgreSQL for
+  better tracking and preservation."
 tags:
   - personal
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2022-12-31T12:00:00Z
 title: "Year in Review: Finances"
-description: "The Year In Review:"
+description:
+  "2022 financial review: spending breakdown via Mint, investment strategy with a
+  CFP, food budget reality checks, and tax optimization."
 tags:
   - personal
 ---

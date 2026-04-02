@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2021-12-31T12:00:00Z
 title: "Year in Review: Sleep"
-description: "The Year In Review:"
+description:
+  "2021 sleep improvements: earlier bedtimes, better morning accountability,
+  and the impact of personal training on routines."
 tags:
   - personal
 ---

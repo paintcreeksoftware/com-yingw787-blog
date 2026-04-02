@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2021-12-31T12:00:00Z
 title: "Year in Review: Resolutions"
-description: "The Year In Review:"
+description:
+  "2021 resolution progress: finding happiness through fulfilling work, buying
+  a home, and purchasing a first car."
 tags:
   - personal
 ---

@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2020-12-31T12:00:00Z
 title: "Year in Review: Sleep"
-description: "The Year In Review:"
+description:
+  "Reviewing 2020 sleep patterns: wake time variability, poor nighttime
+  discipline, and what the data says."
 tags:
   - personal
 ---

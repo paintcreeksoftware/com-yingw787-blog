@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2023-01-01T12:00:00Z
 title: "New Year's Resolutions"
-description: "New Year's Resolutions:"
+description:
+  "2023 resolutions built around identity-driven habits and systems rather than
+  outcome-driven goals, aiming for 1% daily improvement."
 tags:
   - personal
 ---

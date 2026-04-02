@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2020-12-31T12:00:00Z
 title: "Year in Review: Fitness"
-description: "The Year In Review:"
+description:
+  "Pandemic fitness challenges: screen time reduction, exercise tracking, and
+  trying to stay active without a gym."
 tags:
   - personal
 ---

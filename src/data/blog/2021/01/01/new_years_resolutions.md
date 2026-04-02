@@ -2,7 +2,9 @@
 author: Ying Wang
 pubDatetime: 2021-01-01T12:00:00Z
 title: "New Year's Resolutions"
-description: "New Year's Resolutions:"
+description:
+  "2021 priorities: happiness, exploration, and soft resolutions based on
+  prior success with feeling-based goals."
 tags:
   - personal
 ---
