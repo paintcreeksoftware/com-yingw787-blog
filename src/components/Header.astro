@@ -91,6 +91,11 @@ const isActive = (path: string) => {
             Regrets
           </a>
         </li>
+        <li class="col-span-2">
+          <a href="/values" class:list={{ "active-nav": isActive("/values") }}>
+            Values
+          </a>
+        </li>
         {
           SITE.showArchives && (
             <li class="col-span-2">
