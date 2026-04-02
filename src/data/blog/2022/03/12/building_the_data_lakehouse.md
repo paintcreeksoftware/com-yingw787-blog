@@ -24,7 +24,7 @@ recognize the writing style from my older roadmapping documents a few months ago
 before internalizing (at least for ICs) strategy should be in service of
 implementation. Given that, I would have appreciated if Bill had written about
 an abstract data lakehouse architecture in action (e.g. for an e-commerce store
-selling product $PRODUCT). I think on one hand, the lack of detail (because by
+selling product \$PRODUCT). I think on one hand, the lack of detail (because by
 the time most companies put together a data team, the engineering stack is so
 complex that a data warehouse is a really custom piece of architecture) lends
 itself to job security. At the same time, the lack of standardization for data
