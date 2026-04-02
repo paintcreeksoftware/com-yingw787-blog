@@ -1,0 +1,21 @@
+---
+interface Props {
+  config: Record<string, unknown>;
+}
+
+const { config } = Astro.props;
+---
+
+<div>
+  <canvas data-chart-config={JSON.stringify(config)}></canvas>
+</div>
+
+<script>
+  import { Chart, registerables } from "chart.js";
+  Chart.register(...registerables);
+
+  document.querySelectorAll<HTMLCanvasElement>("[data-chart-config]").forEach(canvas => {
+    const config = JSON.parse(canvas.dataset.chartConfig!);
+    new Chart(canvas, config);
+  });
+</script>
