@@ -3,21 +3,20 @@ layout: ../layouts/AboutLayout.astro
 title: "About"
 ---
 
-Hi, I'm Ying. I'm a software engineer and product owner who loves to talk shop
-and ship product. This is my professional online platform where I document the
-memorable experiences in my career, that may deliver value to you as well.
+This is my personal blog, where I publish book reviews, ruminate on aspects of
+my life, and generally voice my internal monologue.
 
-I commonly publish my posts on [Lobsters](https://lobste.rs) and [Hacker
-News](https://news.ycombinator.com). Feel free to repost or share any and all
-posts here at your liberty, or engage in the discussion threads backlinked on
-these posts if they're active and engaging. I care more about getting more
-people to see my content, than reaping karma.
+![happycat](picture_happycat_cropped.jpg)
 
-I don't have comments enabled on my blog. I used to, but [Disqus sent ads my
-way](/posts/2020/01/26/get_rid_of_disqus) and I haven't found a replacement I
-liked. In any case, I think dynamic, server-loaded content might not be the best
-fit for a static website.
+If you're not me and you're coming here from somewhere else (which could be
+happening since I find this blog above [my professional
+techblog](https://bytes.yingw787.com) when I search my username on Google),
+there are two important differences:
 
-Feel free to reach out to me at <ying@paintcreeksoftware.com>. I'm always
-looking to improve my work, and I'd love to hear what you think. Also cool to
-talk about anything else too.
+- The posts here are much more unvarnished than the posts on my tech blog, as I
+  spend far less time preparing each one. It's more of a stream of consciousness
+  rather than well-executed checkpoints.
+
+- ~~I don't keep Google Analytics on this blog, and I never will. This so I can
+  use this blog as my personal scratchpad.~~ I might enable Google Analytics on
+  this blog, but not really an actively monitored thing.
