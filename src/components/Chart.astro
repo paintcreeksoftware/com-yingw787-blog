@@ -14,8 +14,24 @@ const { config } = Astro.props;
   import { Chart, registerables } from "chart.js";
   Chart.register(...registerables);
 
-  document.querySelectorAll<HTMLCanvasElement>("[data-chart-config]").forEach(canvas => {
-    const config = JSON.parse(canvas.dataset.chartConfig!);
-    new Chart(canvas, config);
+  const charts = new Map<HTMLCanvasElement, Chart>();
+
+  document.addEventListener("astro:after-swap", () => {
+    for (const [canvas, chart] of charts) {
+      if (!canvas.isConnected) {
+        chart.destroy();
+        charts.delete(canvas);
+      }
+    }
+  });
+
+  document.addEventListener("astro:page-load", () => {
+    document
+      .querySelectorAll<HTMLCanvasElement>("canvas[data-chart-config]")
+      .forEach(canvas => {
+        if (charts.has(canvas)) return;
+        const config = JSON.parse(canvas.dataset.chartConfig!);
+        charts.set(canvas, new Chart(canvas, config));
+      });
   });
 </script>
