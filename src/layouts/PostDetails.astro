@@ -26,6 +26,7 @@ const {
   title,
   author,
   description,
+  ogImage: initOgImage,
   canonicalURL,
   pubDatetime,
   modDatetime,
@@ -36,10 +37,20 @@ const {
 
 const { Content } = await render(post);
 
+const ogImageUrl =
+  typeof initOgImage === "string" ? initOgImage : initOgImage?.src;
+
+const ogImage =
+  ogImageUrl ??
+  (SITE.dynamicOgImage
+    ? `${getPath(post.id, post.filePath)}/index.png`
+    : undefined);
+
 const layoutProps = {
   title: `${title} | ${SITE.title}`,
   author,
   description,
+  ogImage,
   pubDatetime,
   modDatetime,
   canonicalURL,
