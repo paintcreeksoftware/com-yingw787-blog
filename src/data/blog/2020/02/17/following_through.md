@@ -16,7 +16,7 @@ tags:
 > **I wish I had the courage to live a life true to myself, not the life others
 > expected of me.**
 >
-> From ["The five regrets of the dying"](/five_regrets)
+> From ["The five regrets of the dying"](/regrets)
 
 Two weekends ago, I flew from D.C. to Chicago in order to see a play:
 [Baked! The Musical](https://www.bakedthemusical.com/).

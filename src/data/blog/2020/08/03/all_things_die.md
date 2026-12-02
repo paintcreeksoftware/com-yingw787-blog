@@ -63,7 +63,7 @@ I particularly resonated with this one:
 > the best will never be quite good enough.
 
 I'd say I think about death more frequently than my peers. Not everybody posts
-["The Five Regrets of the Dying"](/five_regrets) on their personal blog. I think
+["The Five Regrets of the Dying"](/regrets) on their personal blog. I think
 ruminating about death constantly isn't curse, but rather a blessing. People in
 Bhutan
 [think about death five times a day](http://www.bbc.com/travel/story/20150408-bhutans-dark-secret-to-happiness),

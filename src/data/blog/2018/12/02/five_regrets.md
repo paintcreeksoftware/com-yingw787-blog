@@ -22,7 +22,7 @@ the time to do things I would actually enjoy, it eats into my heart and prevents
 me from enjoying things that I otherwise normally would.
 
 I thought a reminder here would help, which is why I copied over a blog post I
-saw a few years ago to [its own top-level page](/five_regrets). I think it gives
+saw a few years ago to [its own top-level page](/regrets). I think it gives
 a very nice kick in the pants, to be used as needed.
 
 Some deficiences I've noticed in myself are:

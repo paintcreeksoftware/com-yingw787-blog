@@ -183,7 +183,7 @@ much about how to become the man I wanted to become. I'd much rather keep the
 lessons (and the innate understanding over their importance, internalized
 through pain) rather be ignorant and probably realize this later on in life when
 there's more at stake. There _are_ much worse fates, like those discussed in
-["Regrets of the Dying"](/five_regrets), where this would fit in as "I wish I
+["Regrets of the Dying"](/regrets), where this would fit in as "I wish I
 had the courage to express my feelings".
 
 I wanted to do a limited post on failure, but I realized that for me, it's
