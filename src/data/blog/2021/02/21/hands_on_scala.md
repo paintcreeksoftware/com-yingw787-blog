@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2021-02-21T12:00:00Z
-title:
-  'Book Review: "Hands-On Scala: Learn the Scala Language in a Practical,
+title: 'Book Review: "Hands-On Scala: Learn the Scala Language in a Practical,
   Project-Based Way", by Li Haoyi'
 description:
   "Review of Hands-on Scala by Li Haoyi. A practical guide to Scala programming

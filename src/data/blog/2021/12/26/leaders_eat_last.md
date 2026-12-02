@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2021-12-26T12:00:00Z
-title:
-  'Book Review: "Leaders Eat Last: Why Some Teams Pull Together and Others
+title: 'Book Review: "Leaders Eat Last: Why Some Teams Pull Together and Others
   Don''t", by Simon Sinek'''
 description:
   "Review of Leaders Eat Last by Simon Sinek. Why great leaders sacrifice their

@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2020-07-28T12:00:00Z
-title:
-  'Book Review: "Tiny Changes, Remarkable Results; Atomic Habits, An Easy &
+title: 'Book Review: "Tiny Changes, Remarkable Results; Atomic Habits, An Easy &
   Proven Way to Build Good Habits and Break Bad Habits", by James Clear'
 description:
   "Review of Atomic Habits by James Clear. Practical strategies for building

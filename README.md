@@ -71,14 +71,14 @@ Notes:
 
 ## Commands
 
-| Command            | Action                                    |
-| :----------------- | :---------------------------------------- |
-| `pnpm install`     | Install dependencies                      |
-| `pnpm dev`         | Start dev server at `localhost:4321`      |
-| `pnpm build`       | Build to `./dist/` + generate search index|
-| `pnpm preview`     | Preview the production build locally      |
-| `pnpm format`      | Format with Prettier                      |
-| `pnpm lint`        | Lint with ESLint                          |
+| Command        | Action                                     |
+| :------------- | :----------------------------------------- |
+| `pnpm install` | Install dependencies                       |
+| `pnpm dev`     | Start dev server at `localhost:4321`       |
+| `pnpm build`   | Build to `./dist/` + generate search index |
+| `pnpm preview` | Preview the production build locally       |
+| `pnpm format`  | Format with Prettier                       |
+| `pnpm lint`    | Lint with ESLint                           |
 
 ## Environment Variables (optional)
 

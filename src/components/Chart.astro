@@ -14,8 +14,10 @@ const { config } = Astro.props;
   import { Chart, registerables } from "chart.js";
   Chart.register(...registerables);
 
-  document.querySelectorAll<HTMLCanvasElement>("[data-chart-config]").forEach(canvas => {
-    const config = JSON.parse(canvas.dataset.chartConfig!);
-    new Chart(canvas, config);
-  });
+  document
+    .querySelectorAll<HTMLCanvasElement>("[data-chart-config]")
+    .forEach(canvas => {
+      const config = JSON.parse(canvas.dataset.chartConfig!);
+      new Chart(canvas, config);
+    });
 </script>

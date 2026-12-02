@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-12-17T12:00:00Z
-title:
-  'Book Review: "Be Happy: 170 ways to transform your day", by Patrick Lindsay'
+title: 'Book Review: "Be Happy: 170 ways to transform your day", by Patrick Lindsay'
 description:
   "Review of Be Happy by Patrick Lindsay -- a small book of practical happiness
   advice that is easy to know but hard to follow."

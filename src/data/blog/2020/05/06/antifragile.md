@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2020-05-06T12:00:00Z
-title:
-  'Book Review: "Antifragile: Things that Gain from Disorder", by Nassim
+title: 'Book Review: "Antifragile: Things that Gain from Disorder", by Nassim
   Nicholas Taleb'
 description: "The Incerto Series:"
 tags:

@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2019-12-28T12:00:00Z
-title:
-  'Book Review: "Difficult Conversations: How to Discuss What Matters", by
+title: 'Book Review: "Difficult Conversations: How to Discuss What Matters", by
   Douglas Stone, Bruce Patton, and Sheila Heen'
 description:
   "Review of Difficult Conversations from the Harvard Negotiation Project.

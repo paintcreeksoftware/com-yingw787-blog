@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2018-05-23T12:00:00Z
-title:
-  'Book Review: "Remote: Office Not Required", by Jason Fried and David
+title: 'Book Review: "Remote: Office Not Required", by Jason Fried and David
   Heinemeier Hansson'
 description:
   "Review of Remote by Basecamp's Jason Fried and DHH. A compelling case for
