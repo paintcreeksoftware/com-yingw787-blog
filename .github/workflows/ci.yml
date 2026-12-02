@@ -58,3 +58,6 @@ jobs:
 
       - name: "🚀 Build the project"
         run: pnpm run build
+
+      - name: "🧪 Check built page metadata"
+        run: pnpm test
