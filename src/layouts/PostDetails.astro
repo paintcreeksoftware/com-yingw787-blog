@@ -34,7 +34,7 @@ const {
   hideEditPost,
 } = post.data;
 
-const { Content } = await render(post);
+const { Content, remarkPluginFrontmatter } = await render(post);
 
 const layoutProps = {
   title: `${title} | ${SITE.title}`,
@@ -44,6 +44,7 @@ const layoutProps = {
   modDatetime,
   canonicalURL,
   scrollSmooth: true,
+  hasKatex: remarkPluginFrontmatter.hasKatex === true,
 };
 
 /* ========== Prev/Next Posts ========== */

@@ -15,6 +15,7 @@ type Props = {
   pubDatetime?: Date;
   modDatetime?: Date | null;
   scrollSmooth?: boolean;
+  hasKatex?: boolean;
 };
 
 const {
@@ -26,6 +27,7 @@ const {
   pubDatetime,
   modDatetime,
   scrollSmooth = false,
+  hasKatex = false,
 } = Astro.props;
 
 const structuredData = {
@@ -115,10 +117,14 @@ const structuredData = {
       href={new URL("rss.xml", Astro.site)}
     />
 
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/katex@0.16.44/dist/katex.min.css"
-    />
+    {
+      hasKatex && (
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/katex@0.16.44/dist/katex.min.css"
+        />
+      )
+    }
 
     <meta name="theme-color" content="" />
 
