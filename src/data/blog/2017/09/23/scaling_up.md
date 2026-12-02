@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-09-23T12:00:00Z
-title:
-  'Book Review: "Scaling Up: How a Few Companies Make It...and Why the Rest
+title: 'Book Review: "Scaling Up: How a Few Companies Make It...and Why the Rest
   Don''t", by Verne Harnish'
 description:
   "Review of Scaling Up by Verne Harnish. A framework for growing businesses

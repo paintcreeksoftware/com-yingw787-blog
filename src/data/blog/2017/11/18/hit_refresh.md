@@ -1,11 +1,9 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-11-18T12:00:00Z
-title:
-  'Book Review: "Hit Refresh: The Quest to Rediscover Microsoft''s Soul and
+title: 'Book Review: "Hit Refresh: The Quest to Rediscover Microsoft''s Soul and
   Imagine a Better Future for Everyone", by Satya Nadella'
-description:
-  "Review of Hit Refresh by Satya Nadella -- how empathy and cultural
+description: "Review of Hit Refresh by Satya Nadella -- how empathy and cultural
   transformation reshaped Microsoft under its third CEO."
 tags:
   - books

@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2021-06-20T12:00:00Z
-title:
-  'Book Review: "Designing Distributed Systems: Patterns and Paradigms for
+title: 'Book Review: "Designing Distributed Systems: Patterns and Paradigms for
   Scalable, Reliable Services", by Brendan Burns'
 description:
   "Review of Distributed Systems by Maarten van Steen. A comprehensive textbook

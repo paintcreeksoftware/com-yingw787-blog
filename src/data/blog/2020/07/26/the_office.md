@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2020-07-26T12:00:00Z
-title:
-  'TV Show Review: "The Office", by Greg Daniels, Ricky Gervais, Stephen
+title: 'TV Show Review: "The Office", by Greg Daniels, Ricky Gervais, Stephen
   Merchant et. al.'
 description:
   "Review of The Office. The first TV show I ever watched end to end, and why

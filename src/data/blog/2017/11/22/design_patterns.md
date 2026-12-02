@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2017-11-22T12:00:00Z
-title:
-  'Book Review: "Design Patterns: Elements of Reusable Object-Oriented
+title: 'Book Review: "Design Patterns: Elements of Reusable Object-Oriented
   Software", by Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides'
 description:
   "Review of Design Patterns by the Gang of Four -- a first-pass summary of each

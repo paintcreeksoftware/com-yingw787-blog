@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2020-08-21T12:00:00Z
-title:
-  'TV Show Review: "Parks and Recreation", by Greg Daniels, Michael Schur et. al'
+title: 'TV Show Review: "Parks and Recreation", by Greg Daniels, Michael Schur et. al'
 description:
   "Review of Parks and Recreation. A wholesome comedy that proves optimism and
   kindness can be just as funny as cynicism."

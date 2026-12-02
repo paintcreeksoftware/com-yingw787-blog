@@ -1,8 +1,7 @@
 ---
 author: Ying Wang
 pubDatetime: 2020-10-05T12:00:00Z
-title:
-  'Book Review: "Traction: How any Startup can Achieve Explosive Customer
+title: 'Book Review: "Traction: How any Startup can Achieve Explosive Customer
   Growth", by Gabriel Weinberg and Justin Mares'
 description:
   "Review of Traction by Gabriel Weinberg and Justin Mares. A framework for
