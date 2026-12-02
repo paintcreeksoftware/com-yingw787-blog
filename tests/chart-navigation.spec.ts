@@ -43,18 +43,7 @@ test("draws every chart after Astro client-side navigation", async ({
   ]);
   await expect(page).toHaveURL(/old_years_review_fitness/);
   await expect(charts).toHaveCount(9);
-  try {
-    await expect.poll(() => drawnChartCount(charts)).toBe(9);
-  } finally {
-    if (process.env.CHART_SCREENSHOT) {
-      await expect(page.locator("html")).not.toHaveAttribute(
-        "data-astro-transition",
-        /.+/
-      );
-      await charts.first().scrollIntoViewIfNeeded();
-      await page.screenshot({ path: process.env.CHART_SCREENSHOT });
-    }
-  }
+  await expect.poll(() => drawnChartCount(charts)).toBe(9);
 
   await Promise.all([afterClientNavigation(page), page.goBack()]);
   await expect(page).toHaveURL(financesPath);
