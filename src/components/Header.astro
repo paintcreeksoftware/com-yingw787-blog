@@ -116,7 +116,12 @@ const isActive = (path: string) => {
             </li>
           )
         }
-        <li class="col-span-1 flex items-center justify-center">
+        <li
+          class:list={[
+            SITE.lightAndDarkMode ? "col-span-1" : "col-span-2",
+            "flex items-center justify-center",
+          ]}
+        >
           <LinkButton
             href="/search"
             class:list={[
