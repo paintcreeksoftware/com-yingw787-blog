@@ -1,3 +1,5 @@
+import { SITE } from "@/config";
+
 // Constants
 const THEME = "theme";
 const LIGHT = "light";
@@ -22,7 +24,9 @@ function getPreferTheme(): string {
 }
 
 // Use existing theme value from inline script if available, otherwise detect
-let themeValue = window.theme?.themeValue ?? getPreferTheme();
+let themeValue = SITE.lightAndDarkMode
+  ? (window.theme?.themeValue ?? getPreferTheme())
+  : LIGHT;
 
 function setPreference(): void {
   localStorage.setItem(THEME, themeValue);
@@ -63,7 +67,7 @@ if (window.theme) {
     reflectPreference,
     getTheme: () => themeValue,
     setTheme: (val: string) => {
-      themeValue = val;
+      if (SITE.lightAndDarkMode) themeValue = val;
     },
   };
 }
@@ -74,6 +78,8 @@ reflectPreference();
 function setThemeFeature(): void {
   // set on load so screen readers can get the latest value on the button
   reflectPreference();
+
+  if (!SITE.lightAndDarkMode) return;
 
   // now this script can find and listen for clicks on the control
   document.querySelector("#theme-btn")?.addEventListener("click", () => {
@@ -105,10 +111,12 @@ document.addEventListener("astro:before-swap", event => {
 });
 
 // sync with system changes
-window
-  .matchMedia("(prefers-color-scheme: dark)")
-  .addEventListener("change", ({ matches: isDark }) => {
-    themeValue = isDark ? DARK : LIGHT;
-    window.theme?.setTheme(themeValue);
-    setPreference();
-  });
+if (SITE.lightAndDarkMode) {
+  window
+    .matchMedia("(prefers-color-scheme: dark)")
+    .addEventListener("change", ({ matches: isDark }) => {
+      themeValue = isDark ? DARK : LIGHT;
+      window.theme?.setTheme(themeValue);
+      setPreference();
+    });
+}

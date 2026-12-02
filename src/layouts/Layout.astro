@@ -49,6 +49,7 @@ const structuredData = {
   dir={SITE.dir}
   lang=`${SITE.lang ?? "en"}`
   class={`${scrollSmooth && "scroll-smooth"}`}
+  data-theme={SITE.lightAndDarkMode ? undefined : "light"}
 >
   <head>
     <meta charset="UTF-8" />
@@ -137,8 +138,10 @@ const structuredData = {
     <ClientRouter />
 
     <!-- Minimal inline script to prevent FOUC - sets theme immediately -->
-    <script is:inline>
+    <script is:inline define:vars={{ lightAndDarkMode: SITE.lightAndDarkMode }}>
       (function () {
+        if (!lightAndDarkMode) return;
+
         const initialColorScheme = ""; // "light" | "dark"
         const currentTheme = localStorage.getItem("theme");
 
