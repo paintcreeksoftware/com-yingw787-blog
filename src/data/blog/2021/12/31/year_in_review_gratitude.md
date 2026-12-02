@@ -14,7 +14,7 @@ The Year In Review:
 - [Year In Review: Fitness](/posts/2021/12/31/year_in_review_fitness)
 - [**Year in Review: Gratitude**](/posts/2021/12/31/year_in_review_gratitude)
 - [Year In Review: Resolutions](/posts/2021/12/31/year_in_review_resolutions)
-- [Year In Review: Sleep](/posts/2020/12/31/year_in_review_sleep_schedule)
+- [Year In Review: Sleep](/posts/2020/12/31/old_years_resolutions_sleep_schedule)
 
 ---
 

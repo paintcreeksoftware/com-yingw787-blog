@@ -125,7 +125,7 @@ significant other. The guy who takes the easy way out.
 
 ---
 
-So I have ["The Five Regrets of the Dying"](/five_regrets) as the only post on
+So I have ["The Five Regrets of the Dying"](/regrets) as the only post on
 my blog that I've pinned. I figure that if I have to have a hill that I'm going
 to die on, I should choose those hills carefully. I choose these five hills. I
 don't think it's necessarily a mistake to minimize regret. It's about properly

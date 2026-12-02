@@ -154,7 +154,7 @@ than a set of arbitrary objectives. Since I actually cared about most of these
 I didn't really care about, and they might be things I need to care about or
 they might be things that are disposable.
 
-I also read **19** books this year, [categorized here](/categories/books)! It's
+I also read **19** books this year, [categorized here](/tags/books)! It's
 a good deal less since I spent a lot of time earlier this year working on my
 technical blog (and then got out of the habit of reading books regularly), but
 still a good number. Let's see whether I can bump that back up to the 30s.
