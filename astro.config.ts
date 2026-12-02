@@ -24,8 +24,33 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    remarkPlugins: [remarkMath, remarkToc, [remarkCollapse, { test: "Table of contents" }]],
-    rehypePlugins: [rehypeKatex],
+    remarkPlugins: [
+      remarkMath,
+      remarkToc,
+      [remarkCollapse, { test: "Table of contents" }],
+    ],
+    rehypePlugins: [
+      rehypeKatex,
+      () => (tree, file) => {
+        function hasKatex(
+          node: typeof tree | (typeof tree.children)[number]
+        ): boolean {
+          if (
+            node.type === "element" &&
+            Array.isArray(node.properties.className) &&
+            node.properties.className.includes("katex")
+          ) {
+            return true;
+          }
+
+          return "children" in node && node.children.some(hasKatex);
+        }
+
+        if (file.data.astro?.frontmatter) {
+          file.data.astro.frontmatter.hasKatex = hasKatex(tree);
+        }
+      },
+    ],
     shikiConfig: {
       // For more themes, visit https://shiki.style/themes
       themes: { light: "solarized-light", dark: "solarized-dark" },
